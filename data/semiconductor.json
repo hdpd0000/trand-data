@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-11-29T01:48:19+00:00",
+ "updated": "2026-11-30T02:23:01+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -49,6 +49,30 @@
    "cited_by": 0,
    "venue": "arXiv",
    "score": 8.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2611.35212",
+   "title": "Ambar: Memory Management for Agentic AI Sandboxes at Scale",
+   "url": "https://arxiv.org/abs/2611.35212",
+   "authors": [
+    "Yigit Kemal Can",
+    "Pratyush Patel",
+    "Neha Gholkar"
+   ],
+   "n_authors": 6,
+   "published": "2026-11-25",
+   "categories": [
+    "cs.OS",
+    "cs.AI",
+    "cs.AR"
+   ],
+   "kw_hits": 3,
+   "abstract": "Agentic AI creates growing demand for datacenter CPUs to execute tools inside sandboxes. Our characterization of open-source agentic AI benchmarks and our sandbox workloads shows that memory capacity prevents servers from fully utilizing these CPUs. The cause is a mismatch between CPU and memory demand: sandboxes execute tools in short bursts, then wait for LLM responses or user input while their memory remains stranded. Servers can use these idle periods to colocate more agents and improve datacenter efficiency, but server memory capacity limits the number of agents each can support. To increase effective memory capacity, idle sandboxes can be compressed or moved to slower memory tiers, e.g., CXL or SSDs. However, these operations and later memory restoration consume cycles and delay tool execution. Hence, memory management must increase effective memory capacity while preserving…",
+   "excerpt": "Agentic AI creates growing demand for datacenter CPUs to execute tools inside sandboxes.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
    "tag": "memory"
   },
   {
@@ -168,48 +192,25 @@
    "tag": null
   },
   {
-   "id": "2611.21677",
-   "title": "Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs",
-   "url": "https://arxiv.org/abs/2611.21677",
+   "id": "2611.35524",
+   "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+   "url": "https://arxiv.org/abs/2611.35524",
    "authors": [
-    "Zhiheng Chen",
-    "Yifan Zhang",
-    "Yu-An Chou"
+    "Yichen Long",
+    "Xiaoyu Hao",
+    "Hongyang Pan"
    ],
-   "n_authors": 5,
-   "published": "2026-11-14",
+   "n_authors": 6,
+   "published": "2026-11-26",
    "categories": [
     "cs.AR"
    ],
-   "kw_hits": 3,
-   "abstract": "GPUs are widely used for LLM inference, but single-request decoding is memory-bound, leaving their compute underutilized while they draw substantial power. HBM-equipped FPGAs are well suited to LLM decoding: their customizable datapaths use memory bandwidth more energy-efficiently than GPUs. However, high memory bandwidth alone does not ensure high decode performance: exploiting it requires parallel compute and memory interfaces, whose resource costs and placement on the chip can limit the throughput. We present Chimera, a configurable LLM decode accelerator architecture that co-designs compute, memory access, and floorplan. Specifically, HBM Proxy Ports extend HBM access to compute lanes on every super logic region (SLR) die, and tiered expert storage holds mixture-of-experts weights beyond the HBM capacity. In addition, a unified configuration analysis estimates per-token latency and…",
-   "excerpt": "GPUs are widely used for LLM inference, but single-request decoding is memory-bound, leaving their compute underutilized while they draw substantial power.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.19279",
-   "title": "Rethinking KV Caching for LLM Decode: Free-Space Optical KV Regeneration for Reduction of Memory Traffic",
-   "url": "https://arxiv.org/abs/2611.19279",
-   "authors": [
-    "Aritra Bagchi",
-    "Bin Gao",
-    "James Spall"
-   ],
-   "n_authors": 6,
-   "published": "2026-11-14",
-   "categories": [
-    "cs.AR",
-    "cs.ET"
-   ],
-   "kw_hits": 3,
-   "abstract": "Long-context large language model (LLM) decoding repeatedly reads the historical key-value (KV) cache, making multi-head attention (MHA) memory-bandwidth-bound. Caching layer-input activations instead halves historical-cache storage and traffic, but requires regenerating KV from each cached activation. On digital accelerators such as GPUs, this regeneration takes far longer than fetching the activation from HBM. The KV regeneration overhead outweighs the savings from reduced memory traffic, shifting decode attention from a memory bottleneck to a compute bottleneck. We present OptiDecode, a hybrid optoelectronic decode-attention accelerator that regenerates historical KV using free-space optics and computes attention digitally. Projection weights remain resident on optical tiles, exploiting reuse across historical tokens for high-throughput optical regeneration. Scaling to large models…",
-   "excerpt": "Long-context large language model (LLM) decoding repeatedly reads the historical key-value (KV) cache, making multi-head attention (MHA) memory-bandwidth-bound.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
+   "kw_hits": 2,
+   "abstract": "Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history. High-bandwidth memory (HBM) stacks dynamic random-access memory (DRAM) dies to meet this demand, yet HBM beside a single-reticle logic die is bounded by the die perimeter, and HBM above the logic faces coupled cooling and power-feed constraints. Upright packages such as Z-Angle Memory and massive orthogonal stacking assembly (MOSAIC) turn DRAM dies on edge to gain area-wide links and cooling gaps. However, one shared edge then carries power, commands and data, so heat and voltage drop govern bandwidth, and the many narrow channels may congest the on-chip mesh. The proposed processor therefore places liquid-cooled cubes of edge-bonded DRAM dies on a reticle-scale logic die and maps the data of each core to the channels above it. We size this…",
+   "excerpt": "Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "memory"
   },
   {
@@ -807,29 +808,50 @@
    "tag": "arch"
   },
   {
-   "id": "2611.18895",
-   "title": "Lasso: Towards Sustainable AI-Generated Media Detection with Intel QAT On-Chip Compression",
-   "url": "https://arxiv.org/abs/2611.18895",
+   "id": "2611.35448",
+   "title": "Tailor: Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems",
+   "url": "https://arxiv.org/abs/2611.35448",
    "authors": [
-    "Darsh Asher",
-    "Joshua Kalyanapu",
-    "Kaushal Mhapsekar"
+    "Gaurav Kuwar",
+    "Alhad Daftardar",
+    "Jianqiao Mo"
    ],
-   "n_authors": 7,
-   "published": "2026-11-13",
+   "n_authors": 4,
+   "published": "2026-11-26",
    "categories": [
     "cs.AR",
-    "cs.AI",
-    "cs.CR",
-    "cs.CV"
+    "cs.CR"
    ],
-   "kw_hits": 2,
-   "abstract": "Synthetic text, images, and video are rising. Software-only detectors are power-hungry, too slow, and costly, and do not scale with demand. When software cannot scale, historically hardware often comes to the rescue. We perform the first reverse engineering of a compression accelerator, the Intel QuickAssist Technology (QAT), and find that its latency depends on how its input repeats, not on what the bytes are, a property we call repetition-structure dependence. Using this information, we then build Lasso, a low-cost, high-performance detector for AI-generated content that turns the accelerator into a measuring instrument. For text detection, Lasso achieves 100% accuracy on original DetectRL text and retains 92% average accuracy after paraphrasing, compared with 78% for Binoculars and 55% for DetectGPT. Across original, paraphrased, and lightly perturbed text, where perturbation inserts…",
-   "excerpt": "Synthetic text, images, and video are rising.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "industry"
+   "kw_hits": 1,
+   "abstract": "Zero-knowledge proof generation is computationally expensive, with multi-scalar multiplication (MSM) often dominating prover runtime. Existing MSM accelerators primarily target long vectors of full-width scalars using Pippenger's algorithm. However, our characterization of six ZKP protocols reveals significantly heterogeneous MSMs: matrix MSMs that reuse points across rows, small-valued scalars, and sequences of short MSMs. Pippenger's bucket and window reductions are well amortized for long vector MSMs, but become disproportionately expensive for short MSMs and when repeated across matrix rows. Alternative MSM algorithms can reduce or eliminate these reductions, with precomputation-based methods further benefiting from point reuse. These observations expose a mismatch between the diversity of MSMs and architectures built around a fixed algorithm and configuration. We present Tailor, a…",
+   "excerpt": "Zero-knowledge proof generation is computationally expensive, with multi-scalar multiplication (MSM) often dominating prover runtime.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": null
+  },
+  {
+   "id": "2611.35218",
+   "title": "A Novel FPGA Delay Structure to Improve Ease of Implementation and PUF Metrics for FPGA-Based Arbiter PUFs",
+   "url": "https://arxiv.org/abs/2611.35218",
+   "authors": [
+    "Syed Talha Imam",
+    "Ayesha Javaid",
+    "Arslan Munir"
+   ],
+   "n_authors": 3,
+   "published": "2026-11-25",
+   "categories": [
+    "cs.AR",
+    "cs.CR"
+   ],
+   "kw_hits": 1,
+   "abstract": "Arbiter PUFs are delay-based Physical Unclonable Functions (PUFs) that are one of the foundational Strong PUFs in reconfigurable hardware; however, the difficulty of managing routing constraints precisely on Field-Programmable Gate Array (FPGA) toolchains to make the response sensitive to random wire delay variations make them difficult to implement practically with acceptable PUF metrics. In this paper, we propose a novel delay structure built entirely using FPGA Configurable Logic Block (CLB) primitives including Look-Up Tables (LUTs) and carry-chains with the aim of making the design easy to implement with software-automated tuning while providing acceptable PUF metrics. We utilize these delay structure blocks to create tunable delay lines, with a software interface to tune the delay lines until acceptable PUF metrics have been achieved. We then combine these delay lines to create a…",
+   "excerpt": "Arbiter PUFs are delay-based Physical Unclonable Functions (PUFs) that are one of the foundational Strong PUFs in reconfigurable hardware; however, the difficulty of managing routing constraints precisely on…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "arch"
   },
   {
    "id": "2611.34630",
@@ -850,6 +872,30 @@
    "excerpt": "Large language models (LLMs) have become foundational to modern artificial intelligence.",
    "cited_by": 0,
    "venue": "arXiv",
+   "score": 2.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2611.35047",
+   "title": "SCoPE: Subnetwork-Configurable Processing Elements for Continual Learning on Edge FPGAs",
+   "url": "https://arxiv.org/abs/2611.35047",
+   "authors": [
+    "Abdelghani Bourenane",
+    "Jean-Pierre David",
+    "Julien Denoulet"
+   ],
+   "n_authors": 5,
+   "published": "2026-11-25",
+   "categories": [
+    "cs.AR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "kw_hits": 1,
+   "abstract": "In continual learning, neural networks must adapt their inference architecture dynamically to accommodate new tasks. However, traditional approaches, such as memory replay or regularisation-based methods, adapt by updating network weights only, leaving both the neural architecture and the hardware data flow unchanged. In edge computing, where hardware resources are limited, this restricts both the total number of possible tasks and how quickly network parameters can be modified at an architectural level. We propose SCoPE (subnetwork-Configurable Processing Elements), an array of processing elements (PEs) that execute a unique sub-network for each task. Each PE can be configured at runtime using a 1-bit mask for each weight. This enables task-specific network connectivity while keeping the underlying 8-bit weights fixed. To minimize per-task mask storage, we restrict sub-network…",
+   "excerpt": "In continual learning, neural networks must adapt their inference architecture dynamically to accommodate new tasks.",
+   "cited_by": null,
+   "venue": null,
    "score": 2.0,
    "tag": "accel"
   },
@@ -897,57 +943,13 @@
    "venue": "arXiv",
    "score": 2.0,
    "tag": "arch"
-  },
-  {
-   "id": "2611.32288",
-   "title": "Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks",
-   "url": "https://arxiv.org/abs/2611.32288",
-   "authors": [
-    "Dimitrios Sekertzis",
-    "Giorgos Dimitrakopoulos"
-   ],
-   "n_authors": 2,
-   "published": "2026-11-24",
-   "categories": [
-    "cs.AR",
-    "cs.NE"
-   ],
-   "kw_hits": 1,
-   "abstract": "Spiking Neural Networks (SNNs) offer an attractive paradigm for energy-efficient AI inference, while their deployment on reconfigurable hardware enables application-specific acceleration without sacrificing model reprogrammability. However, realizing this potential on FPGAs is often severely constrained by the immense on-chip memory needed to store synaptic weights. Existing compression techniques reduce this storage requirement at the cost of weight precision or accuracy. This work presents a hybrid bit-level weight-storage scheme that trades BRAM capacity for FPGA logic resources while preserving the original weights unmodified. Selected weight bits are implemented using Look-Up Tables (LUTs), while the remaining bits are stored in BRAM and jointly reconstructed during inference. We integrate this approach into a spatial dataflow SNN architecture and introduce a practical bit-mapping…",
-   "excerpt": "Spiking Neural Networks (SNNs) offer an attractive paradigm for energy-efficient AI inference, while their deployment on reconfigurable hardware enables application-specific acceleration without sacrificing model…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2611.32275",
-   "title": "On the Design of a Slow Control Interlock System for the European GateMate FPGA",
-   "url": "https://arxiv.org/abs/2611.32275",
-   "authors": [
-    "Vitalii Burtsev",
-    "Daniele Passaretti",
-    "Daniel Anders"
-   ],
-   "n_authors": 6,
-   "published": "2026-11-24",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 1,
-   "abstract": "Slow Control Systems (SCSs) are essential for the monitoring, configuration, and protection of distributed safety-critical systems in scientific, industrial, and medical applications. Although software-based SCS architectures offer flexibility and scalability, they suffer from software aging and non-deterministic latencies, which limit long-term reliability and timely reaction to critical errors, often requiring additional hardware interlock systems. This paper presents an FPGA-centric lightweight Slow Control Interlock System (SCIS) designed to achieve deterministic ultra-low-latency reaction times in long-running dependable systems. System parameters are acquired and fused at runtime in a Supervisory Monitor Unit (SMU), enabling real-time fault condition classification and prioritization through configurable priority rules and triggering kill-switch actions with microsecond-scale…",
-   "excerpt": "Slow Control Systems (SCSs) are essential for the monitoring, configuration, and protection of distributed safety-critical systems in scientific, industrial, and medical applications.",
-   "cited_by": null,
-   "venue": null,
-   "score": 2.0,
-   "tag": "arch"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1628,
+   "cited_by": 1629,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -993,9 +995,24 @@
    "tag": "arch"
   },
   {
+   "title": "The Cost of Application-Class Processing: Energy and Performance Analysis of a Linux-Ready 1.7-GHz 64-Bit RISC-V Core in 22-nm FDSOI Technology",
+   "year": 2019,
+   "cited_by": 603,
+   "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+   "url": "https://doi.org/10.1109/tvlsi.2019.2926114",
+   "query": "RISC-V",
+   "authors": [
+    "Florian Zaruba",
+    "L. Benini"
+   ],
+   "abstract": "The open-source RISC-V instruction set architecture (ISA) is gaining traction, both in industry and academia. The ISA is designed to scale from microcontrollers to server-class processors. Furthermore, openness promotes the availability of various open-source and commercial implementations. Our main contribution in this paper is a thorough power, performance, and efficiency analysis of the RISC-V ISA targeting baseline “application class” functionality, i.e., supporting the Linux OS and its application environment based on our open-source single-issue in-order implementation of the 64-bit ISA variant (RV64GC) called Ariane. Our analysis is based on a detailed power and efficiency analysis of the RISC-V ISA extracted from silicon measurements and calibrated simulation of an Ariane instance (RV64IMC) taped-out in GlobalFoundries 22FDX technology. Ariane runs at up to 1.7-GHz, achieves up…",
+   "excerpt": "The open-source RISC-V instruction set architecture (ISA) is gaining traction, both in industry and academia.",
+   "tag": "arch"
+  },
+  {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 440,
+   "cited_by": 441,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -1043,7 +1060,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 394,
+   "cited_by": 396,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1059,7 +1076,7 @@
   {
    "title": "UNPU: An Energy-Efficient Deep Neural Network Accelerator With Fully Variable Weight Bit Precision",
    "year": 2018,
-   "cited_by": 379,
+   "cited_by": 380,
    "venue": "IEEE Journal of Solid-State Circuits",
    "url": "https://doi.org/10.1109/jssc.2018.2865489",
    "query": "neural network accelerator",
@@ -1075,7 +1092,7 @@
   {
    "title": "Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System",
    "year": 2022,
-   "cited_by": 338,
+   "cited_by": 339,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2022.3174101",
    "query": "processing-in-memory",
@@ -1091,7 +1108,7 @@
   {
    "title": "NullHop: A Flexible Convolutional Neural Network Accelerator Based on Sparse Representations of Feature Maps",
    "year": 2018,
-   "cited_by": 326,
+   "cited_by": 327,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
    "url": "https://doi.org/10.1109/tnnls.2018.2852335",
    "query": "neural network accelerator",
@@ -1201,6 +1218,22 @@
    "tag": "arch"
   },
   {
+   "title": "PULP-NN: accelerating quantized neural networks on parallel ultra-low-power RISC-V processors",
+   "year": 2019,
+   "cited_by": 226,
+   "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+   "url": "https://doi.org/10.1098/rsta.2019.0155",
+   "query": "RISC-V",
+   "authors": [
+    "Angelo Garofalo",
+    "Manuele Rusci",
+    "Francesco Conti"
+   ],
+   "abstract": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors. The key innovation in PULP-NN is a set of kernels for quantized neural network inference, targeting byte and sub-byte data types, down to INT-1, tuned for the recent trend toward aggressive quantization in deep neural network inference. The proposed library exploits both the digital signal processing extensions available in the PULP RISC-V processors and the cluster's parallelism, achieving up to 15.5 MACs/cycle on INT-8 and improving performance by up to 63 × with respect to a sequential implementation on a single RISC-V core implementing the baseline RV32IMC ISA. Using PULP-NN, a CIFAR-10 network on an octa-core cluster runs in 30 × and 19.6 × less clock cycles than the current state-of-the-art ARM CMSIS-NN library, running on STM32L4 and STM32H7 MCUs,…",
+   "excerpt": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors.",
+   "tag": "arch"
+  },
+  {
    "title": "A Reconfigurable Streaming Deep Convolutional Neural Network Accelerator for Internet of Things",
    "year": 2017,
    "cited_by": 226,
@@ -1215,22 +1248,6 @@
    "abstract": "Convolutional neural network (CNN) offers significant accuracy in image detection. To implement image detection using CNN in the Internet of Things (IoT) devices, a streaming hardware accelerator is proposed. The proposed accelerator optimizes the energy efficiency by avoiding unnecessary data movement. With unique filter decomposition technique, the accelerator can support arbitrary convolution window size. In addition, max-pooling function can be computed in parallel with convolution by using separate pooling unit, thus achieving throughput improvement. A prototype accelerator was implemented in TSMC 65-nm technology with a core size of 5 mm2. The accelerator can support major CNNs and achieve 152GOPS peak throughput and 434GOPS/W energy efficiency at 350 mW, making it a promising hardware accelerator for intelligent IoT devices.",
    "excerpt": "Convolutional neural network (CNN) offers significant accuracy in image detection.",
    "tag": "accel"
-  },
-  {
-   "title": "PULP-NN: accelerating quantized neural networks on parallel ultra-low-power RISC-V processors",
-   "year": 2019,
-   "cited_by": 225,
-   "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
-   "url": "https://doi.org/10.1098/rsta.2019.0155",
-   "query": "RISC-V",
-   "authors": [
-    "Angelo Garofalo",
-    "Manuele Rusci",
-    "Francesco Conti"
-   ],
-   "abstract": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors. The key innovation in PULP-NN is a set of kernels for quantized neural network inference, targeting byte and sub-byte data types, down to INT-1, tuned for the recent trend toward aggressive quantization in deep neural network inference. The proposed library exploits both the digital signal processing extensions available in the PULP RISC-V processors and the cluster's parallelism, achieving up to 15.5 MACs/cycle on INT-8 and improving performance by up to 63 × with respect to a sequential implementation on a single RISC-V core implementing the baseline RV32IMC ISA. Using PULP-NN, a CIFAR-10 network on an octa-core cluster runs in 30 × and 19.6 × less clock cycles than the current state-of-the-art ARM CMSIS-NN library, running on STM32L4 and STM32H7 MCUs,…",
-   "excerpt": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors.",
-   "tag": "arch"
   },
   {
    "title": "A Survey of ReRAM-Based Architectures for Processing-In-Memory and Neural Networks",
@@ -1329,7 +1346,7 @@
   {
    "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
    "year": 2020,
-   "cited_by": 176,
+   "cited_by": 177,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2020.2976067",
    "query": "chiplet",
@@ -1377,7 +1394,7 @@
   {
    "title": "IntAct: A 96-Core Processor With Six Chiplets 3D-Stacked on an Active Interposer With Distributed Interconnects and Integrated Power Management",
    "year": 2020,
-   "cited_by": 156,
+   "cited_by": 157,
    "venue": "IEEE Journal of Solid-State Circuits",
    "url": "https://doi.org/10.1109/jssc.2020.3036341",
    "query": "chiplet",
@@ -1404,22 +1421,6 @@
    ],
    "abstract": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures. However, even huge teams are struggling to complete large, complex designs on schedule using traditional rigid development flows. This article presents an agile hardware development methodology, which the authors adopted for 11 RISC-V microprocessor tape-outs on modern 28-nm and 45-nm CMOS processes in the past five years. The authors discuss how this approach enabled small teams to build energy-efficient, cost-effective, and industry-competitive high-performance microprocessors in a matter of months. Their agile methodology relies on rapid iterative improvement of fabricatable prototypes using hardware generators written in Chisel, a new hardware description language…",
    "excerpt": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures.",
-   "tag": "arch"
-  },
-  {
-   "title": "VPQC: A Domain-Specific Vector Processor for Post-Quantum Cryptography Based on RISC-V Architecture",
-   "year": 2020,
-   "cited_by": 150,
-   "venue": "IEEE Transactions on Circuits and Systems I Regular Papers",
-   "url": "https://doi.org/10.1109/tcsi.2020.2983185",
-   "query": "RISC-V",
-   "authors": [
-    "Guozhu Xin",
-    "Jun Shu Han",
-    "Tianyu Yin"
-   ],
-   "abstract": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers. Lattice-based cryptography (LBC) is one of the most promising types of schemes in all post-quantum cryptography (PQC) due to its security and efficiency. To meet the requirements of high-throughput and diverse application scenarios of 5G, we investigate the vectorization of kernel algorithms of several LBC candidates and thus present a domain-specific vector processor, VPQC, leveraging the extensible RISC-V architecture. To support the parallel computation of number theoretic transform (NTT) of different dimensions (from 64 to 2048), a vector NTT unit is implemented in VPQC. Besides, a vector sampler executing both uniform sampling and binomial sampling is also employed. Evaluated under TSMC 28nm…",
-   "excerpt": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers.",
    "tag": "arch"
   }
  ],
