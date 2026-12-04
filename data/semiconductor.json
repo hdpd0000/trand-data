@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-03T20:50:04+00:00",
+ "updated": "2026-12-04T10:29:28+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -96,6 +96,28 @@
    "tag": "memory"
   },
   {
+   "id": "2612.04797",
+   "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+   "url": "https://arxiv.org/abs/2612.04797",
+   "authors": [
+    "Md Rezoan Ferdous",
+    "Aritra Dasgupta",
+    "Sudipta Paria"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-03",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 3,
+   "abstract": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cycles. While test cost has been a major driver behind this, 3D integration with high I/O density may also benefit from reduced external pattern application. In this paper, we present \\STAR, a hybrid test generation framework that addresses the above issue by using ATPG-augmented on-chip random patterns to achieve a significant reduction in ATPG pattern count as well as overall test cycles at equivalent fault coverage compared to the same hybrid flow with fully pseudo-random patterns. Each pattern takes its primary-input bits from ATPG and its state bits from an on-chip pseudo-random number generator (PRNG), and is applied without a per-pattern scan load or unload. We show…",
+   "excerpt": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test…",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "package"
+  },
+  {
    "id": "2612.04296",
    "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
    "url": "https://arxiv.org/abs/2612.04296",
@@ -112,8 +134,8 @@
    "kw_hits": 3,
    "abstract": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR…",
    "excerpt": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 6.0,
    "tag": "accel"
   },
@@ -156,10 +178,32 @@
    "kw_hits": 3,
    "abstract": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall. If that check is misconfigured or bypassed, the request reaches a fully functional IP and is served like any other. We propose \\emph{functional leasing}: the IP itself stays locked, and it performs its intended function only for a request that carries a valid, time-limited lease for that caller. We build on logic locking, turning it from a one-time activation step at manufacturing into a check made on every request. A root of trust issues each lease as a public credential encoded in a single error-correcting-code word, which carries both the key that unlocks the IP and the proof of who may use it. A small wrapper at the IP verifies the credential against a caller ID…",
    "excerpt": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "package"
+  },
+  {
+   "id": "2612.04439",
+   "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+   "url": "https://arxiv.org/abs/2612.04439",
+   "authors": [
+    "Inho Nam",
+    "Jaeseok Lee",
+    "Hyunseok Kwak"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-02",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 3,
+   "abstract": "As linear computation in AI workloads becomes increasingly efficient, nonlinear operations such as activation, normalization, and Softmax are becoming a key bottleneck in resource-constrained edge systems. Yet existing approaches face an efficiency-programmability trade-off. We present EMLUT, a programmable accelerator that executes diverse nonlinear functions on shared hardware resources. EMLUT lowers simplified Exponential-Minus-Log (EML) graphs into micro-operations using base-2 logarithmic number system (LNS) arithmetic. LOG and EXP share a coefficient lookup table (LUT) and interpolator using search-free reverse addressing and residual correction, while hardware-aware static scheduling determines operation timing and data mapping at compile time. In an FPGA prototype of an EMLUT-integrated processor, EMLUT achieves 27.1-94.6x speedup over software execution on the RISC-V core…",
+   "excerpt": "As linear computation in AI workloads becomes increasingly efficient, nonlinear operations such as activation, normalization, and Softmax are becoming a key bottleneck in resource-constrained edge systems.",
    "cited_by": null,
    "venue": null,
    "score": 6.0,
-   "tag": "package"
+   "tag": "arch"
   },
   {
    "id": "2612.02987",
@@ -178,8 +222,8 @@
    "kw_hits": 3,
    "abstract": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). However, the sparse and dynamic expert selection of MoE models limits the performance of a demand-driven HBF controller. One possible solution is to prefetch experts ahead of time, as MoE offloading systems do. Our goal is to increase the decode throughput of MoE LLM inference on an HBF-equipped inference accelerator by efficiently prefetching experts from HBF into HBM. To this end, we propose PACER (Prefetching And Caching of Experts under Read disturb). The key idea of PACER is to make expert prefetching resource-aware, so that a prefetch uses only the HBM bandwidth that the inference accelerator leaves idle, the…",
    "excerpt": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 6.0,
    "tag": "memory"
   },
@@ -341,6 +385,50 @@
    "tag": "accel"
   },
   {
+   "id": "2612.05714",
+   "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+   "url": "https://arxiv.org/abs/2612.05714",
+   "authors": [
+    "Hanzhang Ma",
+    "Qianjun Zheng",
+    "Bohua Zou"
+   ],
+   "n_authors": 8,
+   "published": "2026-12-03",
+   "categories": [
+    "cs.AR",
+    "cs.SE"
+   ],
+   "kw_hits": 2,
+   "abstract": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. Stage 1 profiles each unique MM geometry across CPU and NPU configurations, while Stage 2 selects MM instances for NPU execution under the memory budget, accounting for activation buffers shared by equal-geometry MMs. We realize this framework in a 3,000-LOC Rockchip NPU backend for llama.cpp supporting fine-grained placement, multi-core NPU execution, and efficient memory and layout management.…",
+   "excerpt": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.04877",
+   "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+   "url": "https://arxiv.org/abs/2612.04877",
+   "authors": [
+    "Yibo Rui",
+    "Jiajun Zhang"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-03",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach to these activation functions, and recent work has replaced IEEE 754 with the Posit format to improve accuracy at low bit widths. However, existing Posit-CORDIC designs still rely on fixed iteration schedules. Posit decoding is used mainly for format conversion, while the decoded regime, exponent, and fraction fields remain underutilized for computation control. This paper presents PDG-CORDIC, a low-latency Posit-decode-guided CORDIC algorithm that uses decoded Posit fields to guide hyperbolic and linear CORDIC iterations. The proposed method supports input-scale-aware scheduling, bypass selection, and adaptive termination while maintaining bounded numerical error.…",
+   "excerpt": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
+  },
+  {
    "id": "2612.04175",
    "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
    "url": "https://arxiv.org/abs/2612.04175",
@@ -378,8 +466,8 @@
    "kw_hits": 2,
    "abstract": "This study presents the first implementation and evaluation of batched robot collision checking on a CPU-Grounded Linear Array (CGLA). We implement this processing on an FPGA prototype of IMAX3, a CGLA-based accelerator. The prototype achieves lower latency than FCL, a CPU-based collision-checking library, and a $1.08\\times$ speedup over a custom CPU SIMD implementation using NEON on the Cortex-A72. We also compare a 28 nm ASIC projection of IMAX3 with a custom GPU SIMT implementation using CUDA on the Jetson AGX Orin; the CUDA implementation achieves lower latency and estimated energy consumption. Controlled comparisons of optimizations on the FPGA prototype quantitatively demonstrate the contributions of local-memory data reuse, overlap of transfers and computation, and arithmetic parallelism to accelerating collision checking on a CGLA.",
    "excerpt": "This study presents the first implementation and evaluation of batched robot collision checking on a CPU-Grounded Linear Array (CGLA).",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "arch"
   },
@@ -400,8 +488,8 @@
    "kw_hits": 2,
    "abstract": "Boolean Satisfiability (SAT) solvers underpin verification, scheduling, and security, and hard problems can take years of CPU time. Yet solvers improve by only 4.6% per year on average, and their core algorithm, Conflict-Driven Clause Learning (CDCL), has remained unchanged for three decades, which makes it an ideal target for hardware specialization. Still, CDCL runs only on single-threaded CPUs in practice: its fine-grained data dependencies preclude effective parallelization, and industrial problems demand off-chip memory that no prior complete CDCL accelerator supports. Our insight is that these dependencies are structural, so custom hardware can parallelize CDCL safely with lightweight synchronization, while direct control over memory layout and prefetching hides the off-chip latency of CDCL's pointer chasing. The resulting parallelism further unlocks algorithmic improvements that…",
    "excerpt": "Boolean Satisfiability (SAT) solvers underpin verification, scheduling, and security, and hard problems can take years of CPU time.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -423,8 +511,8 @@
    "kw_hits": 2,
    "abstract": "Magnetic resonance fingerprinting (MRF) estimates multiple tissue parameters from complex-valued signals and is increasingly explored for quantitative imaging in oncology and radiotherapy. Complex-valued neural networks (CVNNs) process these signals to predict tissue parameters while preserving the coupling between their real and imaginary parts, but their predictions are deterministic and cannot flag unreliable outputs. Bayesian complex-valued neural networks (BayesCVNN) provide uncertainty estimates at the cost of repeated stochastic inference. This work presents an algorithm-hardware co-design framework that exploits two types of sparsity in such models: Bayesian-layer sparsity, from making only a subset of layers Bayesian, and activation sparsity, from the dropout operations. A sparsity-aware exploration framework jointly searches Bayesian-layer configurations and dropout rates for…",
    "excerpt": "Magnetic resonance fingerprinting (MRF) estimates multiple tissue parameters from complex-valued signals and is increasingly explored for quantitative imaging in oncology and radiotherapy.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -836,106 +924,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
-  },
-  {
-   "id": "2611.29301",
-   "title": "AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs",
-   "url": "https://arxiv.org/abs/2611.29301",
-   "authors": [
-    "Honghui You",
-    "Haoping Yang",
-    "Wenzhe Wang"
-   ],
-   "n_authors": 4,
-   "published": "2026-11-22",
-   "categories": [
-    "cs.CR",
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Fully homomorphic encryption enables cloud servers to run neural networks on encrypted inputs. In CKKS, inference requires costly arithmetic on high-degree polynomials. On Ascend neural processing units, preparing operands and reconstructing intermediate results add to this cost, while limited local memory constrains parallel execution. We present AscendFHE, a CKKS backend that coordinates Ascend's matrix engines and vector cores for bootstrapping and encrypted inference. It uses balanced-byte encoding and exact modular reconstruction to reduce vector work and packs intermediate results in the next operator's input format to avoid redundant transfers. Its two-task pipeline reuses shared buffers after their last read to overlap matrix and vector execution within the local memory budget. On Ascend 910B3, AscendFHE achieves a 4.61$\\times$ bootstrapping speedup and…",
-   "excerpt": "Fully homomorphic encryption enables cloud servers to run neural networks on encrypted inputs.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2611.28741",
-   "title": "VEGA: A Scalable Software-Hardware Co-design for Genome Alignment using RVV Extension",
-   "url": "https://arxiv.org/abs/2611.28741",
-   "authors": [
-    "Weihong Xu",
-    "Shijie Xu",
-    "Qunyou Liu"
-   ],
-   "n_authors": 6,
-   "published": "2026-11-21",
-   "categories": [
-    "eess.SP",
-    "cs.AR",
-    "q-bio.GN"
-   ],
-   "kw_hits": 2,
-   "abstract": "Dynamic programming (DP)-based genome sequence analysis is fundamental to computational genomics, but it remains computationally intensive as genomic data volumes continue to outpace Moore's Law. Existing hardware accelerators often sacrifice programmability and scalability across diverse alignment algorithms. In this work, we present VEGA, a scalable software-hardware co-design that accelerates genome alignment using RISC-V Vector extensions. VEGA introduces specialized vector instructions and three key innovations: a Forefront Stationary dataflow that minimizes off-chip memory access, intersequence parallelism that maximizes SIMD lane utilization, and custom ISA extensions that accelerate core alignment operations. Evaluations show that VEGA achieves up to 15.1x and 9.7x speedups for Edit Distance and Smith-Waterman algorithms over the Ara2-RVV vector baseline, sustaining 10.2x and…",
-   "excerpt": "Dynamic programming (DP)-based genome sequence analysis is fundamental to computational genomics, but it remains computationally intensive as genomic data volumes continue to outpace Moore's Law.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "arch"
-  },
-  {
-   "id": "2611.28607",
-   "title": "BitShare: Sensitivity-Aware Binning and Bit Sharing for Compacting LLM Weight Storage",
-   "url": "https://arxiv.org/abs/2611.28607",
-   "authors": [
-    "Qiuyu Ren",
-    "Sudipta Paria",
-    "Aritra Dasgupta"
-   ],
-   "n_authors": 4,
-   "published": "2026-11-21",
-   "categories": [
-    "cs.LG",
-    "cs.AI",
-    "cs.ET"
-   ],
-   "kw_hits": 2,
-   "abstract": "Decoding with large language models at small batch sizes is limited by memory bandwidth, so the bits stored per weight largely set its cost. Group-wise integer quantization stores every weight of a group at the same precision, although the input channels of a group differ in sensitivity. We present BITSHARE, a codebook-free weight format that keeps the integer grid and the dequantizer of group-wise quantization but varies precision within each group. Sensitivity-aware binning places the channels of each group into three bins at fixed positions, and static bit sharing with optimal bit-value allocation lets the less sensitive weights share their lower bits, each stored once per group or once per pair of weights. A sharing-aware version of GPTQ chooses every stored value, with no fine-tuning and no codebook. BITSHARE has two modes. BITSHARE-U gives every group the same layout, so its…",
-   "excerpt": "Decoding with large language models at small batch sizes is limited by memory bandwidth, so the bits stored per weight largely set its cost.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.27323",
-   "title": "Cruella: A Unified Microscaling and Floating-Point Dot-Product Unit for LLM Inference on FPGAs",
-   "url": "https://arxiv.org/abs/2611.27323",
-   "authors": [
-    "Jinho Yang",
-    "Taehyeong Kim",
-    "Mincheol Cha"
-   ],
-   "n_authors": 15,
-   "published": "2026-11-20",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "The number formats that accelerators execute natively are fixed at fabrication, yet large language model (LLM) checkpoints are released with MXFP4 weights in the Microscaling (MX) formats standardized in 2023. FPGAs adopt new formats through bitstreams. However, to the best of our knowledge, no deployed FPGA LLM accelerator executes MXFP4 weights alongside BF16 products. We characterize the decoding of MXFP4 checkpoints, whose layers alternate between MXFP4$\\times$BF16 products and BF16$\\times$BF16 products of attention and BF16 layers. With a BF16 KV cache, BF16$\\times$BF16 products take 56%-77% of the datapath time, during which a separate MXFP4 unit idles. We present Cruella, whose unified dot-product unit (UDPU) executes both product types on one DSP array and reduction pipeline. First, per-group pre-alignment keeps this pipeline at the BF16 width and changes perplexity by at most…",
-   "excerpt": "The number formats that accelerators execute natively are fixed at fabrication, yet large language model (LLM) checkpoints are released with MXFP4 weights in the Microscaling (MX) formats standardized in 2023.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1631,
+   "cited_by": 1633,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -951,7 +946,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1118,
+   "cited_by": 1121,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -983,7 +978,7 @@
   {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 442,
+   "cited_by": 444,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -1063,7 +1058,7 @@
   {
    "title": "Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System",
    "year": 2022,
-   "cited_by": 342,
+   "cited_by": 343,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2022.3174101",
    "query": "processing-in-memory",
@@ -1221,7 +1216,7 @@
   {
    "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
    "year": 2023,
-   "cited_by": 218,
+   "cited_by": 219,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2023.3246491",
    "query": "RISC-V",
@@ -1237,7 +1232,7 @@
   {
    "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
    "year": 2020,
-   "cited_by": 218,
+   "cited_by": 219,
    "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
    "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
    "query": "RISC-V",
@@ -1413,6 +1408,42 @@
  ],
  "news": [
   {
+   "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+   "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+   "source": "EE Times",
+   "published": "2026-12-04T08:52:11+00:00",
+   "desc": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
+   "excerpt": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
+   "tag": "package"
+  },
+  {
+   "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
+   "url": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+   "source": "EE Times",
+   "published": "2026-12-04T08:39:28+00:00",
+   "desc": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions.",
+   "excerpt": "Experts from TNO and SES offer perspectives on satellite quantum key distribution.",
+   "tag": null
+  },
+  {
+   "title": "Chip Industry Week In Review",
+   "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-04T08:01:46+00:00",
+   "desc": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.",
+   "excerpt": "Mr.",
+   "tag": "industry"
+  },
+  {
+   "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+   "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+   "source": "EE Times",
+   "published": "2026-12-03T21:16:52+00:00",
+   "desc": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge.",
+   "excerpt": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge.",
+   "tag": null
+  },
+  {
    "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
    "url": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
    "source": "The Next Platform",
@@ -1534,8 +1565,8 @@
    "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
    "source": "Semiconductor Engineering",
    "published": "2026-12-03T08:01:21+00:00",
-   "desc": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications.",
-   "excerpt": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications.",
+   "desc": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
+   "excerpt": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
    "tag": null
   },
   {
@@ -1584,33 +1615,6 @@
    "tag": null
   },
   {
-   "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
-   "url": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
-   "source": "EE Times",
-   "published": "2026-12-02T20:31:36+00:00",
-   "desc": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging.",
-   "excerpt": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging.",
-   "tag": null
-  },
-  {
-   "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
-   "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
-   "source": "EE Times",
-   "published": "2026-12-02T19:31:29+00:00",
-   "desc": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS.",
-   "excerpt": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS.",
-   "tag": null
-  },
-  {
-   "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
-   "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
-   "source": "EE Times",
-   "published": "2026-12-02T16:35:17+00:00",
-   "desc": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics.",
-   "excerpt": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics.",
-   "tag": null
-  },
-  {
    "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
    "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
    "source": "The Next Platform",
@@ -1618,15 +1622,6 @@
    "desc": "",
    "excerpt": "",
    "tag": "memory"
-  },
-  {
-   "title": "Prepared For The Quantum Age",
-   "url": "https://semiengineering.com/prepared-for-the-quantum-age/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-02T08:03:17+00:00",
-   "desc": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations.",
-   "excerpt": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations.",
-   "tag": null
   },
   {
    "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
