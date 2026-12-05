@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-04T10:29:28+00:00",
+ "updated": "2026-12-05T02:44:57+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -1399,6 +1399,78 @@
  ],
  "news": [
   {
+   "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+   "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T18:29:09+00:00",
+   "desc": "Insider Brief PRESS RELEASE — The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum computing. Under the guidance of the UAE Cyber Security Council, the initiative will",
+   "excerpt": "Insider Brief PRESS RELEASE — The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities…",
+   "tag": "industry"
+  },
+  {
+   "title": "Florida State University Opens Quantum Networking Testbed",
+   "url": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T15:26:56+00:00",
+   "desc": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first multi-node, heterogeneous quantum networking testbed in Florida. According",
+   "excerpt": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported.",
+   "tag": "comm"
+  },
+  {
+   "title": "A Review on carbon-based quantum dots in diesel engine applications",
+   "url": "https://physicsworld.com/a/a-review-on-carbon-based-quantum-dots-in-diesel-engine-applications/",
+   "source": "Physics World",
+   "published": "2026-12-04T15:12:03+00:00",
+   "desc": "Interview with Dr Jong Boon Ooi from Monash University Malaysia about their recent Review article",
+   "excerpt": "Interview with Dr Jong Boon Ooi from Monash University Malaysia about their recent Review article",
+   "tag": null
+  },
+  {
+   "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
+   "url": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T14:13:45+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are.",
+   "excerpt": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics.",
+   "tag": "comm"
+  },
+  {
+   "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+   "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T13:10:26+00:00",
+   "desc": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now,",
+   "excerpt": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography.",
+   "tag": "comm"
+  },
+  {
+   "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
+   "url": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T12:59:11+00:00",
+   "desc": "Insider Brief PRESS RELEASE — EigenQ, Inc. (“EigenQ”) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (“SVAQ”) today announced that the U.S. Securities and Exchange Commission (the “SEC”) has declared effective the registration statement on Form S-4 (the “Registration Statement”) relating to their previously announced proposed business combination (the “Business Combination”) on December 3, 2026. The",
+   "excerpt": "Insider Brief PRESS RELEASE — EigenQ, Inc.",
+   "tag": "industry"
+  },
+  {
+   "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+   "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T10:30:36+00:00",
+   "desc": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to develop specialised chips and pilot their technologies as",
+   "excerpt": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a…",
+   "tag": null
+  },
+  {
+   "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
+   "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-04T09:56:20+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remediation priorities. The launch comes amid urgent calls from global agencies and tech leaders to accelerate PQC",
+   "excerpt": "Insider Brief PRESS RELEASE — Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an…",
+   "tag": "comm"
+  },
+  {
    "title": "Quantum position verification could help outwit hackers",
    "url": "https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/",
    "source": "Physics World",
@@ -1432,69 +1504,6 @@
    "published": "2026-12-04T08:46:26+00:00",
    "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). The value of the agreement attributable to the Company amounts to nearly",
    "excerpt": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure…",
-   "tag": "comm"
-  },
-  {
-   "title": "Former NSA, CIA and Cyber Command Leaders Join Symmatrics Boards",
-   "url": "https://thequantuminsider.com/2026/12/04/symmatrics-appoints-former-nsa-cia-director-advisory-board/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T08:40:10+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Symmatrics, Inc., a pioneering AI-resistant and quantum-secure cybersecurity company, today announced three high-profile appointments to its Board of Directors and Strategic Advisory Board, bringing together some of the nation’s most experienced intelligence, cybersecurity and enterprise technology leaders. The appointments include General Michael V. Hayden, former Director of the National Security",
-   "excerpt": "Insider Brief PRESS RELEASE — Symmatrics, Inc., a pioneering AI-resistant and quantum-secure cybersecurity company, today announced three high-profile appointments to its Board of Directors and Strategic Advisory Board,…",
-   "tag": null
-  },
-  {
-   "title": "Atom Computing Expands Boulder Facilities with $200 Million Investment",
-   "url": "https://thequantuminsider.com/2026/12/03/atom-computing-boulder-expansion-200-million-investment/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T15:30:00+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Atom Computing, a leader in scalable neutral-atom quantum computing, today announced a significant expansion of its Boulder, Colorado operations. The company has entered into agreements for 73,000 square feet of new facilities at Flatiron Park, including approximately 60,000 square feet with BioMed Realty and 13,000 square feet with Crescent Real",
-   "excerpt": "Insider Brief PRESS RELEASE — Atom Computing, a leader in scalable neutral-atom quantum computing, today announced a significant expansion of its Boulder, Colorado operations.",
-   "tag": "industry"
-  },
-  {
-   "title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
-   "url": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T14:35:12+00:00",
-   "desc": "Guest Post by Dr. Jonathan Chang, Director, 0G Foundation A bank deciding how to send a mortgage application to an outside verification firm is making a judgment about quantum computing, even if the subject never comes up in the meeting. The file might include a passport, a credit history, several years of earnings and the",
-   "excerpt": "Guest Post by Dr.",
-   "tag": null
-  },
-  {
-   "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
-   "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T14:02:05+00:00",
-   "desc": "Insider Brief PRESS RELEASE — With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant. The three-year project, coordinated by Pasqal, combines quantum algorithm architecture with neutral atom quantum hardware and is the only quantum computing project",
-   "excerpt": "Insider Brief PRESS RELEASE — With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant.",
-   "tag": "industry"
-  },
-  {
-   "title": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
-   "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T12:43:28+00:00",
-   "desc": "insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, and the Centre for Development of Advanced Computing (C-DAC) today announced the signing of a Memorandum of Understanding (MoU) to explore quantum technologies in India. C-DAC is an autonomous scientific society under the Ministry of Electronics and Information Technology",
-   "excerpt": "insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, and the Centre for Development of Advanced Computing (C-DAC) today announced the signing of a Memorandum of…",
-   "tag": "industry"
-  },
-  {
-   "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
-   "url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T12:30:46+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Classiq, a leading quantum computing software company, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership. Under the agreement, Carahsoft will serve as Classiq’s Public Sector distributor, making the company’s enterprise-grade quantum software available to the Public Sector through Carahsoft’s reseller partners and The Interlocal",
-   "excerpt": "Insider Brief PRESS RELEASE — Classiq, a leading quantum computing software company, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced a partnership.",
-   "tag": "industry"
-  },
-  {
-   "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
-   "url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-03T11:13:38+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control and monitoring. The partnership will focus on integrating Creotech Quantum’s quantum key",
-   "excerpt": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity…",
    "tag": "comm"
   },
   {

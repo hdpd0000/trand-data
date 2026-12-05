@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-04T10:29:28+00:00",
+ "updated": "2026-12-05T02:44:57+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -1408,6 +1408,51 @@
  ],
  "news": [
   {
+   "title": "Breaking barriers with Elastic",
+   "url": "https://intelligence.theregister.com/paper/view/21425",
+   "source": "The Next Platform",
+   "published": "2026-12-05T00:00:00+00:00",
+   "desc": "Enterprise organizations in all industries are facing rapidly changing market conditions",
+   "excerpt": "Enterprise organizations in all industries are facing rapidly changing market conditions",
+   "tag": null
+  },
+  {
+   "title": "Teaching Robots to Read the Room",
+   "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+   "source": "EE Times",
+   "published": "2026-12-04T23:00:00+00:00",
+   "desc": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
+   "excerpt": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
+   "tag": null
+  },
+  {
+   "title": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
+   "url": "https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
+   "source": "The Next Platform",
+   "published": "2026-12-04T19:38:01+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": null
+  },
+  {
+   "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
+   "url": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
+   "source": "EE Times",
+   "published": "2026-12-04T15:00:00+00:00",
+   "desc": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, but deploying these capabilities on-device introduces significant challenges in compute performance, power consumption, and software complexity. This paper explores how SiMa.ai’s",
+   "excerpt": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently.",
+   "tag": null
+  },
+  {
+   "title": "U.S. Manufacturing Activity Sustains Expansion in November",
+   "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+   "source": "EE Times",
+   "published": "2026-12-04T14:26:55+00:00",
+   "desc": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady.",
+   "excerpt": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady.",
+   "tag": null
+  },
+  {
    "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
    "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
    "source": "EE Times",
@@ -1426,11 +1471,20 @@
    "tag": null
   },
   {
+   "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+   "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-04T08:01:51+00:00",
+   "desc": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
+   "excerpt": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
+   "tag": "package"
+  },
+  {
    "title": "Chip Industry Week In Review",
    "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
    "source": "Semiconductor Engineering",
    "published": "2026-12-04T08:01:46+00:00",
-   "desc": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.",
+   "desc": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.",
    "excerpt": "Mr.",
    "tag": "industry"
   },
@@ -1534,15 +1588,6 @@
    "tag": null
   },
   {
-   "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-   "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:01:51+00:00",
-   "desc": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
-   "excerpt": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
-   "tag": "package"
-  },
-  {
    "title": "Are Automobiles Physical AI?",
    "url": "https://semiengineering.com/are-automobiles-physical-ai/",
    "source": "Semiconductor Engineering",
@@ -1576,42 +1621,6 @@
    "published": "2026-12-03T00:34:57+00:00",
    "desc": "",
    "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "Where Does AI Belong in Your SOC?",
-   "url": "https://intelligence.theregister.com/paper/view/21415",
-   "source": "The Next Platform",
-   "published": "2026-12-03T00:00:00+00:00",
-   "desc": "A mental model for deciding where to implement AI in the threat lifecycle and where humans should remain",
-   "excerpt": "A mental model for deciding where to implement AI in the threat lifecycle and where humans should remain",
-   "tag": "arch"
-  },
-  {
-   "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
-   "url": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-   "source": "EE Times",
-   "published": "2026-12-02T21:10:51+00:00",
-   "desc": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents.",
-   "excerpt": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents.",
-   "tag": null
-  },
-  {
-   "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
-   "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-   "source": "EE Times",
-   "published": "2026-12-02T20:58:04+00:00",
-   "desc": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses.",
-   "excerpt": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses.",
-   "tag": null
-  },
-  {
-   "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
-   "url": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
-   "source": "EE Times",
-   "published": "2026-12-02T20:46:00+00:00",
-   "desc": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure.",
-   "excerpt": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure.",
    "tag": null
   },
   {
@@ -1691,15 +1700,6 @@
    "url": "https://www.nextplatform.com/ai/2026/11/23/jensen-huang-back-in-charge-of-nvidia/5311691",
    "source": "The Next Platform",
    "published": "2026-11-23T14:56:29+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": "industry"
-  },
-  {
-   "title": "Casing The HPC And AI-Sci Market With Hyperion Research",
-   "url": "https://www.nextplatform.com/hpc/2026/11/20/casing-the-hpc-and-ai-sci-market-with-hyperion-research/5311388",
-   "source": "The Next Platform",
-   "published": "2026-11-20T15:49:32+00:00",
    "desc": "",
    "excerpt": "",
    "tag": "industry"
