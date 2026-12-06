@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-05T02:44:57+00:00",
+ "updated": "2026-12-06T01:59:48+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -47,9 +47,9 @@
    "kw_hits": 4,
    "abstract": "Quantum error correction protects quantum information from noise, but typically requires many physical qubits to encode each logical qubit, linked by entangling gates that are often the noisiest operations in a processor. Encoding a logical qubit in the many internal states of a single atom reduces this overhead and has protected quantum memories beyond break-even. Entangling gates, however, act via shared degrees of freedom and produce correlated errors, and no single-atom code has yet protected against them. Here we demonstrate a gate set for spin-cat logical qubits encoded in single trapped ions, with an entangling gate designed such that its own errors are detectable or correctable by the code. The gate couples each ion to the shared motional mode via the same internal-state operator the code protects from, so motional errors appear as powers of that operator on each ion and can be…",
    "excerpt": "Quantum error correction protects quantum information from noise, but typically requires many physical qubits to encode each logical qubit, linked by entangling gates that are often the noisiest operations in a…",
-   "cited_by": 0,
+   "cited_by": 1,
    "venue": "arXiv",
-   "score": 8.0,
+   "score": 8.69,
    "tag": "qec"
   },
   {
@@ -70,8 +70,8 @@
    "kw_hits": 3,
    "abstract": "Integer factorization is a central example of the computational advantage offered by quantum algorithms. This motivates the study of opportunities for resource reduction in structured factoring problems that retain a demanding classical computational task. One such problem is the square-free decomposition of integers, which has received much attention in computational number theory and cryptography literature. Building on earlier works by Li et al. (2012) and Kahanamoku-Meyer et al. (2025) we have designed an improved factoring algorithm with half as many qubits and half as many Toffoli gates. Central to these factoring algorithms is a Jacobi symbol computation procedure. In order to reduce the qubit and gate-count of the Jacobi symbol computing algorithm we have developed a pre-processing procedure using the recently developed non-restoring division algorithm of Mukhopadhyay et al.…",
    "excerpt": "Integer factorization is a central example of the computational advantage offered by quantum algorithms.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 6.0,
    "tag": "algo"
   },
@@ -115,8 +115,8 @@
    "kw_hits": 2,
    "abstract": "High-rate quantum error-correcting codes offer a promising path to low-overhead fault-tolerant quantum computation. Logical memories and Clifford operations on such codes are now well developed, yet preparing magic states on them remains costly. In this work, we achieve resource-efficient magic state cultivation on bicycle chain codes, a family of high-rate self-dual quantum low-density parity-check codes with transversal global Clifford gates. We cultivate $|T\\rangle$ states on Steane codes and load them into a bicycle chain code via direct, measurement-based code switching. A global double check, followed by a second code switch into a higher-distance code, further boosts the fidelity. Under circuit-level depolarizing noise at $p = 0.1\\%$, a single switch with soft-output postselection on the $[[42,6,6]]$ code achieves a per-$T$-state error rate of $4.3\\times10^{-7}$, supporting…",
    "excerpt": "High-rate quantum error-correcting codes offer a promising path to low-overhead fault-tolerant quantum computation.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "qec"
   },
@@ -455,6 +455,28 @@
    "tag": null
   },
   {
+   "id": "2612.02387",
+   "title": "Ideal or classical? An IQP-based test for quantum processors",
+   "url": "https://arxiv.org/abs/2612.02387",
+   "authors": [
+    "Petr Ptáček",
+    "Nur Keleşoğlu",
+    "Ryszard Kukulski"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-01",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Quantum processors now approach 100-200 qubits, are expected to become fault-tolerant in this regime, and are mostly accessed as cloud services. This raises a practical question for the near future: how can a classical client check that a remote device behaves like an ideal quantum processor rather than a classical adversary forging its output? Cryptographic tests need circuits beyond early fault-tolerant devices, cross-entropy benchmarking needs exponential classical computation, and circuits with planted secrets expose their structure publicly. We propose a test based on instantaneous quantum polynomial-time (IQP) circuits that plants no secret: all circuit angles are drawn independently from one normal distribution, and the verifier privately draws, independently of the circuit, test subsets of size at most $\\lceil\\log_2 n\\rceil$, where $n$ is the number of qubits. The ideal parity…",
+   "excerpt": "Quantum processors now approach 100-200 qubits, are expected to become fault-tolerant in this regime, and are mostly accessed as cloud services.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 2.69,
+   "tag": "hardware"
+  },
+  {
    "id": "2612.00419",
    "title": "Asymptotically good qutrit codes with a transversal single-qutrit non-Clifford gate",
    "url": "https://arxiv.org/abs/2612.00419",
@@ -514,8 +536,8 @@
    "kw_hits": 1,
    "abstract": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial…",
    "excerpt": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": null
   },
@@ -535,8 +557,8 @@
    "kw_hits": 1,
    "abstract": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems. We propose a new construction based on quantum error correction codes. The input is tested via a quantum code, sent through a mixture of unitary errors, and replaced by the maximally mixed state if the test fails. The minimum output entropy of this channel is not additive when the errors are approximately distinguishable on every codeword and the rate of the code is far beyond the quantum Hamming bound, and we express this balance relation by an inequality involving code rate and correctability. As an example, we present a stabilizer code with five checks on 50 qubits and $2^{17}$ deterministic unitary errors that satisfy this inequality, thereby establishing a deterministic construction on a 50-qubit system, significantly…",
    "excerpt": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": "qec"
   },
@@ -558,8 +580,8 @@
    "kw_hits": 1,
    "abstract": "Multi-level entangling gates, which entangle large manifolds of internal states of trapped ions, are an emerging tool for increasing the performance of a quantum system without increasing the number of ions. However, these gates are especially sensitive to breakdown of the Lamb-Dicke approximation, exhibiting large infidelities even in the absence of experimental noise. In this work, we present an efficient, fifth-order Magnus expansion scheme that finds pulse sequences minimizing this infidelity. We provide numerical results showing a two-order-of-magnitude infidelity reduction for certain multi-level gates. We also experimentally verify these pulse sequences in single-ion experiments, showing that the phase-space trajectories of three internal states can be made insensitive to out-of-Lamb-Dicke effects. These results establish our pulse shaping scheme as a practical route to…",
    "excerpt": "Multi-level entangling gates, which entangle large manifolds of internal states of trapped ions, are an emerging tool for increasing the performance of a quantum system without increasing the number of ions.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": "hardware"
   },
@@ -581,8 +603,8 @@
    "kw_hits": 1,
    "abstract": "In this work, a quantum architecture search framework for approximate quantum state preparation (QSP) is proposed. QSP is a challenging task, since the search space grows exponentially with the number of qubits, making the identification of the optimal circuit non-trivial. To address this problem, curriculum learning and reinforcement learning are employed through an agent based on proximal policy optimization and an actor-critic architecture. The objective of the agent is to identify an approximation of $10^{-2}$ of the target state while simultaneously minimizing the number of gates used. At each step, the agent appends a new gate to the circuit and recomputes the fidelity between the approximated state and the target state. Various experiments were conducted on predefined quantum states, specifically W and Dicke$_2$ states, and on randomly generated states.",
    "excerpt": "In this work, a quantum architecture search framework for approximate quantum state preparation (QSP) is proposed.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": null
   },
@@ -605,8 +627,8 @@
    "kw_hits": 1,
    "abstract": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times. To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework…",
    "excerpt": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": "arch"
   },
@@ -627,8 +649,8 @@
    "kw_hits": 1,
    "abstract": "The code states of a topological quantum code can be written as a tensor network on its Tanner graph. For the toric code, this network is already a projected entangled-pair state (PEPS), with one tensor per unit cell that is joined only to its nearest neighbors. For bivariate bicycle (BB) codes, candidates for quantum memories with a high encoding rate, it is not, because their checks reach several cells away. Here we construct an explicit PEPS, the Steiner PEPS, for the logical computational basis states of every BB code. Its tensor is read off from the two polynomials that define the code and is the same on every torus; for the [[144,12,12]] gross code, its bond dimension is 8, the smallest that the entanglement of the code state allows on large tori. With bonds this small, a transfer matrix contracts the PEPS exactly, and maximum-likelihood decoding gives the optimal logical error…",
    "excerpt": "The code states of a topological quantum code can be written as a tensor network on its Tanner graph.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": "qec"
   },
@@ -649,8 +671,8 @@
    "kw_hits": 1,
    "abstract": "We study the computational complexity of solving differential equations $dX(t)/dt=f(X(t))$, where $X(t)$ is an $N$-dimensional vector and $f$ is a homogeneous quadratic map. The problem is to estimate a scalar observable function of the solution $X(T)$ for a given initial condition $X(0)$ and a final time $T$. We also consider a noisy version of this problem where both the equation and the initial condition are perturbed with Gaussian noise. In the noisy problem, the goal is to estimate the expected value of the observable function over the noise. We show that for a broad class of such observable estimation problems, specified succinctly by classical circuits of size $poly(\\log N)$, the original noise-free problem is hard for the complexity class $PP=PostBQP$ while the noisy problem is $BQP$-complete. Assuming widely believed separations between complexity classes, our results provide…",
    "excerpt": "We study the computational complexity of solving differential equations $dX(t)/dt=f(X(t))$, where $X(t)$ is an $N$-dimensional vector and $f$ is a homogeneous quadratic map.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": "algo"
   },
@@ -674,8 +696,8 @@
    "kw_hits": 1,
    "abstract": "We present the first study of the ground state of $(3{+}1)$-dimensional SU(2) Hamiltonian lattice gauge theory with staggered fermions in the hardcore-gluon truncation, using gauge-invariant dressed sites and tree tensor networks (TTNs). Solving the non-Abelian Gauss law at every vertex gives a local Hamiltonian with site dimensions $13$, $30$, $72$, and $178$ at corner, edge, face, and bulk vertices. On a $4\\times4\\times4$ lattice, which corresponds to $384$ qubits, we follow the electric, magnetic, and particle densities, the entanglement and bounds on nonlocal magic from strong to weak coupling. Exact diagonalization of the $2\\times2\\times2$ lattice shows that the entanglement comes from mesons (quark--antiquark pairs joined by flux through the cut) at strong coupling and from closed flux loops that pierce the cut at weak coupling; the two channels exchange dominance at…",
    "excerpt": "We present the first study of the ground state of $(3{+}1)$-dimensional SU(2) Hamiltonian lattice gauge theory with staggered fermions in the hardcore-gluon truncation, using gauge-invariant dressed sites and tree…",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 2.0,
    "tag": null
   },
@@ -817,28 +839,6 @@
    "tag": null
   },
   {
-   "id": "2612.02387",
-   "title": "Ideal or classical? An IQP-based test for quantum processors",
-   "url": "https://arxiv.org/abs/2612.02387",
-   "authors": [
-    "Petr Ptáček",
-    "Nur Keleşoğlu",
-    "Ryszard Kukulski"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-01",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Quantum processors now approach 100-200 qubits, are expected to become fault-tolerant in this regime, and are mostly accessed as cloud services. This raises a practical question for the near future: how can a classical client check that a remote device behaves like an ideal quantum processor rather than a classical adversary forging its output? Cryptographic tests need circuits beyond early fault-tolerant devices, cross-entropy benchmarking needs exponential classical computation, and circuits with planted secrets expose their structure publicly. We propose a test based on instantaneous quantum polynomial-time (IQP) circuits that plants no secret: all circuit angles are drawn independently from one normal distribution, and the verifier privately draws, independently of the circuit, test subsets of size at most $\\lceil\\log_2 n\\rceil$, where $n$ is the number of qubits. The ideal parity…",
-   "excerpt": "Quantum processors now approach 100-200 qubits, are expected to become fault-tolerant in this regime, and are mostly accessed as cloud services.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "hardware"
-  },
-  {
    "id": "2612.02264",
    "title": "Resource-efficient quantum simulation of $(2+1)$-dimensional $\\mathbb{Z}_d$ lattice gauge theory using qudits",
    "url": "https://arxiv.org/abs/2612.02264",
@@ -932,7 +932,7 @@
   {
    "title": "Surface codes: Towards practical large-scale quantum computation",
    "year": 2012,
-   "cited_by": 4209,
+   "cited_by": 4215,
    "venue": "Physical Review A",
    "url": "https://doi.org/10.1103/physreva.86.032324",
    "query": "surface code",
@@ -948,7 +948,7 @@
   {
    "title": "Superconducting quantum circuits at the surface code threshold for fault tolerance",
    "year": 2014,
-   "cited_by": 2176,
+   "cited_by": 2177,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/nature13171",
    "query": "surface code",
@@ -964,7 +964,7 @@
   {
    "title": "Quantum error correction below the surface code threshold",
    "year": 2024,
-   "cited_by": 2159,
+   "cited_by": 2163,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-024-08449-y",
    "query": "quantum error correction",
@@ -980,7 +980,7 @@
   {
    "title": "Quantum error correction for quantum memories",
    "year": 2015,
-   "cited_by": 2147,
+   "cited_by": 2150,
    "venue": "Reviews of Modern Physics",
    "url": "https://doi.org/10.1103/revmodphys.87.307",
    "query": "quantum error correction",
@@ -994,7 +994,7 @@
   {
    "title": "Suppressing quantum errors by scaling a surface code logical qubit",
    "year": 2023,
-   "cited_by": 1927,
+   "cited_by": 1928,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-022-05434-1",
    "query": "surface code",
@@ -1010,7 +1010,7 @@
   {
    "title": "Surface code quantum computing by lattice surgery",
    "year": 2012,
-   "cited_by": 1138,
+   "cited_by": 1140,
    "venue": "New Journal of Physics",
    "url": "https://doi.org/10.1088/1367-2630/14/12/123011",
    "query": "surface code",
@@ -1026,7 +1026,7 @@
   {
    "title": "Bulk locality and quantum error correction in AdS/CFT",
    "year": 2015,
-   "cited_by": 1091,
+   "cited_by": 1092,
    "venue": "Journal of High Energy Physics",
    "url": "https://doi.org/10.1007/jhep04(2015)163",
    "query": "quantum error correction",
@@ -1042,7 +1042,7 @@
   {
    "title": "Realizing repeated quantum error correction in a distance-three surface code",
    "year": 2022,
-   "cited_by": 1068,
+   "cited_by": 1069,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-022-04566-8",
    "query": "quantum error correction",
@@ -1058,7 +1058,7 @@
   {
    "title": "Quantum error correction for beginners",
    "year": 2013,
-   "cited_by": 987,
+   "cited_by": 989,
    "venue": "Reports on Progress in Physics",
    "url": "https://doi.org/10.1088/0034-4885/76/7/076001",
    "query": "quantum error correction",
@@ -1074,7 +1074,7 @@
   {
    "title": "A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery",
    "year": 2019,
-   "cited_by": 978,
+   "cited_by": 981,
    "venue": "Quantum",
    "url": "https://doi.org/10.22331/q-2019-03-05-128",
    "query": "surface code",
@@ -1088,7 +1088,7 @@
   {
    "title": "Real-time quantum error correction beyond break-even",
    "year": 2023,
-   "cited_by": 738,
+   "cited_by": 741,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-023-05782-6",
    "query": "quantum error correction",
@@ -1120,7 +1120,7 @@
   {
    "title": "Quantum error correction in a solid-state hybrid spin register",
    "year": 2014,
-   "cited_by": 707,
+   "cited_by": 708,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/nature12919",
    "query": "quantum error correction",
@@ -1136,7 +1136,7 @@
   {
    "title": "Application of a Resource Theory for Magic States to Fault-Tolerant Quantum Computing",
    "year": 2017,
-   "cited_by": 678,
+   "cited_by": 681,
    "venue": "Physical Review Letters",
    "url": "https://doi.org/10.1103/physrevlett.118.090501",
    "query": "fault-tolerant quantum computing",
@@ -1167,7 +1167,7 @@
   {
    "title": "Quantum error correction: an introductory guide",
    "year": 2019,
-   "cited_by": 637,
+   "cited_by": 638,
    "venue": "Contemporary Physics",
    "url": "https://doi.org/10.1080/00107514.2019.1667078",
    "query": "quantum error correction",
@@ -1213,7 +1213,7 @@
   {
    "title": "The Ryu–Takayanagi Formula from Quantum Error Correction",
    "year": 2017,
-   "cited_by": 548,
+   "cited_by": 549,
    "venue": "Communications in Mathematical Physics",
    "url": "https://doi.org/10.1007/s00220-017-2904-z",
    "query": "quantum error correction",
@@ -1287,6 +1287,21 @@
    "tag": "qec"
   },
   {
+   "title": "Low-distance surface codes under realistic quantum noise",
+   "year": 2014,
+   "cited_by": 428,
+   "venue": "Physical Review A",
+   "url": "https://doi.org/10.1103/physreva.90.062320",
+   "query": "surface code",
+   "authors": [
+    "Yu Tomita",
+    "Krysta M. Svore"
+   ],
+   "abstract": "Experimental implementation of the surface code will be a significant milestone for quantum computing. We develop a circuit and a decoder targeted for near-term implementation of a distance-3 surface code. We simulate the code under amplitude and phase damping and compare the threshold to a Pauli-twirl approximation. We find that the approximation yields a pessimistic threshold estimate. From numerical Monte Carlo simulations, we identify the gate and measurement speeds required to achieve reliable error correction. For superconductor devices, a qubit encoded in a 17-qubit surface code demonstrates a lower error rate than an unencoded qubit assuming gate times of 5--40 ns and ${T}_{1}$ times of at least 1--2 $\\ensuremath{\\mu}\\mathrm{s}$. If ${T}_{1}\\ensuremath{\\ge}10$ ns, the difference is significant and can be experimentally measured, allowing near-term implementation and verification…",
+   "excerpt": "Experimental implementation of the surface code will be a significant milestone for quantum computing.",
+   "tag": "qec"
+  },
+  {
    "title": "Repeated quantum error detection in a surface code",
    "year": 2020,
    "cited_by": 427,
@@ -1303,24 +1318,9 @@
    "tag": "qec"
   },
   {
-   "title": "Low-distance surface codes under realistic quantum noise",
-   "year": 2014,
-   "cited_by": 427,
-   "venue": "Physical Review A",
-   "url": "https://doi.org/10.1103/physreva.90.062320",
-   "query": "surface code",
-   "authors": [
-    "Yu Tomita",
-    "Krysta M. Svore"
-   ],
-   "abstract": "Experimental implementation of the surface code will be a significant milestone for quantum computing. We develop a circuit and a decoder targeted for near-term implementation of a distance-3 surface code. We simulate the code under amplitude and phase damping and compare the threshold to a Pauli-twirl approximation. We find that the approximation yields a pessimistic threshold estimate. From numerical Monte Carlo simulations, we identify the gate and measurement speeds required to achieve reliable error correction. For superconductor devices, a qubit encoded in a 17-qubit surface code demonstrates a lower error rate than an unencoded qubit assuming gate times of 5--40 ns and ${T}_{1}$ times of at least 1--2 $\\ensuremath{\\mu}\\mathrm{s}$. If ${T}_{1}\\ensuremath{\\ge}10$ ns, the difference is significant and can be experimentally measured, allowing near-term implementation and verification…",
-   "excerpt": "Experimental implementation of the surface code will be a significant milestone for quantum computing.",
-   "tag": "qec"
-  },
-  {
    "title": "Quantum error correction and universal gate set operation on a binomial bosonic logical qubit",
    "year": 2019,
-   "cited_by": 413,
+   "cited_by": 414,
    "venue": "Nature Physics",
    "url": "https://doi.org/10.1038/s41567-018-0414-3",
    "query": "quantum error correction",
@@ -1352,7 +1352,7 @@
   {
    "title": "Erasure conversion for fault-tolerant quantum computing in alkaline earth Rydberg atom arrays",
    "year": 2022,
-   "cited_by": 378,
+   "cited_by": 379,
    "venue": "Nature Communications",
    "url": "https://doi.org/10.1038/s41467-022-32094-6",
    "query": "fault-tolerant quantum computing",
@@ -1399,6 +1399,78 @@
  ],
  "news": [
   {
+   "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T15:44:43+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology –",
+   "excerpt": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities.",
+   "tag": null
+  },
+  {
+   "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+   "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T15:39:11+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK’s government program delivered by Innovate UK, to accelerate the development, validation and",
+   "excerpt": "Insider Brief PRESS RELEASE — Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc.",
+   "tag": "industry"
+  },
+  {
+   "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+   "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T15:26:51+00:00",
+   "desc": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today announces it has been awarded a significant contract under ProQure,",
+   "excerpt": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the…",
+   "tag": "qec"
+  },
+  {
+   "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+   "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T15:17:20+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is supported through ProQure, the UK government’s program, developed and delivered",
+   "excerpt": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom.",
+   "tag": "industry"
+  },
+  {
+   "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+   "url": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T13:10:00+00:00",
+   "desc": "Guest Post by Komala S Madineedi What’s working, what’s missing, and the signals that could mark the quantum industry’s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data center: how technology stacks develop, complexity becomes abstracted, and economic",
+   "excerpt": "Guest Post by Komala S Madineedi What’s working, what’s missing, and the signals that could mark the quantum industry’s next stage of development.",
+   "tag": null
+  },
+  {
+   "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+   "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T12:05:30+00:00",
+   "desc": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow, and deploy world-leading quantum computing capability in the UK. With this award,",
+   "excerpt": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing.",
+   "tag": "industry"
+  },
+  {
+   "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
+   "url": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T10:55:00+00:00",
+   "desc": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials in the US, the UK and Germany stressed there is no immediate, widespread threat, these",
+   "excerpt": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National…",
+   "tag": "comm"
+  },
+  {
+   "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+   "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-05T10:10:24+00:00",
+   "desc": "Insider Brief PRESS RELEASE — Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advances Aegiq’s ambition to bring quantum computing from warehouse-scale facilities into server racks, enabling",
+   "excerpt": "Insider Brief PRESS RELEASE — Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future…",
+   "tag": null
+  },
+  {
    "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
    "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
    "source": "The Quantum Insider",
@@ -1426,51 +1498,6 @@
    "tag": null
   },
   {
-   "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
-   "url": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T14:13:45+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are.",
-   "excerpt": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics.",
-   "tag": "comm"
-  },
-  {
-   "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-   "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T13:10:26+00:00",
-   "desc": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now,",
-   "excerpt": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography.",
-   "tag": "comm"
-  },
-  {
-   "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-   "url": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T12:59:11+00:00",
-   "desc": "Insider Brief PRESS RELEASE — EigenQ, Inc. (“EigenQ”) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (“SVAQ”) today announced that the U.S. Securities and Exchange Commission (the “SEC”) has declared effective the registration statement on Form S-4 (the “Registration Statement”) relating to their previously announced proposed business combination (the “Business Combination”) on December 3, 2026. The",
-   "excerpt": "Insider Brief PRESS RELEASE — EigenQ, Inc.",
-   "tag": "industry"
-  },
-  {
-   "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
-   "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T10:30:36+00:00",
-   "desc": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to develop specialised chips and pilot their technologies as",
-   "excerpt": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a…",
-   "tag": null
-  },
-  {
-   "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
-   "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T09:56:20+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of cryptographic strength, recovery speed, and remediation priorities. The launch comes amid urgent calls from global agencies and tech leaders to accelerate PQC",
-   "excerpt": "Insider Brief PRESS RELEASE — Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an…",
-   "tag": "comm"
-  },
-  {
    "title": "Quantum position verification could help outwit hackers",
    "url": "https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/",
    "source": "Physics World",
@@ -1478,33 +1505,6 @@
    "desc": "Procedure can verify that untrusted parties are where they say they are – or prove that they're lying",
    "excerpt": "Procedure can verify that untrusted parties are where they say they are – or prove that they're lying",
    "tag": null
-  },
-  {
-   "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
-   "url": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T09:34:34+00:00",
-   "desc": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecurity vendor can call its product “quantum-safe”",
-   "excerpt": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data.",
-   "tag": null
-  },
-  {
-   "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
-   "url": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T08:59:15+00:00",
-   "desc": "Insider Brief PRESS RELEASE — SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the previously announced non-binding letter of intent (the “LOI”) signed on November 18, 2026 with QuintessenceLabs Pty. Ltd. (“QuintessenceLabs”), an Australian",
-   "excerpt": "Insider Brief PRESS RELEASE — SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products,…",
-   "tag": null
-  },
-  {
-   "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
-   "url": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-04T08:46:26+00:00",
-   "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). The value of the agreement attributable to the Company amounts to nearly",
-   "excerpt": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure…",
-   "tag": "comm"
   },
   {
    "title": "Simple crystal validates quantum critical scaling laws",

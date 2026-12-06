@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:44:57+00:00",
+ "updated": "2026-12-06T01:59:48+00:00",
  "status": {
   "semiconductor:arxiv": "ok",
   "semiconductor:openalex-enrich": "ok",
@@ -12,7 +12,7 @@
   "quantum:arxiv": "ok",
   "quantum:openalex-enrich": "ok",
   "quantum:openalex-classics": "ok",
-  "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-04, kept_in_window=10)",
+  "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-05, kept_in_window=10)",
   "feed:Physics World": "ok (parsed=160, newest=2026-12-04, kept_in_window=7)"
  }
 }
