@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-06T01:59:48+00:00",
+ "updated": "2026-12-07T02:12:27+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -110,7 +110,7 @@
     "cs.AR"
    ],
    "kw_hits": 3,
-   "abstract": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cycles. While test cost has been a major driver behind this, 3D integration with high I/O density may also benefit from reduced external pattern application. In this paper, we present \\STAR, a hybrid test generation framework that addresses the above issue by using ATPG-augmented on-chip random patterns to achieve a significant reduction in ATPG pattern count as well as overall test cycles at equivalent fault coverage compared to the same hybrid flow with fully pseudo-random patterns. Each pattern takes its primary-input bits from ATPG and its state bits from an on-chip pseudo-random number generator (PRNG), and is applied without a per-pattern scan load or unload. We show…",
+   "abstract": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cycles. While test cost has been a major driver behind this, 3D integration with high I/O density may also benefit from reduced external pattern application. In this paper, we present HARP, a hybrid test generation framework that addresses the above issue by using ATPG-augmented on-chip random patterns to achieve a significant reduction in ATPG pattern count as well as overall test cycles at equivalent fault coverage compared to the same hybrid flow with fully pseudo-random patterns. Each pattern takes its primary-input bits from ATPG and its state bits from an on-chip pseudo-random number generator (PRNG), and is applied without a per-pattern scan load or unload. We show…",
    "excerpt": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test…",
    "cited_by": 0,
    "venue": "arXiv",
@@ -383,6 +383,31 @@
    "venue": "arXiv",
    "score": 6.0,
    "tag": "accel"
+  },
+  {
+   "id": "2612.06739",
+   "title": "Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning",
+   "url": "https://arxiv.org/abs/2612.06739",
+   "authors": [
+    "Vikrant Jaltare",
+    "Johannes Leugering",
+    "Gert Cauwenberghs"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-04",
+   "categories": [
+    "cs.NE",
+    "cs.AR",
+    "cs.ET",
+    "cs.LG"
+   ],
+   "kw_hits": 2,
+   "abstract": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold. In expectation, the nonlinearity in the activation realized by this state converges to the cumulative density function (CDF) of the underlying noise distribution. Leveraging the cumulant identity of exponential family distributions, we show that computing the XOR between successive samples of these bipolar states in expectation yields the exact derivative of the activation, as the product of the cumulative probability and its complement. These samples can thus be combined for inference in the forward direction, and gradient estimation in the back-propagating direction. We demonstrate this Samples-All-the-WaY (SAWY) framework on multi-layer networks with dense linear weights,…",
+   "excerpt": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
   },
   {
    "id": "2612.05714",
@@ -902,35 +927,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": null
-  },
-  {
-   "id": "2611.29901",
-   "title": "Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution",
-   "url": "https://arxiv.org/abs/2611.29901",
-   "authors": [
-    "Juhyeong Jin",
-    "Hyunjun Cho",
-    "Joo-Young Kim"
-   ],
-   "n_authors": 3,
-   "published": "2026-11-23",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "During multi-agent video reasoning, model weights and per-agent key-value caches can exceed high-bandwidth memory (HBM) capacity. High-bandwidth flash (HBF) adds capacity, but agents still wait for GPU execution. Synapse, an HBM-coordinated near-memory computing architecture, overlaps HBF attention and expert execution with GPU computation across agents. It also reduces dispatch delays and unnecessary refreshes. Across three models, Synapse achieves 48.92-66.60% lower end-to-end latency, up to $2.98\\times$ throughput, and up to 64.48% lower modeled energy per output token than GPU execution with passive HBF. Wear simulations project 46% longer HBF lifetime than block-wide refresh at equal workload rates.",
-   "excerpt": "During multi-agent video reasoning, model weights and per-agent key-value caches can exceed high-bandwidth memory (HBM) capacity.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1633,
+   "cited_by": 1636,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -1090,7 +1093,7 @@
   {
    "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
    "year": 2020,
-   "cited_by": 296,
+   "cited_by": 297,
    "venue": "Electronics",
    "url": "https://doi.org/10.3390/electronics9040670",
    "query": "chiplet",
@@ -1154,7 +1157,7 @@
   {
    "title": "GRIM-Filter: Fast seed location filtering in DNA read mapping using processing-in-memory technologies",
    "year": 2018,
-   "cited_by": 236,
+   "cited_by": 237,
    "venue": "BMC Genomics",
    "url": "https://doi.org/10.1186/s12864-018-4460-0",
    "query": "processing-in-memory",
@@ -1184,22 +1187,6 @@
    "tag": "arch"
   },
   {
-   "title": "PULP-NN: accelerating quantized neural networks on parallel ultra-low-power RISC-V processors",
-   "year": 2019,
-   "cited_by": 227,
-   "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
-   "url": "https://doi.org/10.1098/rsta.2019.0155",
-   "query": "RISC-V",
-   "authors": [
-    "Angelo Garofalo",
-    "Manuele Rusci",
-    "Francesco Conti"
-   ],
-   "abstract": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors. The key innovation in PULP-NN is a set of kernels for quantized neural network inference, targeting byte and sub-byte data types, down to INT-1, tuned for the recent trend toward aggressive quantization in deep neural network inference. The proposed library exploits both the digital signal processing extensions available in the PULP RISC-V processors and the cluster's parallelism, achieving up to 15.5 MACs/cycle on INT-8 and improving performance by up to 63 × with respect to a sequential implementation on a single RISC-V core implementing the baseline RV32IMC ISA. Using PULP-NN, a CIFAR-10 network on an octa-core cluster runs in 30 × and 19.6 × less clock cycles than the current state-of-the-art ARM CMSIS-NN library, running on STM32L4 and STM32H7 MCUs,…",
-   "excerpt": "We present PULP-NN, an optimized computing library for a parallel ultra-low-power tightly coupled cluster of RISC-V processors.",
-   "tag": "arch"
-  },
-  {
    "title": "A Reconfigurable Streaming Deep Convolutional Neural Network Accelerator for Internet of Things",
    "year": 2017,
    "cited_by": 226,
@@ -1214,22 +1201,6 @@
    "abstract": "Convolutional neural network (CNN) offers significant accuracy in image detection. To implement image detection using CNN in the Internet of Things (IoT) devices, a streaming hardware accelerator is proposed. The proposed accelerator optimizes the energy efficiency by avoiding unnecessary data movement. With unique filter decomposition technique, the accelerator can support arbitrary convolution window size. In addition, max-pooling function can be computed in parallel with convolution by using separate pooling unit, thus achieving throughput improvement. A prototype accelerator was implemented in TSMC 65-nm technology with a core size of 5 mm2. The accelerator can support major CNNs and achieve 152GOPS peak throughput and 434GOPS/W energy efficiency at 350 mW, making it a promising hardware accelerator for intelligent IoT devices.",
    "excerpt": "Convolutional neural network (CNN) offers significant accuracy in image detection.",
    "tag": "accel"
-  },
-  {
-   "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
-   "year": 2023,
-   "cited_by": 220,
-   "venue": "IEEE Access",
-   "url": "https://doi.org/10.1109/access.2023.3246491",
-   "query": "RISC-V",
-   "authors": [
-    "Enfang Cui",
-    "Tianzheng Li",
-    "Wei Qian"
-   ],
-   "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
-   "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
-   "tag": "arch"
   },
   {
    "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
@@ -1260,6 +1231,22 @@
    "abstract": "As data movement operations and power-budget become key bottlenecks in the design of computing systems, the interest in unconventional approaches such as processing-in-memory (PIM), machine learning (ML), and especially neural network (NN)-based accelerators has grown significantly. Resistive random access memory (ReRAM) is a promising technology for efficiently architecting PIM- and NN-based accelerators due to its capabilities to work as both: High-density/low-energy storage and in-memory computation/search engine. In this paper, we present a survey of techniques for designing ReRAM-based PIM and NN architectures. By classifying the techniques based on key parameters, we underscore their similarities and differences. This paper will be valuable for computer architects, chip designers and researchers in the area of machine learning.",
    "excerpt": "As data movement operations and power-budget become key bottlenecks in the design of computing systems, the interest in unconventional approaches such as processing-in-memory (PIM), machine learning (ML), and especially…",
    "tag": "memory"
+  },
+  {
+   "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
+   "year": 2023,
+   "cited_by": 219,
+   "venue": "IEEE Access",
+   "url": "https://doi.org/10.1109/access.2023.3246491",
+   "query": "RISC-V",
+   "authors": [
+    "Enfang Cui",
+    "Tianzheng Li",
+    "Wei Qian"
+   ],
+   "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
+   "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
+   "tag": "arch"
   },
   {
    "title": "Hardware Approximate Techniques for Deep Neural Network Accelerators: A Survey",
@@ -1392,7 +1379,7 @@
   {
    "title": "VPQC: A Domain-Specific Vector Processor for Post-Quantum Cryptography Based on RISC-V Architecture",
    "year": 2020,
-   "cited_by": 151,
+   "cited_by": 152,
    "venue": "IEEE Transactions on Circuits and Systems I Regular Papers",
    "url": "https://doi.org/10.1109/tcsi.2020.2983185",
    "query": "RISC-V",
@@ -1404,6 +1391,22 @@
    "abstract": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers. Lattice-based cryptography (LBC) is one of the most promising types of schemes in all post-quantum cryptography (PQC) due to its security and efficiency. To meet the requirements of high-throughput and diverse application scenarios of 5G, we investigate the vectorization of kernel algorithms of several LBC candidates and thus present a domain-specific vector processor, VPQC, leveraging the extensible RISC-V architecture. To support the parallel computation of number theoretic transform (NTT) of different dimensions (from 64 to 2048), a vector NTT unit is implemented in VPQC. Besides, a vector sampler executing both uniform sampling and binomial sampling is also employed. Evaluated under TSMC 28nm…",
    "excerpt": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers.",
    "tag": "arch"
+  },
+  {
+   "title": "A scalable processing-in-memory accelerator for parallel graph processing",
+   "year": 2015,
+   "cited_by": 147,
+   "venue": "ACM SIGARCH Computer Architecture News",
+   "url": "https://doi.org/10.1145/2872887.2750386",
+   "query": "processing-in-memory",
+   "authors": [
+    "Junwhan Ahn",
+    "Sungpack Hong",
+    "Sungjoo Yoo"
+   ],
+   "abstract": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important. In particular, large-scale graph processing is gaining attention due to its broad applicability from social science to machine learning. However, scalable hardware design that can efficiently process large graphs in main memory is still an open problem. Ideally, cost-effective and scalable graph processing systems can be realized by building a system whose performance increases proportionally with the sizes of graphs that can be stored in the system, which is extremely challenging in conventional systems due to severe memory bandwidth limitations. In this work, we argue that the conventional concept of processing-in-memory (PIM) can be a viable solution to achieve such an objective. The key modern enabler for PIM is the recent…",
+   "excerpt": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important.",
+   "tag": "memory"
   }
  ],
  "news": [
