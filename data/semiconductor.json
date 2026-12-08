@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-07T02:12:27+00:00",
+ "updated": "2026-12-08T06:57:37+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -52,6 +52,30 @@
    "tag": "memory"
   },
   {
+   "id": "2612.09494",
+   "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+   "url": "https://arxiv.org/abs/2612.09494",
+   "authors": [
+    "Zhihao Zhou",
+    "Shengzhe Lyu",
+    "Haocong Luo"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-06",
+   "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.LG"
+   ],
+   "kw_hits": 4,
+   "abstract": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one. Unfortunately, decoding a ternary LLM is limited by data movement: each token transfers all projection weights and a growing key-value (KV) cache from DRAM to the processor and uses each weight only once. Prior ternary inference engines make the arithmetic cheap but do not reduce this data movement, and prior processing-in-memory architectures target non-ternary LLMs with multiply-accumulate units. We propose BitAcc, a hierarchical processing-near-memory architecture on a DDR5 memory module. BitAcc leverages the key observation that a ternary projection splits into an activation-dependent part that is small and identical for all DRAM banks, and a weight-dependent part that is large and…",
+   "excerpt": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one.",
+   "cited_by": null,
+   "venue": null,
+   "score": 8.0,
+   "tag": "memory"
+  },
+  {
    "id": "2611.40272",
    "title": "LogPIM: Low-Overhead Logarithmic Arithmetic for HBM-Based Processing-in-Memory",
    "url": "https://arxiv.org/abs/2611.40272",
@@ -74,26 +98,26 @@
    "tag": "memory"
   },
   {
-   "id": "2611.30417",
-   "title": "ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy",
-   "url": "https://arxiv.org/abs/2611.30417",
+   "id": "2612.10291",
+   "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+   "url": "https://arxiv.org/abs/2612.10291",
    "authors": [
-    "Hyunsu Ye",
-    "Hyunmin Choi",
-    "Jaehong Cho"
+    " Guang",
+    " Yuan",
+    " Qisheng"
    ],
-   "n_authors": 11,
-   "published": "2026-11-23",
+   "n_authors": 4,
+   "published": "2026-12-07",
    "categories": [
     "cs.AR"
    ],
-   "kw_hits": 4,
-   "abstract": "Serving large language models with long contexts requires keeping the key-value (KV) cache of every request, which can exceed GPU memory capacity. Sparse attention reads only a small, query-dependent subset of this cache at each decoding step, yet must retain the full cache because later steps may select other entries. Processing-near-memory (PNM) devices attached through Compute Express Link (CXL) can hold the full cache and compute attention where it resides. Prior GPU-PNM systems for sparse attention are PNM-centric, processing most of the attention on the PNM. As existing CXL-PNM devices provide far less memory bandwidth than GPU HBM, this PNM-centric execution makes the PNM the bottleneck and leaves the GPU idle waiting for attention results. We present ANOR, a GPU-PNM joint acceleration system that exploits the selection locality of sparse attention by computing most of the…",
-   "excerpt": "Serving large language models with long contexts requires keeping the key-value (KV) cache of every request, which can exceed GPU memory capacity.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 8.0,
-   "tag": "memory"
+   "kw_hits": 3,
+   "abstract": "Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns. Both depend on the token price, which over time must at least cover the cost of producing a token. We model that cost for large language model inference. Our cross-layer analytical model expresses the architecture, system, and hardware layers in one set of step-time, throughput, and cost equations, and derives cost per token from annuitized capital, operating expense, and utilization. Built from DeepSeek's published data, it reproduces the throughput per GPU and cost per token of the DeepSeek-V3/R1 production deployment within about 7%. Against fourteen results from ten other papers, it closely reproduces the KV-quantization, MLA throughput, and CXL latency results and deviates more where a gain depends on the paper's own…",
+   "excerpt": "Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "accel"
   },
   {
    "id": "2612.04797",
@@ -363,26 +387,162 @@
    "tag": "accel"
   },
   {
-   "id": "2611.30216",
-   "title": "EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization",
-   "url": "https://arxiv.org/abs/2611.30216",
+   "id": "2612.10324",
+   "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
+   "url": "https://arxiv.org/abs/2612.10324",
    "authors": [
-    "Chenglin Yang",
-    "Feifan Xu",
-    "Xingyuan Li"
+    "Boyu Li",
+    "Qianyue Cao",
+    "Yulong Zu"
    ],
-   "n_authors": 5,
-   "published": "2026-11-23",
+   "n_authors": 6,
+   "published": "2026-12-07",
    "categories": [
     "cs.AR"
    ],
-   "kw_hits": 3,
-   "abstract": "Edge deployment of audio language models (ALMs) is constrained by large model footprints, heterogeneous workloads, and limited software support. This paper presents EdgeALM, an efficient and unified FPGA accelerator for ALMs that combines full-stack hardware-software co-design with agent-driven recursive optimization. An end-to-end ALM compression flow is developed, combining a unified AWQ-style quantizer with modality-conditioned vocabulary pruning. A Conv-Matmul Disaggregation architecture is proposed, with dedicated matrix and convolution engines that operate concurrently on their respective workloads. An Extra-Coarse-Grained ISA is designed to incorporate regular on-chip data movement and execution sequences into compute instructions, reducing software complexity with modest hardware control overhead. Hardware and software recursive loops are introduced for agent-driven full-stack…",
-   "excerpt": "Edge deployment of audio language models (ALMs) is constrained by large model footprints, heterogeneous workloads, and limited software support.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
+   "kw_hits": 2,
+   "abstract": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods build analytical formulas from hardware mechanisms and extrapolate reliably across scales, yet often miss complex contention or load imbalance. Black-box methods train machine learning models from simulation samples to capture complex behaviors, yet depend heavily on input feature choice and sample coverage. Hybrid modeling combines both strengths, but existing work typically fixes one formula, feature set, and regression model by hand for a single target architecture, which often breaks down when hardware bottlenecks change. We present \\textbf{Prism}, an agent-collaborative framework that automates hybrid cost model design. Prism organizes basic analytical formulas, multi-level feature sets, and white-box, hybrid, and black-box predictors into a unified…",
+   "excerpt": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "accel"
+  },
+  {
+   "id": "2612.09817",
+   "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+   "url": "https://arxiv.org/abs/2612.09817",
+   "authors": [
+    "Ga-Chun Lin",
+    "Toshiyuki Ichiba",
+    "Sameer Deshmukh"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-06",
+   "categories": [
+    "cs.LG",
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reducing compute and data movement costs of LLM inference on multi-accelerator platforms. CMoE introduces coarse-grained structured sparsity into attention and feedforward layers of an LLM, allowing for efficient utilisation of high-speed data movement mechanisms used to move data to/from accelerators' local memories. CMoE partitions each weight matrix of a feedforward layer column-wise across E experts. A router activates k out of these E experts for each input token, thereby reducing compute and weight data movement by k/E. CMoE similarly adds a router to a multi-head attention layer, treating heads as experts, to achieve similar sparsity and reductions in compute and data movement. CMoE further introduces a logit biasing technique to encourage routers to repeat expert selections across consecutive tokens,…",
+   "excerpt": "We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reducing compute and data movement costs of LLM inference on multi-accelerator platforms.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.09519",
+   "title": "Hardware-to-Software Interface Tutorial for Processing In Memory",
+   "url": "https://arxiv.org/abs/2612.09519",
+   "authors": [
+    "Bonan Yan"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-06",
+   "categories": [
+    "cs.AR",
+    "cs.ET",
+    "cs.SE"
+   ],
+   "kw_hits": 2,
+   "abstract": "A memory array can return the correct dot product while an application reads the wrong output row or uses a result before it is ready. Six executable labs follow these failures across the interface between processing-in-memory (PIM) hardware and software. In one series of experiments, RISC-V firmware drives a digital memory macro and a C++ model replays its bus transactions. In the other, four analogue arrays supply signed integer sums to a tensor library that runs the projections of a Qwen3-4B decoder layer. Two successive token positions test whether the decoder preserves its attention state. Each lab pairs a calculation that can be checked independently with an observation at the interface, from a converter code to a cached value or a completion event. Source code and instructions for all six labs are available at https://github.com/bonanyan/journey-to-computing",
+   "excerpt": "A memory array can return the correct dot product while an application reads the wrong output row or uses a result before it is ready.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.09186",
+   "title": "Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior",
+   "url": "https://arxiv.org/abs/2612.09186",
+   "authors": [
+    "Reem Shehayib",
+    "Xianling Mu",
+    "Peter Kogge"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-05",
+   "categories": [
+    "cs.LG",
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "While we have decades of experience with making conventional computing \"fault-tolerant\", the same is not true of our growing use of AI-based applications where, by their very nature, the results are \"probabilistic\". Thus, this paper asks which deployment choices determine how a neural network fails under hardware faults, especially for embedded and edge uses. We use a methodical process to inject bit flips into the stored parameters of MobileNetV2 and ResNet-18, trained on HiRISE Mars imagery, as deployed on four platforms: an x86 CPU, an Arm CPU (Raspberry Pi 5), an NVIDIA GPU (TensorRT), and a Hailo-8 dataflow NPU. Outcomes show that the type and severity of \"errors\" are a strong function of where the fault occurred and what kind of object it affected. Number representation, toolchain, and kernel algorithm all shape how faults become errors, while the processor's instruction set does…",
+   "excerpt": "While we have decades of experience with making conventional computing \"fault-tolerant\", the same is not true of our growing use of AI-based applications where, by their very nature, the results are \"probabilistic\".",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.08375",
+   "title": "RaBitQ Vector Search on the Arm Cores of a CXL Memory Device: Costs, Energy, and a Hot Tier",
+   "url": "https://arxiv.org/abs/2612.08375",
+   "authors": [
+    "Shiju Li",
+    "Younghoon Min",
+    "Hoshik Kim"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-04",
+   "categories": [
+    "cs.AR",
+    "cs.DB",
+    "cs.IR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Some CXL memory devices carry processors. We measure two-stage RaBitQ vector search on one, Marvell's Structera A with 16 Arm cores. Its speed depends on four costs: the call, the memory path, the waiting host thread, and irregular refinement. With these handled, one board reaches the single-query IVF latency of a tuned 32-core host socket at about a third of the incremental energy. On billion-scale DEEP1B, the board keeps the most-probed clusters as a hot tier in front of CXL memory, which lowers median latency by 18% and energy by 17%. Against a host DRAM cache with the same clusters, it saves 13% energy at equal latency. The gain grows with the memory its cores reach.",
+   "excerpt": "Some CXL memory devices carry processors.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.07747",
+   "title": "SAAM: Spintronic Adaptive Approximate Memory",
+   "url": "https://arxiv.org/abs/2612.07747",
+   "authors": [
+    "Abdolah Amirany",
+    "HamidReza Imani",
+    "Samuel Farid"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-04",
+   "categories": [
+    "cs.ET"
+   ],
+   "kw_hits": 2,
+   "abstract": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network. Benefiting from the stochastic behavior of magnetic tunnel junctions (MTJ) we propose a methodology adaptive approximation. SAAM offers an innovative solution for storing neural network weights with input data-dependent controlled accuracy. The proposed memory significantly reduces power consumption and area overhead while minimizing the loss of accuracy. Key features include bitwise control over memory accuracy, an approximation-aware learning algorithm, and an adaptive write circuit which broadens applications of the designed approximate memory, beyond neural network hardware accelerators. The paper evaluates SAAM\\textquotesingle s performance through functional simulations, statistical analyses, and neural network implementations, demonstrating its advantages over…",
+   "excerpt": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.07388",
+   "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
+   "url": "https://arxiv.org/abs/2612.07388",
+   "authors": [
+    "Haoran Wang",
+    "Jie Ren",
+    "Nazek El-Atab"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-04",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention…",
+   "excerpt": "Large language model (LLM) inference serves ever longer contexts.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
   },
   {
    "id": "2612.06739",
@@ -737,8 +897,8 @@
     "eess.SP"
    ],
    "kw_hits": 2,
-   "abstract": "Wi-Fi receivers rely on accurate channel estimates to equalize received symbols and reduce the packet error rate (PER). A learned estimator must deliver these estimates within microseconds while fitting within the receiver's logic budget. We present RG-BRN, a reliability-gated binary residual network whose 14-convolution body takes no signal-to-noise-ratio (SNR) input while a closed-form SNR proxy gates its correction, and a channel-first field-programmable gate array (FPGA) engine storing each position's feature channels in one word. On 802.11n Model B, RG-BRN reaches -22.57 dB normalized mean-square error (NMSE) power-averaged over 0-40 dB, 6.2 dB below the openwifi smoother and within 0.2 dB of covariance-fitted linear minimum mean-square-error (LMMSE) estimation. Where the openwifi receiver estimator's simulated PER is 10-90%, RG-BRN cuts its packet errors by 20.2%. RG-BRN's…",
-   "excerpt": "Wi-Fi receivers rely on accurate channel estimates to equalize received symbols and reduce the packet error rate (PER).",
+   "abstract": "Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation. We present a reliability-gated binary residual network (RG-BRN) and a co-designed FPGA accelerator for Wi-Fi channel estimation. In RG-BRN, a 1-bit convolutional backbone is combined with a closed-form, phase-invariant signal-to-noise-ratio (SNR) proxy that gates the residual correction. At low SNR, RG-BRN achieves up to 6.8 dB lower normalized mean-square error (NMSE) compared to openwifi implementation. It also removes 20.2% of the openwifi receiver's packet errors at 9-11 dB SNR with modulation and coding scheme (MCS) 3 and at 20-22 dB with MCS 7. To meet the real-time requirement with low hardware overhead, the accelerator combines a channel-first memory layout that enables all feature channels of a subcarrier to be read in a single clock…",
+   "excerpt": "Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation.",
    "cited_by": 0,
    "venue": "arXiv",
    "score": 4.0,
@@ -766,174 +926,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2611.38375",
-   "title": "Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents",
-   "url": "https://arxiv.org/abs/2611.38375",
-   "authors": [
-    "Haocong Luo",
-    "Nisa Bostancı",
-    "Ataberk Olgun"
-   ],
-   "n_authors": 9,
-   "published": "2026-11-27",
-   "categories": [
-    "cs.AR",
-    "cs.AI",
-    "cs.DC",
-    "cs.LG",
-    "cs.PF"
-   ],
-   "kw_hits": 2,
-   "abstract": "Cycle-level DRAM simulators are accurate but slow and hard to integrate into fast, parallel simulators, which instead use immediate-response models predicting each request's latency once at admission. Existing immediate-response models rely on simplified formulas that abstract away row-buffer locality, request reordering, and write draining, and manually designing accurate models across DRAM standards is laborious. Our goal is an agentic methodology where large language model (LLM) agents autonomously synthesize fast, accurate, white-box (readable and explainable) immediate-response DRAM models. We build a harness around Ramulator 2 and ChampSim where an agent iteratively proposes a model, evaluates it against a cycle-level oracle on core-cycle count and per-request latency, diagnoses errors with request traces and synthetic traffic, and refines it. We run ten-iteration synthesis with…",
-   "excerpt": "Cycle-level DRAM simulators are accurate but slow and hard to integrate into fast, parallel simulators, which instead use immediate-response models predicting each request's latency once at admission.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.36579",
-   "title": "A Principled Architecture-Level Error Model for Understanding, Evaluating, and Mitigating DRAM Read Disturbance",
-   "url": "https://arxiv.org/abs/2611.36579",
-   "authors": [
-    "Haocong Luo",
-    "Zhaoqiang Bai",
-    "Ataberk Olgun"
-   ],
-   "n_authors": 8,
-   "published": "2026-11-26",
-   "categories": [
-    "cs.AR",
-    "cs.CR"
-   ],
-   "kw_hits": 2,
-   "abstract": "DRAM read disturbance (e.g., RowHammer and RowPress) is a fundamental DRAM security, reliability, and robustness issue that causes bitflips in unaccessed DRAM rows. Existing architecture-level error models oversimplify the sophisticated conditions (access patterns, timings, and data patterns) of read-disturbance bitflips, while existing device-level works do not directly provide a practical methodology for architecture- and system-level modeling. Our goal is to build an architecture-level DRAM read disturbance error model that 1) is principled on device-level error mechanisms, and 2) faithfully reproduces HC_first (the minimum aggressor row activation count to induce at least one bitflip) across access patterns and timings. Our key idea is to 1) represent a victim row with three distinct victim cell types susceptible to different device-level error mechanisms, and 2) model how each cell…",
-   "excerpt": "DRAM read disturbance (e.g., RowHammer and RowPress) is a fundamental DRAM security, reliability, and robustness issue that causes bitflips in unaccessed DRAM rows.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.35524",
-   "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
-   "url": "https://arxiv.org/abs/2611.35524",
-   "authors": [
-    "Yichen Long",
-    "Xiaoyu Hao",
-    "Hongyang Pan"
-   ],
-   "n_authors": 6,
-   "published": "2026-11-26",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history. High-bandwidth memory (HBM) stacks dynamic random-access memory (DRAM) dies to meet this demand, yet HBM beside a single-reticle logic die is bounded by the die perimeter, and HBM above the logic faces coupled cooling and power-feed constraints. Upright packages such as Z-Angle Memory and massive orthogonal stacking assembly (MOSAIC) turn DRAM dies on edge to gain area-wide links and cooling gaps. However, one shared edge then carries power, commands and data, so heat and voltage drop govern bandwidth, and the many narrow channels may congest the on-chip mesh. The proposed processor therefore places liquid-cooled cubes of edge-bonded DRAM dies on a reticle-scale logic die and maps the data of each core to the channels above it. We size this…",
-   "excerpt": "Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.33691",
-   "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
-   "url": "https://arxiv.org/abs/2611.33691",
-   "authors": [
-    "Kangbo Bai",
-    "Zhonghua Mu",
-    "Hongze Zhou"
-   ],
-   "n_authors": 4,
-   "published": "2026-11-25",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Long-context inference is a rising demand for LLMs, especially for agent applications. Sparse attention (SpAt) and chiplet technology are promising solutions to reduce computations and scale hardware performance. However, deploying SpAt on distributed chiplets necessitates context parallelism for workload partitioning, introducing complex distributed attention. In this work, we present L2C2, a system optimization for distributed SpAt in long-context inference. During the partial-prefill stage, we propose a novel Split-Comm Attention mechanism that leverages the high-bandwidth interconnect of chiplets to trade communication overhead for reduced memory access. We combine it with conventional Ring Attention to form a Bi-Mode method that adapts to varying input sequence lengths. During the decoding stage, we analyze the cause of memory access imbalance and address it by static interleaved…",
-   "excerpt": "Long-context inference is a rising demand for LLMs, especially for agent applications.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2611.32662",
-   "title": "OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator",
-   "url": "https://arxiv.org/abs/2611.32662",
-   "authors": [
-    "Ewout van Nimwegen",
-    "Elijah Seth Cishugi",
-    "Hendrik Folmer"
-   ],
-   "n_authors": 5,
-   "published": "2026-11-24",
-   "categories": [
-    "cs.AR",
-    "cs.LG"
-   ],
-   "kw_hits": 2,
-   "abstract": "Online Machine Learning (ML) enables real-time decision-making on evolving data streams. These dynamic models learn continuously to adapt to new concepts, as previous ones become invalid, but their performance is often limited by throughput. The Adaptive Random Forest (ARF) is a state-of-the-art model for this setting, which naturally exposes parallelism and is therefore well-suited for hardware acceleration. However, prior Field Programmable Gate Array (FPGA)-based accelerators are vendor-locked and rely on resource-hungry Floating-Point (FP) arithmetics, limiting their scalability and portability. We present OpenWoud, a vendor-unlocked ARF framework for FPGAs. Our design replaces FP operators with a flexible FiXed-Point (FxP) arithmetic library and introduces fully transparent, manually scheduled dataflows for training and drift detection. This enables fine-grained time/area…",
-   "excerpt": "Online Machine Learning (ML) enables real-time decision-making on evolving data streams.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2611.32264",
-   "title": "Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement",
-   "url": "https://arxiv.org/abs/2611.32264",
-   "authors": [
-    "Chunlin Tian",
-    "Mingjia Fan",
-    "Feng Yu"
-   ],
-   "n_authors": 7,
-   "published": "2026-11-24",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Recursive self-improvement (RSI) lets an LLM improve its agent system by proposing and evaluating candidate variants across tasks. A generation's sessions grow their KV caches together and release them as they finish, creating a burst followed by a decline. At high concurrency, even the KV of sessions ready to run exceeds the GPU's HBM. Offloading that KV to host DRAM or SSDs adds capacity but leaves ready sessions waiting for HBM space before execution. High-Bandwidth Flash (HBF) can serve the overflow in place, but excessive reads lengthen decode steps and repeated writes consume flash endurance. Our key insight is that where ready KV is read should follow the burst and its decline: from HBF in place while the burst overflows HBM, as much as each step's bandwidth allows, and from HBM again as the decline frees it. A switch between ready and parked decides only whether a block is read,…",
-   "excerpt": "Recursive self-improvement (RSI) lets an LLM improve its agent system by proposing and evaluating candidate variants across tasks.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.31082",
-   "title": "ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?",
-   "url": "https://arxiv.org/abs/2611.31082",
-   "authors": [
-    "Tianrun Gou",
-    "Qingyao Yang",
-    "Wendong Xu"
-   ],
-   "n_authors": 6,
-   "published": "2026-11-23",
-   "categories": [
-    "cs.AI",
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Understanding and rebuilding a system that can be run but not fully inspected is a core engineering skill. One designs experiments, forms hypotheses about how the system works, tests and revises them, and finally builds a replacement. To evaluate this capability of LLM agents in the hardware domain, we present ChiProgramBench, a benchmark of 18 tasks derived from open-source processors, accelerators, codecs, transforms, interconnects, and control circuits. Agents drive inputs, observe outputs, and submit a gate-level netlist for the replacement core using a public standard-cell library. The black-box setting identifies clocks and resets, specifies the ports, capacity, and timing of any fixed SRAM outside the core, and lists the remaining pins by width and direction under anonymous names. The function-guided setting also states the circuit's purpose and each pin's role. Hidden test cases…",
-   "excerpt": "Understanding and rebuilding a system that can be run but not fully inspected is a core engineering skill.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": null
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1636,
+   "cited_by": 1640,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -949,7 +948,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1121,
+   "cited_by": 1123,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -965,7 +964,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 635,
+   "cited_by": 636,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -1077,7 +1076,7 @@
   {
    "title": "NullHop: A Flexible Convolutional Neural Network Accelerator Based on Sparse Representations of Feature Maps",
    "year": 2018,
-   "cited_by": 327,
+   "cited_by": 328,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
    "url": "https://doi.org/10.1109/tnnls.2018.2852335",
    "query": "neural network accelerator",
@@ -1203,25 +1202,9 @@
    "tag": "accel"
   },
   {
-   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
-   "year": 2020,
-   "cited_by": 220,
-   "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-   "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
-   "query": "RISC-V",
-   "authors": [
-    "Tim Fritzmann",
-    "Georg Sigl",
-    "Johanna Sepúlveda"
-   ],
-   "abstract": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task. PQC introduces new mathematical elements and operations which are usually not easy to implement on standard processors. Especially for low cost and resource constraint devices, hardware acceleration is usually required. In addition, as the standardization process of PQC is still ongoing, a focus on maintaining flexibility is mandatory. To cope with such requirements, hardware/software co-design techniques have been recently used for developing complex and highly customized PQC solutions. However, while most of the previous works have developed loosely coupled PQC accelerators, the design of tightly coupled accelerators and Instruction Set Architecture (ISA) extensions for PQC have been barely explored. To this end, we present RISQ-V, an enhanced RISC-V architecture that integrates a set of…",
-   "excerpt": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task.",
-   "tag": "arch"
-  },
-  {
    "title": "A Survey of ReRAM-Based Architectures for Processing-In-Memory and Neural Networks",
    "year": 2018,
-   "cited_by": 219,
+   "cited_by": 220,
    "venue": "Machine Learning and Knowledge Extraction",
    "url": "https://doi.org/10.3390/make1010005",
    "query": "processing-in-memory",
@@ -1235,7 +1218,7 @@
   {
    "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
    "year": 2023,
-   "cited_by": 219,
+   "cited_by": 220,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2023.3246491",
    "query": "RISC-V",
@@ -1246,6 +1229,22 @@
    ],
    "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
    "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
+   "tag": "arch"
+  },
+  {
+   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
+   "year": 2020,
+   "cited_by": 220,
+   "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+   "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
+   "query": "RISC-V",
+   "authors": [
+    "Tim Fritzmann",
+    "Georg Sigl",
+    "Johanna Sepúlveda"
+   ],
+   "abstract": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task. PQC introduces new mathematical elements and operations which are usually not easy to implement on standard processors. Especially for low cost and resource constraint devices, hardware acceleration is usually required. In addition, as the standardization process of PQC is still ongoing, a focus on maintaining flexibility is mandatory. To cope with such requirements, hardware/software co-design techniques have been recently used for developing complex and highly customized PQC solutions. However, while most of the previous works have developed loosely coupled PQC accelerators, the design of tightly coupled accelerators and Instruction Set Architecture (ISA) extensions for PQC have been barely explored. To this end, we present RISQ-V, an enhanced RISC-V architecture that integrates a set of…",
+   "excerpt": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task.",
    "tag": "arch"
   },
   {
@@ -1299,7 +1298,7 @@
   {
    "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
    "year": 2020,
-   "cited_by": 179,
+   "cited_by": 180,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2020.2976067",
    "query": "chiplet",
@@ -1315,7 +1314,7 @@
   {
    "title": "Using Dataflow to Optimize Energy Efficiency of Deep Neural Network Accelerators",
    "year": 2017,
-   "cited_by": 173,
+   "cited_by": 172,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2017.54",
    "query": "neural network accelerator",
@@ -1411,12 +1410,102 @@
  ],
  "news": [
   {
-   "title": "Breaking barriers with Elastic",
-   "url": "https://intelligence.theregister.com/paper/view/21425",
+   "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+   "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+   "source": "EE Times",
+   "published": "2026-12-07T20:30:22+00:00",
+   "desc": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs.",
+   "excerpt": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs.",
+   "tag": null
+  },
+  {
+   "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+   "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+   "source": "EE Times",
+   "published": "2026-12-07T19:00:00+00:00",
+   "desc": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now.",
+   "excerpt": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now.",
+   "tag": "accel"
+  },
+  {
+   "title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
+   "url": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
    "source": "The Next Platform",
-   "published": "2026-12-05T00:00:00+00:00",
-   "desc": "Enterprise organizations in all industries are facing rapidly changing market conditions",
-   "excerpt": "Enterprise organizations in all industries are facing rapidly changing market conditions",
+   "published": "2026-12-07T18:48:53+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": null
+  },
+  {
+   "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+   "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+   "source": "EE Times",
+   "published": "2026-12-07T15:00:00+00:00",
+   "desc": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result",
+   "excerpt": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late.",
+   "tag": null
+  },
+  {
+   "title": "Opto-TRIAC Operation and Design Guide",
+   "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+   "source": "EE Times",
+   "published": "2026-12-07T15:00:00+00:00",
+   "desc": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as",
+   "excerpt": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’.",
+   "tag": null
+  },
+  {
+   "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+   "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
+   "source": "EE Times",
+   "published": "2026-12-07T14:00:00+00:00",
+   "desc": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity.",
+   "excerpt": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity.",
+   "tag": null
+  },
+  {
+   "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
+   "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+   "source": "EE Times",
+   "published": "2026-12-07T13:32:48+00:00",
+   "desc": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads.",
+   "excerpt": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads.",
+   "tag": null
+  },
+  {
+   "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
+   "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+   "source": "EE Times",
+   "published": "2026-12-07T08:52:07+00:00",
+   "desc": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project.",
+   "excerpt": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project.",
+   "tag": "industry"
+  },
+  {
+   "title": "Speculative Decoding In AI Chips",
+   "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-07T08:01:49+00:00",
+   "desc": "Maximizing throughput and efficiency in AI ICs.",
+   "excerpt": "Maximizing throughput and efficiency in AI ICs.",
+   "tag": "accel"
+  },
+  {
+   "title": "What Happened To High-Level Synthesis?",
+   "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-07T08:01:02+00:00",
+   "desc": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first?",
+   "excerpt": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first?",
+   "tag": null
+  },
+  {
+   "title": "Selling Cybersecurity Worksheet",
+   "url": "https://intelligence.theregister.com/paper/view/21466",
+   "source": "The Next Platform",
+   "published": "2026-12-07T00:00:00+00:00",
+   "desc": "This worksheet helps you turn a complex security stack into a clear narrative clients can say yes to.",
+   "excerpt": "This worksheet helps you turn a complex security stack into a clear narrative clients can say yes to.",
    "tag": null
   },
   {
@@ -1438,15 +1527,6 @@
    "tag": null
   },
   {
-   "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
-   "url": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
-   "source": "EE Times",
-   "published": "2026-12-04T15:00:00+00:00",
-   "desc": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, but deploying these capabilities on-device introduces significant challenges in compute performance, power consumption, and software complexity. This paper explores how SiMa.ai’s",
-   "excerpt": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently.",
-   "tag": null
-  },
-  {
    "title": "U.S. Manufacturing Activity Sustains Expansion in November",
    "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
    "source": "EE Times",
@@ -1463,15 +1543,6 @@
    "desc": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
    "excerpt": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
    "tag": "package"
-  },
-  {
-   "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
-   "url": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
-   "source": "EE Times",
-   "published": "2026-12-04T08:39:28+00:00",
-   "desc": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions.",
-   "excerpt": "Experts from TNO and SES offer perspectives on satellite quantum key distribution.",
-   "tag": null
   },
   {
    "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
@@ -1492,57 +1563,12 @@
    "tag": "industry"
   },
   {
-   "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-   "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-   "source": "EE Times",
-   "published": "2026-12-03T21:16:52+00:00",
-   "desc": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge.",
-   "excerpt": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge.",
-   "tag": null
-  },
-  {
    "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
    "url": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
    "source": "The Next Platform",
    "published": "2026-12-03T16:00:00+00:00",
    "desc": "PARTNER CONTENT: It turns out boundaries still matter",
    "excerpt": "PARTNER CONTENT: It turns out boundaries still matter",
-   "tag": null
-  },
-  {
-   "title": "Hands-free Car Access with 24 GHz Radar",
-   "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
-   "source": "EE Times",
-   "published": "2026-12-03T14:00:00+00:00",
-   "desc": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology.",
-   "excerpt": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology.",
-   "tag": null
-  },
-  {
-   "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
-   "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
-   "source": "EE Times",
-   "published": "2026-12-03T13:51:37+00:00",
-   "desc": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors.",
-   "excerpt": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors.",
-   "tag": "industry"
-  },
-  {
-   "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
-   "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
-   "source": "EE Times",
-   "published": "2026-12-03T11:37:16+00:00",
-   "desc": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock.",
-   "excerpt": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock.",
-   "tag": null
-  },
-  {
-   "title": "Quantum Goes Looking for Customers in Cannes",
-   "url": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
-   "source": "EE Times",
-   "published": "2026-12-03T09:02:11+00:00",
-   "desc": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready.",
-   "excerpt": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready.",
    "tag": null
   },
   {
@@ -1597,24 +1623,6 @@
    "published": "2026-12-03T08:01:48+00:00",
    "desc": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety.",
    "excerpt": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety.",
-   "tag": null
-  },
-  {
-   "title": "Accelerating High-Reliability PoL Converter Design",
-   "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:01:32+00:00",
-   "desc": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance.",
-   "excerpt": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance.",
-   "tag": null
-  },
-  {
-   "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
-   "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:01:21+00:00",
-   "desc": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
-   "excerpt": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
    "tag": null
   },
   {
@@ -1697,15 +1705,6 @@
    "desc": "",
    "excerpt": "",
    "tag": null
-  },
-  {
-   "title": "Jensen Huang Back In Charge Of Nvidia",
-   "url": "https://www.nextplatform.com/ai/2026/11/23/jensen-huang-back-in-charge-of-nvidia/5311691",
-   "source": "The Next Platform",
-   "published": "2026-11-23T14:56:29+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": "industry"
   }
  ],
  "score_rule": "score = 2*keyword_hits(title+abstract) + ln(1+citations); source: arXiv API, OpenAlex"
