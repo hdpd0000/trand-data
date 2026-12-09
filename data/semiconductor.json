@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-08T06:57:37+00:00",
+ "updated": "2026-12-09T05:16:09+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -342,48 +342,93 @@
    "tag": "package"
   },
   {
-   "id": "2611.35212",
-   "title": "Ambar: Memory Management for Agentic AI Sandboxes at Scale",
-   "url": "https://arxiv.org/abs/2611.35212",
+   "id": "2612.12701",
+   "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
+   "url": "https://arxiv.org/abs/2612.12701",
    "authors": [
-    "Yigit Kemal Can",
-    "Pratyush Patel",
-    "Neha Gholkar"
+    "Kevin Jude Concessao",
+    "Unnikrishnan Cheramangalath"
    ],
-   "n_authors": 6,
-   "published": "2026-11-25",
+   "n_authors": 2,
+   "published": "2026-12-08",
    "categories": [
-    "cs.OS",
-    "cs.AI",
-    "cs.AR"
+    "cs.AR",
+    "cs.LG"
    ],
-   "kw_hits": 3,
-   "abstract": "Agentic AI creates growing demand for datacenter CPUs to execute tools inside sandboxes. Our characterization of open-source agentic AI benchmarks and our sandbox workloads shows that memory capacity prevents servers from fully utilizing these CPUs. The cause is a mismatch between CPU and memory demand: sandboxes execute tools in short bursts, then wait for LLM responses or user input while their memory remains stranded. Servers can use these idle periods to colocate more agents and improve datacenter efficiency, but server memory capacity limits the number of agents each can support. To increase effective memory capacity, idle sandboxes can be compressed or moved to slower memory tiers, e.g., CXL or SSDs. However, these operations and later memory restoration consume cycles and delay tool execution. Hence, memory management must increase effective memory capacity while preserving…",
-   "excerpt": "Agentic AI creates growing demand for datacenter CPUs to execute tools inside sandboxes.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
+   "kw_hits": 2,
+   "abstract": "Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN processing inherits the sparse, irregular memory access patterns that have affected graph analytics while interleaving dense neural network operations. Full-batch training uses the entire graph in every epoch, but is confronted by a large working set, graph irregularity, and off-chip memory traffic. To avoid the associated memory bandwidth wall, previous FPGA-based GNN training efforts resorted to sampling-based methods with carefully chosen hyperparameters for algorithm-architecture co-optimizations, to obtain scalability at the cost of stochastic approximation. This work presents an energy-efficient multi-SLR FPGA-based accelerator for full-batch training for Graph Convolutional Networks (GCN), a popular GNN model. To overcome these challenges of…",
+   "excerpt": "Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "memory"
   },
   {
-   "id": "2611.33406",
-   "title": "WADJET: Whole-Job Authorization and Dispatch for Job Execution Trust on FPGA System-on-Chip Accelerators",
-   "url": "https://arxiv.org/abs/2611.33406",
+   "id": "2612.12488",
+   "title": "XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq UltraScale+ FPGA",
+   "url": "https://arxiv.org/abs/2612.12488",
    "authors": [
-    "Mohamed El-Hadedy"
+    "Yu-Chen Chao",
+    "Chi-Chia Tseng",
+    "How-Rern Lin"
    ],
-   "n_authors": 1,
-   "published": "2026-11-24",
+   "n_authors": 3,
+   "published": "2026-12-08",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of RV32I on a Zynq UltraScale+ FPGA (PYNQ-ZU). The operation itself matches the existing CORE-V instruction cv.dotsp.h, which we found only after implementation; the contribution is an end-to-end, measured integration into a small core. XDOTP16 is an R-type instruction in the custom-0 opcode space that executes in a single cycle in the EX stage on two DSP48E2 slices; the existing forwarding and hazard logic is reused without modification. The core also supports the Zbb bit-manipulation extension and the MUL instruction of RV32M. It is packaged as an AXI4-Lite IP and controlled from Python on the processing system. Verification combines an independently written Python ISA…",
+   "excerpt": "This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "arch"
+  },
+  {
+   "id": "2612.11503",
+   "title": "End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference",
+   "url": "https://arxiv.org/abs/2612.11503",
+   "authors": [
+    "Jianqiao Mo",
+    "Alhad Daftardar",
+    "Gaurav Kuwar"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-07",
    "categories": [
     "cs.AR",
     "cs.CR"
    ],
-   "kw_hits": 3,
-   "abstract": "On an FPGA system-on-chip, the software that submits work to an accelerator also decides what the accelerator does. It writes the registers one by one, and the hardware runs whatever it finds, so faulty or compromised software can change one address or resend a job. Existing protections decide who may reach an accelerator or keep its data safe. Deciding whether one job was approved and is still unused takes three things in one place: the only way to the accelerator, the whole job held back until checked, and a record of used approvals. WADJET puts the three in one gate in FPGA logic. A separate authority encrypts and authenticates each approved job, with a sequence number, using Ascon-AEAD128. The gate verifies the whole job before releasing any part, accepts only a newer sequence number, uses it up, and writes the registers of an unmodified accelerator itself. The gate replaces only…",
-   "excerpt": "On an FPGA system-on-chip, the software that submits work to an accelerator also decides what the accelerator does.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
+   "kw_hits": 2,
+   "abstract": "Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders of magnitude slower than inference. Provers built on the GKR protocol and SumCheck are widely used for large, layered computations. Existing SumCheck accelerators take input tables that are fixed before proving begins. In GKR-based proving, however, key multilinear-extension (MLE) tables combine circuit data with fresh verifier challenges and must be built during proving. Even with accelerated SumCheck, leaving this construction on the CPU limits the proof-system speedup to 2-3x in our evaluated workloads. We present zkInf, a hardware-software co-design for end-to-end GKR-based proving of model inference. zkInf builds the MLE tables on chip for any GKR circuit and integrates all subprotocols required by the inference-proving pipeline on one unified…",
+   "excerpt": "Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders of magnitude slower than inference.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.10988",
+   "title": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
+   "url": "https://arxiv.org/abs/2612.10988",
+   "authors": [
+    "Savitha Viswanadh Kandala",
+    "Rajashekar Reddy Chinthalapani",
+    "Supun Kuruppu"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-07",
+   "categories": [
+    "cs.AR",
+    "cs.LG"
+   ],
+   "kw_hits": 2,
+   "abstract": "Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are driven by a graphics engine on the device's microcontroller (MCU), which primarily render the visual outputs. However, this hardware sits idle whenever the screen is off or static, which accounts for most of the device's runtime. We argue that this hardware can be repurposed to serve as an accelerator for processing tasks such as deep learning (DL) inference. Although desktop and mobile GPUs are widely used for computations, repurposing MCU graphics engines (GEs) for such workloads is, to our knowledge, unexplored. To address this, we characterise five GEs on four commodity MCUs and demonstrate how their drawing operations can support core DL layers, including convolutions, activations, and pooling. Following this characterisation, we develop a compiler that…",
+   "excerpt": "Modern wearable devices and home appliances increasingly incorporate display screens to visualize information.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "accel"
   },
   {
@@ -517,8 +562,8 @@
    "kw_hits": 2,
    "abstract": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network. Benefiting from the stochastic behavior of magnetic tunnel junctions (MTJ) we propose a methodology adaptive approximation. SAAM offers an innovative solution for storing neural network weights with input data-dependent controlled accuracy. The proposed memory significantly reduces power consumption and area overhead while minimizing the loss of accuracy. Key features include bitwise control over memory accuracy, an approximation-aware learning algorithm, and an adaptive write circuit which broadens applications of the designed approximate memory, beyond neural network hardware accelerators. The paper evaluates SAAM\\textquotesingle s performance through functional simulations, statistical analyses, and neural network implementations, demonstrating its advantages over…",
    "excerpt": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -539,8 +584,8 @@
    "kw_hits": 2,
    "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention…",
    "excerpt": "Large language model (LLM) inference serves ever longer contexts.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -564,8 +609,8 @@
    "kw_hits": 2,
    "abstract": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold. In expectation, the nonlinearity in the activation realized by this state converges to the cumulative density function (CDF) of the underlying noise distribution. Leveraging the cumulant identity of exponential family distributions, we show that computing the XOR between successive samples of these bipolar states in expectation yields the exact derivative of the activation, as the product of the cumulative probability and its complement. These samples can thus be combined for inference in the forward direction, and gradient estimation in the back-propagating direction. We demonstrate this Samples-All-the-WaY (SAWY) framework on multi-layer networks with dense linear weights,…",
    "excerpt": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -879,60 +924,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2611.38734",
-   "title": "FPGA-Based Wi-Fi Channel Estimation with a Reliability-Gated Binary Residual Network",
-   "url": "https://arxiv.org/abs/2611.38734",
-   "authors": [
-    "Jixing Zhou",
-    "Xinming Huang"
-   ],
-   "n_authors": 2,
-   "published": "2026-11-28",
-   "categories": [
-    "cs.AR",
-    "cs.AI",
-    "cs.IT",
-    "eess.SP"
-   ],
-   "kw_hits": 2,
-   "abstract": "Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation. We present a reliability-gated binary residual network (RG-BRN) and a co-designed FPGA accelerator for Wi-Fi channel estimation. In RG-BRN, a 1-bit convolutional backbone is combined with a closed-form, phase-invariant signal-to-noise-ratio (SNR) proxy that gates the residual correction. At low SNR, RG-BRN achieves up to 6.8 dB lower normalized mean-square error (NMSE) compared to openwifi implementation. It also removes 20.2% of the openwifi receiver's packet errors at 9-11 dB SNR with modulation and coding scheme (MCS) 3 and at 20-22 dB with MCS 7. To meet the real-time requirement with low hardware overhead, the accelerator combines a channel-first memory layout that enables all feature channels of a subcarrier to be read in a single clock…",
-   "excerpt": "Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "arch"
-  },
-  {
-   "id": "2611.38453",
-   "title": "VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design",
-   "url": "https://arxiv.org/abs/2611.38453",
-   "authors": [
-    "Ahmad Tahmasivand",
-    "Hamed Poursiami",
-    "Guojing Cong"
-   ],
-   "n_authors": 8,
-   "published": "2026-11-28",
-   "categories": [
-    "cs.AR",
-    "cs.LG"
-   ],
-   "kw_hits": 2,
-   "abstract": "Deploying graph classification at the edge requires pairing high predictive accuracy with ultra-low latency and energy consumption. While message-passing hyperdimensional computing (HDC) closes the accuracy gap with graph neural networks (GNNs), existing formulations remain designed for software and map poorly onto resource-constrained hardware. We present VeSGA, an FPGA accelerator co-designed with its algorithm that adapts every stage of HDC graph classification to hardware. It is implemented on the ZCU104 FPGA board and evaluated across six benchmarks. Including data transfer, it runs up to 25x faster than GPU computation alone, achieves up to 42x lower latency than the closest prior accelerator, and consumes up to 3,900x less dynamic energy than the Nvidia RTX3090 GPU.",
-   "excerpt": "Deploying graph classification at the edge requires pairing high predictive accuracy with ultra-low latency and energy consumption.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1640,
+   "cited_by": 1644,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -948,7 +946,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1123,
+   "cited_by": 1126,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -980,7 +978,7 @@
   {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 445,
+   "cited_by": 436,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -992,22 +990,6 @@
    "abstract": "",
    "excerpt": "",
    "tag": "memory"
-  },
-  {
-   "title": "Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence",
-   "year": 2024,
-   "cited_by": 420,
-   "venue": "Science",
-   "url": "https://doi.org/10.1126/science.adl1203",
-   "query": "chiplet",
-   "authors": [
-    "Zhihao Xu",
-    "Tiankuang Zhou",
-    "Muzhou Ma"
-   ],
-   "abstract": "The pursuit of artificial general intelligence (AGI) continuously demands higher computing performance. Despite the superior processing speed and efficiency of integrated photonic circuits, their capacity and scalability are restricted by unavoidable errors, such that only simple tasks and shallow models are realized. To support modern AGIs, we designed Taichi-large-scale photonic chiplets based on an integrated diffractive-interference hybrid design and a general distributed computing architecture that has millions-of-neurons capability with 160-tera-operations per second per watt (TOPS/W) energy efficiency. Taichi experimentally achieved on-chip 1000-category-level classification (testing at 91.89% accuracy in the 1623-category Omniglot dataset) and high-fidelity artificial intelligence-generated content with up to two orders of magnitude of improvement in efficiency. Taichi paves the…",
-   "excerpt": "The pursuit of artificial general intelligence (AGI) continuously demands higher computing performance.",
-   "tag": "package"
   },
   {
    "title": "Minerva: enabling low-power, highly-accurate deep neural network accelerators",
@@ -1024,6 +1006,22 @@
    "abstract": "The continued success of Deep Neural Networks (DNNs) in classification tasks has sparked a trend of accelerating their execution with specialized hardware. While published designs easily give an order of magnitude improvement over general-purpose hardware, few look beyond an initial implementation. This paper presents Minerva, a highly automated co-design approach across the algorithm, architecture, and circuit levels to optimize DNN hardware accelerators. Compared to an established fixed-point accelerator baseline, we show that fine-grained, heterogeneous datatype optimization reduces power by 1.5×; aggressive, inline predication and pruning of small activity values further reduces power by 2.0×; and active hardware fault detection coupled with domain-aware error mitigation eliminates an additional 2.7× through lowering SRAM voltages. Across five datasets, these optimizations provide a…",
    "excerpt": "The continued success of Deep Neural Networks (DNNs) in classification tasks has sparked a trend of accelerating their execution with specialized hardware.",
    "tag": "accel"
+  },
+  {
+   "title": "Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence",
+   "year": 2024,
+   "cited_by": 419,
+   "venue": "Science",
+   "url": "https://doi.org/10.1126/science.adl1203",
+   "query": "chiplet",
+   "authors": [
+    "Zhihao Xu",
+    "Tiankuang Zhou",
+    "Muzhou Ma"
+   ],
+   "abstract": "The pursuit of artificial general intelligence (AGI) continuously demands higher computing performance. Despite the superior processing speed and efficiency of integrated photonic circuits, their capacity and scalability are restricted by unavoidable errors, such that only simple tasks and shallow models are realized. To support modern AGIs, we designed Taichi-large-scale photonic chiplets based on an integrated diffractive-interference hybrid design and a general distributed computing architecture that has millions-of-neurons capability with 160-tera-operations per second per watt (TOPS/W) energy efficiency. Taichi experimentally achieved on-chip 1000-category-level classification (testing at 91.89% accuracy in the 1623-category Omniglot dataset) and high-fidelity artificial intelligence-generated content with up to two orders of magnitude of improvement in efficiency. Taichi paves the…",
+   "excerpt": "The pursuit of artificial general intelligence (AGI) continuously demands higher computing performance.",
+   "tag": "package"
   },
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
@@ -1060,7 +1058,7 @@
   {
    "title": "Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System",
    "year": 2022,
-   "cited_by": 343,
+   "cited_by": 344,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2022.3174101",
    "query": "processing-in-memory",
@@ -1124,7 +1122,7 @@
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
    "year": 2022,
-   "cited_by": 275,
+   "cited_by": 276,
    "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology",
    "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
    "query": "chiplet",
@@ -1156,7 +1154,7 @@
   {
    "title": "GRIM-Filter: Fast seed location filtering in DNA read mapping using processing-in-memory technologies",
    "year": 2018,
-   "cited_by": 237,
+   "cited_by": 234,
    "venue": "BMC Genomics",
    "url": "https://doi.org/10.1186/s12864-018-4460-0",
    "query": "processing-in-memory",
@@ -1202,6 +1200,22 @@
    "tag": "accel"
   },
   {
+   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
+   "year": 2020,
+   "cited_by": 221,
+   "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+   "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
+   "query": "RISC-V",
+   "authors": [
+    "Tim Fritzmann",
+    "Georg Sigl",
+    "Johanna Sepúlveda"
+   ],
+   "abstract": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task. PQC introduces new mathematical elements and operations which are usually not easy to implement on standard processors. Especially for low cost and resource constraint devices, hardware acceleration is usually required. In addition, as the standardization process of PQC is still ongoing, a focus on maintaining flexibility is mandatory. To cope with such requirements, hardware/software co-design techniques have been recently used for developing complex and highly customized PQC solutions. However, while most of the previous works have developed loosely coupled PQC accelerators, the design of tightly coupled accelerators and Instruction Set Architecture (ISA) extensions for PQC have been barely explored. To this end, we present RISQ-V, an enhanced RISC-V architecture that integrates a set of…",
+   "excerpt": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task.",
+   "tag": "arch"
+  },
+  {
    "title": "A Survey of ReRAM-Based Architectures for Processing-In-Memory and Neural Networks",
    "year": 2018,
    "cited_by": 220,
@@ -1232,25 +1246,9 @@
    "tag": "arch"
   },
   {
-   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
-   "year": 2020,
-   "cited_by": 220,
-   "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-   "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
-   "query": "RISC-V",
-   "authors": [
-    "Tim Fritzmann",
-    "Georg Sigl",
-    "Johanna Sepúlveda"
-   ],
-   "abstract": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task. PQC introduces new mathematical elements and operations which are usually not easy to implement on standard processors. Especially for low cost and resource constraint devices, hardware acceleration is usually required. In addition, as the standardization process of PQC is still ongoing, a focus on maintaining flexibility is mandatory. To cope with such requirements, hardware/software co-design techniques have been recently used for developing complex and highly customized PQC solutions. However, while most of the previous works have developed loosely coupled PQC accelerators, the design of tightly coupled accelerators and Instruction Set Architecture (ISA) extensions for PQC have been barely explored. To this end, we present RISQ-V, an enhanced RISC-V architecture that integrates a set of…",
-   "excerpt": "Empowering electronic devices to support Post-Quantum Cryptography (PQC) is a challenging task.",
-   "tag": "arch"
-  },
-  {
    "title": "Hardware Approximate Techniques for Deep Neural Network Accelerators: A Survey",
    "year": 2022,
-   "cited_by": 211,
+   "cited_by": 212,
    "venue": "ACM Computing Surveys",
    "url": "https://doi.org/10.1145/3527156",
    "query": "neural network accelerator",
@@ -1282,7 +1280,7 @@
   {
    "title": "LazyPIM: An Efficient Cache Coherence Mechanism for Processing-in-Memory",
    "year": 2016,
-   "cited_by": 196,
+   "cited_by": 197,
    "venue": "IEEE Computer Architecture Letters",
    "url": "https://doi.org/10.1109/lca.2016.2577557",
    "query": "processing-in-memory",
@@ -1298,7 +1296,7 @@
   {
    "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
    "year": 2020,
-   "cited_by": 180,
+   "cited_by": 181,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2020.2976067",
    "query": "chiplet",
@@ -1410,6 +1408,114 @@
  ],
  "news": [
   {
+   "title": "TACC’s “Sagebrush” Cluster Is All About Flexible AI Inference For Science",
+   "url": "https://www.nextplatform.com/hpc/2026/12/08/taccs-sagebrush-cluster-is-all-about-flexible-ai-inference-for-science/5315381",
+   "source": "The Next Platform",
+   "published": "2026-12-08T19:04:29+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": "accel"
+  },
+  {
+   "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+   "url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+   "source": "EE Times",
+   "published": "2026-12-08T19:00:00+00:00",
+   "desc": "The photonic compute startup claims technical advantages over earlier approaches.",
+   "excerpt": "The photonic compute startup claims technical advantages over earlier approaches.",
+   "tag": null
+  },
+  {
+   "title": "HPE Expects More Silicon Diversity – In The EU At Least",
+   "url": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
+   "source": "The Next Platform",
+   "published": "2026-12-08T15:33:41+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": null
+  },
+  {
+   "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+   "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+   "source": "EE Times",
+   "published": "2026-12-08T14:00:00+00:00",
+   "desc": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications.",
+   "excerpt": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications.",
+   "tag": null
+  },
+  {
+   "title": "The Demographics of Data Center Accelerators",
+   "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+   "source": "EE Times",
+   "published": "2026-12-08T09:00:00+00:00",
+   "desc": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand.",
+   "excerpt": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand.",
+   "tag": "accel"
+  },
+  {
+   "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
+   "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:06:41+00:00",
+   "desc": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions.",
+   "excerpt": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions.",
+   "tag": null
+  },
+  {
+   "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
+   "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:04:45+00:00",
+   "desc": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control.",
+   "excerpt": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control.",
+   "tag": "package"
+  },
+  {
+   "title": "Photonics Qualification Faces High-Volume Test",
+   "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:03:54+00:00",
+   "desc": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified.",
+   "excerpt": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified.",
+   "tag": null
+  },
+  {
+   "title": "New Frontiers In Multimodal Analytics",
+   "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:02:25+00:00",
+   "desc": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field.",
+   "excerpt": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field.",
+   "tag": null
+  },
+  {
+   "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
+   "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:02:23+00:00",
+   "desc": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment.",
+   "excerpt": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment.",
+   "tag": null
+  },
+  {
+   "title": "Beyond The Silicon Age: Part 1",
+   "url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:01:36+00:00",
+   "desc": "How advanced manufacturing technologies are challenging traditional semiconductor production.",
+   "excerpt": "How advanced manufacturing technologies are challenging traditional semiconductor production.",
+   "tag": null
+  },
+  {
+   "title": "Agentic AI Accelerates Test And Data Analytics",
+   "url": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-08T08:01:23+00:00",
+   "desc": "Natural language processing captures engineering intent, AI does the work, engineers own the decisions",
+   "excerpt": "Natural language processing captures engineering intent, AI does the work, engineers own the decisions",
+   "tag": null
+  },
+  {
    "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
    "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
    "source": "EE Times",
@@ -1509,15 +1615,6 @@
    "tag": null
   },
   {
-   "title": "Teaching Robots to Read the Room",
-   "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-   "source": "EE Times",
-   "published": "2026-12-04T23:00:00+00:00",
-   "desc": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
-   "excerpt": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
-   "tag": null
-  },
-  {
    "title": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
    "url": "https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
    "source": "The Next Platform",
@@ -1525,24 +1622,6 @@
    "desc": "",
    "excerpt": "",
    "tag": null
-  },
-  {
-   "title": "U.S. Manufacturing Activity Sustains Expansion in November",
-   "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
-   "source": "EE Times",
-   "published": "2026-12-04T14:26:55+00:00",
-   "desc": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady.",
-   "excerpt": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady.",
-   "tag": null
-  },
-  {
-   "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
-   "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-   "source": "EE Times",
-   "published": "2026-12-04T08:52:11+00:00",
-   "desc": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
-   "excerpt": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy.",
-   "tag": "package"
   },
   {
    "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
@@ -1554,75 +1633,12 @@
    "tag": "package"
   },
   {
-   "title": "Chip Industry Week In Review",
-   "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-04T08:01:46+00:00",
-   "desc": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.",
-   "excerpt": "Mr.",
-   "tag": "industry"
-  },
-  {
    "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
    "url": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
    "source": "The Next Platform",
    "published": "2026-12-03T16:00:00+00:00",
    "desc": "PARTNER CONTENT: It turns out boundaries still matter",
    "excerpt": "PARTNER CONTENT: It turns out boundaries still matter",
-   "tag": null
-  },
-  {
-   "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-   "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:06:29+00:00",
-   "desc": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.",
-   "excerpt": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.",
-   "tag": null
-  },
-  {
-   "title": "Securing Ethernet All The Way To The Automotive Edge",
-   "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:05:01+00:00",
-   "desc": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
-   "excerpt": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
-   "tag": null
-  },
-  {
-   "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-   "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:04:06+00:00",
-   "desc": "A rich set of building blocks for specialized components for high-performance computing and AI applications.",
-   "excerpt": "A rich set of building blocks for specialized components for high-performance computing and AI applications.",
-   "tag": "package"
-  },
-  {
-   "title": "The Peripheral Challenge Of Physical AI",
-   "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:03:36+00:00",
-   "desc": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.",
-   "excerpt": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.",
-   "tag": null
-  },
-  {
-   "title": "Data Center Power Systems Become A Cybersecurity Battleground",
-   "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:02:58+00:00",
-   "desc": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.",
-   "excerpt": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.",
-   "tag": null
-  },
-  {
-   "title": "Are Automobiles Physical AI?",
-   "url": "https://semiengineering.com/are-automobiles-physical-ai/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-03T08:01:48+00:00",
-   "desc": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety.",
-   "excerpt": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety.",
    "tag": null
   },
   {
@@ -1693,15 +1709,6 @@
    "url": "https://www.nextplatform.com/compute/2026/11/25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184",
    "source": "The Next Platform",
    "published": "2026-11-25T15:58:07+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "NCSA Gets Supercomputing Capacity With $334 Million Schmidt Sciences Grant",
-   "url": "https://www.nextplatform.com/hpc/2026/11/24/ncsa-gets-supercomputing-capacity-with-334-million-schmidt-sciences-grant/5311971",
-   "source": "The Next Platform",
-   "published": "2026-11-24T18:07:53+00:00",
    "desc": "",
    "excerpt": "",
    "tag": null
