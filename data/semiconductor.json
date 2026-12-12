@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-11T10:45:35+00:00",
+ "updated": "2026-12-12T10:51:42+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -69,8 +69,8 @@
    "kw_hits": 4,
    "abstract": "Hyperdimensional computing (HDC) represents information in a high-dimensional space, offering advantages over deep neural networks (DNNs) such as compact models, robustness to soft errors, and the ability to perform one/few-shot learning without significant accuracy loss. Despite its potential, encoding data into hyperdimensional representations is bottlenecked by data movement between processors and memory in conventional systems. Processing-in-memory (PIM) mitigates this by embedding computation near or within memory, reducing latency and energy consumption. High-Bandwidth Memory (HBM) is a 3D-stacked DRAM technology that provides high internal bandwidth and bank-level parallelism, making it well suited for data-intensive workloads. In this work, we present HELIOS, the first hyperdimensional in-HBM system for fast and energy-efficient classification. By performing encoding, training,…",
    "excerpt": "Hyperdimensional computing (HDC) represents information in a high-dimensional space, offering advantages over deep neural networks (DNNs) such as compact models, robustness to soft errors, and the ability to perform…",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 8.0,
    "tag": "memory"
   },
@@ -164,8 +164,8 @@
    "kw_hits": 3,
    "abstract": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accuracy on temporal tasks but add state to every neu- ron, and, to our knowledge, no FPGA accelerator supports them in recurrent SNNs. We present Sharp, an event-driven FPGA ac- celerator for recurrent SNNs with dendritic neurons. In Sharp, a spike costs one multiply-accumulate per neuron for any number of branches. Its formally verified primitives make it bit-exact with an FP32 reference. On an AMD Alveo U55C, it has up to 19x higher throughput and 45x less energy than a compiled GPU at batch 1, and…",
    "excerpt": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 6.0,
    "tag": "accel"
   },
@@ -365,8 +365,8 @@
    "kw_hits": 2,
    "abstract": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present the Hardware Awareness Benchmark (HAB), 17 execution-free questions that measure a model's target knowledge before synthesis, and Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals or via an interactive lookup tool that replaces them. Across 17 model-target pairs, unassisted HAB scores track matrix pass rates without target execution (Spearman rho = 0.62), and all four pairs that score at least 95% go on to pass 100% of unassisted GPU matrix tasks.…",
    "excerpt": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -388,8 +388,8 @@
    "kw_hits": 2,
    "abstract": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs. Yet, in spite of their widespread use, programming them requires deep hardware expertise and remains a difficult task. While LLM-based coding agents are increasingly automating the development of system software, hardware presents a far larger design space governed by strict multi-objective constraints requiring throughput, timing closure, resource fit, and host compatibility simultaneously. We hypothesize that shells and agents are complementary: the shell confines the design space to a small set of predefined interfaces, and the agent builds the application logic against them. To test this idea, we present GENIE, an agentic system that raises the level of abstraction from standardized hardware interfaces to plain-English application intent, turning behavioral…",
    "excerpt": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": null
   },
@@ -941,7 +941,7 @@
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1653,
+   "cited_by": 1654,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -957,7 +957,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1129,
+   "cited_by": 1131,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -973,7 +973,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 641,
+   "cited_by": 644,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -989,7 +989,7 @@
   {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 438,
+   "cited_by": 432,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -1021,7 +1021,7 @@
   {
    "title": "Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence",
    "year": 2024,
-   "cited_by": 418,
+   "cited_by": 419,
    "venue": "Science",
    "url": "https://doi.org/10.1126/science.adl1203",
    "query": "chiplet",
@@ -1037,7 +1037,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 405,
+   "cited_by": 406,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1053,7 +1053,7 @@
   {
    "title": "UNPU: An Energy-Efficient Deep Neural Network Accelerator With Fully Variable Weight Bit Precision",
    "year": 2018,
-   "cited_by": 382,
+   "cited_by": 381,
    "venue": "IEEE Journal of Solid-State Circuits",
    "url": "https://doi.org/10.1109/jssc.2018.2865489",
    "query": "neural network accelerator",
@@ -1069,7 +1069,7 @@
   {
    "title": "Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System",
    "year": 2022,
-   "cited_by": 345,
+   "cited_by": 346,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2022.3174101",
    "query": "processing-in-memory",
@@ -1085,7 +1085,7 @@
   {
    "title": "NullHop: A Flexible Convolutional Neural Network Accelerator Based on Sparse Representations of Feature Maps",
    "year": 2018,
-   "cited_by": 328,
+   "cited_by": 330,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
    "url": "https://doi.org/10.1109/tnnls.2018.2852335",
    "query": "neural network accelerator",
@@ -1117,7 +1117,7 @@
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
    "year": 2022,
-   "cited_by": 277,
+   "cited_by": 278,
    "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology",
    "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
    "query": "chiplet",
@@ -1133,7 +1133,7 @@
   {
    "title": "Processing-in-memory: A workload-driven perspective",
    "year": 2019,
-   "cited_by": 274,
+   "cited_by": 275,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2019.2934048",
    "query": "processing-in-memory",
@@ -1149,7 +1149,7 @@
   {
    "title": "Active Memory Cube: A processing-in-memory architecture for exascale systems",
    "year": 2015,
-   "cited_by": 242,
+   "cited_by": 241,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2015.2409732",
    "query": "processing-in-memory",
@@ -1197,7 +1197,7 @@
   {
    "title": "A Reconfigurable Streaming Deep Convolutional Neural Network Accelerator for Internet of Things",
    "year": 2017,
-   "cited_by": 227,
+   "cited_by": 226,
    "venue": "IEEE Transactions on Circuits and Systems I Regular Papers",
    "url": "https://doi.org/10.1109/tcsi.2017.2735490",
    "query": "neural network accelerator",
@@ -1259,7 +1259,7 @@
   {
    "title": "Hardware Approximate Techniques for Deep Neural Network Accelerators: A Survey",
    "year": 2022,
-   "cited_by": 210,
+   "cited_by": 211,
    "venue": "ACM Computing Surveys",
    "url": "https://doi.org/10.1145/3527156",
    "query": "neural network accelerator",
@@ -1275,7 +1275,7 @@
   {
    "title": "GraphH: A Processing-in-Memory Architecture for Large-Scale Graph Processing",
    "year": 2018,
-   "cited_by": 204,
+   "cited_by": 199,
    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
    "url": "https://doi.org/10.1109/tcad.2018.2821565",
    "query": "processing-in-memory",
@@ -1291,7 +1291,7 @@
   {
    "title": "LazyPIM: An Efficient Cache Coherence Mechanism for Processing-in-Memory",
    "year": 2016,
-   "cited_by": 199,
+   "cited_by": 197,
    "venue": "IEEE Computer Architecture Letters",
    "url": "https://doi.org/10.1109/lca.2016.2577557",
    "query": "processing-in-memory",
@@ -1369,22 +1369,6 @@
    "tag": "package"
   },
   {
-   "title": "An Agile Approach to Building RISC-V Microprocessors",
-   "year": 2016,
-   "cited_by": 153,
-   "venue": "IEEE Micro",
-   "url": "https://doi.org/10.1109/mm.2016.11",
-   "query": "RISC-V",
-   "authors": [
-    "Yunsup Lee",
-    "Andrew S. Waterman",
-    "Henry M. Cook"
-   ],
-   "abstract": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures. However, even huge teams are struggling to complete large, complex designs on schedule using traditional rigid development flows. This article presents an agile hardware development methodology, which the authors adopted for 11 RISC-V microprocessor tape-outs on modern 28-nm and 45-nm CMOS processes in the past five years. The authors discuss how this approach enabled small teams to build energy-efficient, cost-effective, and industry-competitive high-performance microprocessors in a matter of months. Their agile methodology relies on rapid iterative improvement of fabricatable prototypes using hardware generators written in Chisel, a new hardware description language…",
-   "excerpt": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures.",
-   "tag": "arch"
-  },
-  {
    "title": "VPQC: A Domain-Specific Vector Processor for Post-Quantum Cryptography Based on RISC-V Architecture",
    "year": 2020,
    "cited_by": 153,
@@ -1401,9 +1385,25 @@
    "tag": "arch"
   },
   {
+   "title": "An Agile Approach to Building RISC-V Microprocessors",
+   "year": 2016,
+   "cited_by": 152,
+   "venue": "IEEE Micro",
+   "url": "https://doi.org/10.1109/mm.2016.11",
+   "query": "RISC-V",
+   "authors": [
+    "Yunsup Lee",
+    "Andrew S. Waterman",
+    "Henry M. Cook"
+   ],
+   "abstract": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures. However, even huge teams are struggling to complete large, complex designs on schedule using traditional rigid development flows. This article presents an agile hardware development methodology, which the authors adopted for 11 RISC-V microprocessor tape-outs on modern 28-nm and 45-nm CMOS processes in the past five years. The authors discuss how this approach enabled small teams to build energy-efficient, cost-effective, and industry-competitive high-performance microprocessors in a matter of months. Their agile methodology relies on rapid iterative improvement of fabricatable prototypes using hardware generators written in Chisel, a new hardware description language…",
+   "excerpt": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures.",
+   "tag": "arch"
+  },
+  {
    "title": "A scalable processing-in-memory accelerator for parallel graph processing",
    "year": 2015,
-   "cited_by": 147,
+   "cited_by": 149,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/2872887.2750386",
    "query": "processing-in-memory",
@@ -1418,6 +1418,51 @@
   }
  ],
  "news": [
+  {
+   "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+   "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+   "source": "EE Times",
+   "published": "2026-12-11T23:00:00+00:00",
+   "desc": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business.",
+   "excerpt": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business.",
+   "tag": null
+  },
+  {
+   "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+   "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+   "source": "EE Times",
+   "published": "2026-12-11T21:11:05+00:00",
+   "desc": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing.",
+   "excerpt": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing.",
+   "tag": null
+  },
+  {
+   "title": "Why Materials Will Decide the Next Chip Era",
+   "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+   "source": "EE Times",
+   "published": "2026-12-11T21:02:24+00:00",
+   "desc": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it.",
+   "excerpt": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it.",
+   "tag": "package"
+  },
+  {
+   "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+   "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+   "source": "EE Times",
+   "published": "2026-12-11T20:53:28+00:00",
+   "desc": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics.",
+   "excerpt": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics.",
+   "tag": "industry"
+  },
+  {
+   "title": "Sabi and AMD Control AI with Your Thoughts",
+   "url": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+   "source": "EE Times",
+   "published": "2026-12-11T15:07:30+00:00",
+   "desc": "Sabi's vision is a direct interface between the user's brain and an AI model.",
+   "excerpt": "Sabi's vision is a direct interface between the user's brain and an AI model.",
+   "tag": "industry"
+  },
   {
    "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
    "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
@@ -1464,6 +1509,15 @@
    "tag": null
   },
   {
+   "title": "Collect or act: what it really takes to feed LLMs and AI agents from the live web",
+   "url": "https://intelligence.theregister.com/paper/view/21509",
+   "source": "The Next Platform",
+   "published": "2026-12-11T00:00:00+00:00",
+   "desc": "AI uses the live web to collect public data for training and retrieval, and to let agents browse websites and complete user tasks.",
+   "excerpt": "AI uses the live web to collect public data for training and retrieval, and to let agents browse websites and complete user tasks.",
+   "tag": null
+  },
+  {
    "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
    "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
    "source": "EE Times",
@@ -1497,15 +1551,6 @@
    "published": "2026-12-10T15:00:00+00:00",
    "desc": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also accommodate compact installation spaces, exposed cable routes, moving doors, and maintenance access. This white paper presents an application-based framework for selecting connectors and cable assemblies for surveillance cameras, video doorbells,",
    "excerpt": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference.",
-   "tag": null
-  },
-  {
-   "title": "Google to Install Quantum Computer at MIT in 2028",
-   "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
-   "source": "EE Times",
-   "published": "2026-12-10T09:29:43+00:00",
-   "desc": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028.",
-   "excerpt": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028.",
    "tag": null
   },
   {
@@ -1581,42 +1626,6 @@
    "tag": "memory"
   },
   {
-   "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
-   "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
-   "source": "EE Times",
-   "published": "2026-12-09T22:00:00+00:00",
-   "desc": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations.",
-   "excerpt": "SpaceX and Tesla called off their merger over valuation.",
-   "tag": null
-  },
-  {
-   "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-   "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-   "source": "EE Times",
-   "published": "2026-12-09T14:59:26+00:00",
-   "desc": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview.",
-   "excerpt": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview.",
-   "tag": "process"
-  },
-  {
-   "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
-   "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-   "source": "EE Times",
-   "published": "2026-12-09T13:43:03+00:00",
-   "desc": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference.",
-   "excerpt": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference.",
-   "tag": "accel"
-  },
-  {
-   "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
-   "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
-   "source": "EE Times",
-   "published": "2026-12-09T08:55:56+00:00",
-   "desc": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more functionality to devices at the edge.",
-   "excerpt": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro.",
-   "tag": null
-  },
-  {
    "title": "TACC’s “Sagebrush” Cluster Is All About Flexible AI Inference For Science",
    "url": "https://www.nextplatform.com/hpc/2026/12/08/taccs-sagebrush-cluster-is-all-about-flexible-ai-inference-for-science/5315381",
    "source": "The Next Platform",
@@ -1641,15 +1650,6 @@
    "published": "2026-12-07T18:48:53+00:00",
    "desc": "",
    "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "Selling Cybersecurity Worksheet",
-   "url": "https://intelligence.theregister.com/paper/view/21466",
-   "source": "The Next Platform",
-   "published": "2026-12-07T00:00:00+00:00",
-   "desc": "This worksheet helps you turn a complex security stack into a clear narrative clients can say yes to.",
-   "excerpt": "This worksheet helps you turn a complex security stack into a clear narrative clients can say yes to.",
    "tag": null
   },
   {
@@ -1714,15 +1714,6 @@
    "desc": "",
    "excerpt": "",
    "tag": "industry"
-  },
-  {
-   "title": "The Software-Defined Mirage And The Alien Worlds Of Socket Cores And OS Kernels",
-   "url": "https://www.nextplatform.com/control/2026/11/27/the-software-defined-mirage-and-the-alien-worlds-of-socket-cores-and-os-kernels/5313186",
-   "source": "The Next Platform",
-   "published": "2026-11-27T15:04:38+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": null
   }
  ],
  "score_rule": "score = 2*keyword_hits(title+abstract) + ln(1+citations); source: arXiv API, OpenAlex"
