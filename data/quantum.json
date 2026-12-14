@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-13T08:58:25+00:00",
+ "updated": "2026-12-14T09:18:20+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -51,27 +51,6 @@
    "venue": "arXiv",
    "score": 12.0,
    "tag": "qec"
-  },
-  {
-   "id": "2612.07454",
-   "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
-   "url": "https://arxiv.org/abs/2612.07454",
-   "authors": [
-    "Diane Zink",
-    "Louis Vignoli"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-04",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 4,
-   "abstract": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers. In particular, quantum attack on ECC-256 is a cryptographically-relevant widespread benchmark. Quantum low-density parity-check (qLDPC) codes allow for spatially efficient computing architectures capable of such an application. We investigate how to implement a qLDPC-based architecture through physical operations on a reconfigurable neutral-atom array. To this end, we build a pipeline that compiles logical circuits into Pauli-product measurements and derives the atom configurations needed for syndrome extraction. For a low-qubit ECC-256 algorithm ($1200$ logical qubits, $9\\times10^7$ Toffoli gates) in a $[[510,16,24]]$ GB code architecture, after some space-time tradeoffs made possible by an explicit breakdown, we report an implementation cost of $180$ days and $101{,}900$ physical…",
-   "excerpt": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 8.0,
-   "tag": "arch"
   },
   {
    "id": "2612.17210",
@@ -271,25 +250,114 @@
    "tag": "qec"
   },
   {
-   "id": "2612.08566",
-   "title": "ChatQEC: An Assistant for Quantum Error Correction with Cited Answers, Simulations, and Hardware Runs",
-   "url": "https://arxiv.org/abs/2612.08566",
+   "id": "2612.17841",
+   "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+   "url": "https://arxiv.org/abs/2612.17841",
    "authors": [
-    "Sharmin Afrose",
-    "Vicente A. Leyton-Ortega",
-    "Ethan Seefried"
+    "Yu Gan",
+    "Yuqing Li",
+    "Yue Yu"
    ],
-   "n_authors": 8,
-   "published": "2026-12-05",
+   "n_authors": 9,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph",
+    "cs.AI",
+    "physics.comp-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation. Under ideal syndrome extraction and single-fault recovery, protected Clifford errors in the energy and exact gradient fall from first to second order in the physical Clifford noise strength $λ_C$, while pre-encoding noise on injected rotation states stays first order. In an exact logical-level simulation of the 19-qubit encoded protocol, encoding lowers the final energy error up to $λ_C = 0.15$, cutting it by 195 mHa at $λ_C = 0.05$ (176 mHa from execution bias and 19 mHa…",
+   "excerpt": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.17839",
+   "title": "Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout",
+   "url": "https://arxiv.org/abs/2612.17839",
+   "authors": [
+    "Tomoya Hayata"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-11",
    "categories": [
     "quant-ph"
    ],
-   "kw_hits": 3,
-   "abstract": "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use. General-purpose chat models do not close the gap: they quote wrong thresholds, confuse code parameters, and often cannot run the circuit they describe. We present ChatQEC, an assistant that answers QEC questions only from evidence it can cite or from a tool it actually ran, and refuses when it has neither. It combines a curated canonical wiki and a typed source registry with hybrid, authority-aware retrieval, and a tool loop in which the model can call 28 tools for QEC simulation, decoding, fault-tolerant compilation, and running circuits on IBM Quantum and IQM hardware. In one conversation, a learner can go from a cited definition to a simulated circuit to that circuit mapped onto a real device, and a researcher can compare decoders without writing a…",
-   "excerpt": "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
+   "kw_hits": 2,
+   "abstract": "Given local stabilizer generators, qubit coordinates, and an ideal syndrome for a distance-$d$ planar stabilizer code on $n$ qubits, our deterministic decoder corrects every Pauli error of weight below $d/2$ in time $n^{O(qr^2)}$, where $q$ bounds the number of qubits per lattice point and $r$ bounds the check range. For planar local Calderbank--Shor--Steane (CSS) codes encoding one logical qubit with identical $X$- and $Z$-check spaces, a polynomial-time parity rule uses the correction radius to attain, among binary decoders that correct every error within that radius, the smallest leading failure coefficient under independent bit flips. For destructive readout of any planar local CSS code, repeated tree verification of Shor-type cat ancillas preserves the distance of direct readout through any number of extraction rounds. From the verification records and final data bits, we recover…",
+   "excerpt": "Given local stabilizer generators, qubit coordinates, and an ideal syndrome for a distance-$d$ planar stabilizer code on $n$ qubits, our deterministic decoder corrects every Pauli error of weight below $d/2$ in time…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17800",
+   "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+   "url": "https://arxiv.org/abs/2612.17800",
+   "authors": [
+    "Nicholas S. DiBrita",
+    "Ben Lindenbaum",
+    "Jason Ludmir"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "kw_hits": 2,
+   "abstract": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections. Belief propagation (BP) decoders are fast, but on many codes they converge slowly or get trapped in cycles, and their accurate variants, Relay-BP and BP+OSD, fix this with serial work that lengthens decoding. This work presents PanDEMonium, which makes any BP-family decoder embarrassingly parallel: it runs K unmodified copies of the decoder, each initialized with its own seeded perturbation of the detector error model (DEM) priors, and returns the first correction that satisfies the syndrome. Across bivariate-bicycle, surface, and color codes, PanDEMonium reduces BP's mean iterations by 65% and its logical error rate from 7% to 3% per round, and it reduces the iterations of Relay-BP and BP+OSD by 47-65% and 64% at an equal or lower…",
+   "excerpt": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17638",
+   "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+   "url": "https://arxiv.org/abs/2612.17638",
+   "authors": [
+    "Alexandru Paler",
+    "Ioana Moflic"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that propagate logical Pauli operators from inputs to outputs. Computing these surfaces relies either on general SAT encodings or ad-hoc graph traversal. We show that correlation surfaces are solutions of an XOR-SAT instance, derived from a ZX-diagram by decomposing every spider into three-legged spiders with linear parity (``pairwise'') or equality (``all-or-none'') constraints. This formulation (i) is solvable in polynomial time by Gaussian elimination, (ii) detects local and non-local applications of the Hopf rule through unsatisfiability, and (iii) maps directly to a parity-check matrix, so that message-passing decoders such as belief-propagation (BP) and ordered statistics…",
+   "excerpt": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17631",
+   "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+   "url": "https://arxiv.org/abs/2612.17631",
+   "authors": [
+    "Karrie Kah Yee Chey",
+    "Giuseppe Di Guglielmo",
+    "Vince Kurtz"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph",
+    "cs.LG"
+   ],
+   "kw_hits": 2,
+   "abstract": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibility of co-locating in the cryogenics offering even further savings. This motivates studies of efficient decoders that may be translated to hardware. We study neural-network decoders based on gated recurrent units (GRUs) for rotated surface codes at distances d=5,7,9 under simulated circuit-level noise. Across the tested physical error rates of 0.3%, 0.4%, and 0.5%, single-basis Z-memory GRU decoders reduce logical error probabilities by 14.3-41.8% relative to uncorrelated minimum-weight perfect matching (MWPM). At p=0.4%, sharing recurrent layers between X- and Z-memory decoders reduces the total parameter count by 31-50% while retaining…",
+   "excerpt": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "qec"
   },
   {
@@ -628,87 +696,138 @@
    "tag": "qec"
   },
   {
-   "id": "2612.08578",
-   "title": "Classical Communication Area Laws and Rate-Exponent Trade-offs in Modular Quantum Error Correction",
-   "url": "https://arxiv.org/abs/2612.08578",
+   "id": "2612.18989",
+   "title": "Fidelity estimation of $T$-gate networks with stabilizer operations",
+   "url": "https://arxiv.org/abs/2612.18989",
    "authors": [
-    "Vicenzo Scavino Alfaro"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-05",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 2,
-   "abstract": "A logical measurement returns one bit, but the checks needed to interpret it can be spread over two processors and many rounds. We derive classical communication area laws for recovering a logical sign on a shared surface-code patch. At sufficiently low independent Pauli noise, exponential error suppression costs order $n$ bits across a seam of length $n$. In a modular Clifford circuit with noisy destructive readout it costs order $nT$ bits over $T$ rounds, even for one deferred frame. We certify this law at simultaneous local circuit noise of $0.10\\%$ and arbitrary Pauli noise of $1\\%$ on independent Bell links. Adaptive communication in both directions preserves these lower bounds. On the Bell square with independent bit and phase faults, one bit per boundary site recovers the joint decoder's leading low-noise exponent at fixed interior coverage. On an asymmetric repetition comb,…",
-   "excerpt": "A logical measurement returns one bit, but the checks needed to interpret it can be spread over two processors and many rounds.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "qec"
-  },
-  {
-   "id": "2612.07034",
-   "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
-   "url": "https://arxiv.org/abs/2612.07034",
-   "authors": [
-    "Adrian Liu",
-    "Yifei Cui",
-    "Boyu Jin"
+    "Adam Bílek",
+    "Paulina Lewandowska",
+    "Ryszard Kukulski"
    ],
    "n_authors": 6,
-   "published": "2026-12-04",
-   "categories": [
-    "quant-ph",
-    "cs.LG"
-   ],
-   "kw_hits": 2,
-   "abstract": "Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions. In this work, we introduce SynQBench, a hardware-grounded synthetic benchmark for neural QEC decoders. SynQBench integrates device-dependent physical profiles and empirical calibrations into a circuit-aware noise model, enabling the scalable generation of faithful, labeled syndrome data. We validate the statistical fidelity of SynQBench against Google's Willow processor measurements, achieving an $8.2\\times$ reduction in the mean absolute error of detector-event rates relative to the widely used SI1000…",
-   "excerpt": "Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "qec"
-  },
-  {
-   "id": "2612.11822",
-   "title": "Universal Fault-Tolerant Computation on Three-Dimensional Layer Codes at Optimal Distance",
-   "url": "https://arxiv.org/abs/2612.11822",
-   "authors": [
-    "Aryaman Katoch"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-04",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 2,
-   "abstract": "Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=Θ(N^3)$, $k=Θ(N)$ and $d=Θ(N^2)$. We prove a threshold theorem for universal fault-tolerant computation on layer codes using only nearest-neighbor operations, for local-stochastic circuit noise below a constant threshold. Logical measurements preserve the static distance $d$ of the encoded data, which retain circuit-level fault distance $Ω(d)$; errors that resource states acquire in transit are suppressed by distillation. Gauging-based measurements derive their distance from ancilla-graph expansion, which large nearest-neighbor graphs in three dimensions lack. We instead exploit geometry: in an explicit layer-code realization, pure-$X$ and pure-$Z$ logical classes have representatives on single flat layers at every position, so a…",
-   "excerpt": "Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=Θ(N^3)$, $k=Θ(N)$ and $d=Θ(N^2)$.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "qec"
-  },
-  {
-   "id": "2612.09313",
-   "title": "Extended detector error model",
-   "url": "https://arxiv.org/abs/2612.09313",
-   "authors": [
-    "Isaac H. Kim"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-06",
+   "published": "2026-12-11",
    "categories": [
     "quant-ph"
    ],
    "kw_hits": 1,
-   "abstract": "We propose an extension of the detector error model for designing universal fault-tolerant quantum circuits, which is a natural generalization of \\texttt{stim}'s detector error model in the presence of $T$-gates. For many magic state preparation protocols, the model lets us simulate the exact measurement statistics of detectors and logical observables purely from Pauli stabilizer operations. This leads to a fast sampling method and a framework for finding Clifford corrections. We provide an open-source implementation, \\texttt{xtim}.",
-   "excerpt": "We propose an extension of the detector error model for designing universal fault-tolerant quantum circuits, which is a natural generalization of \\texttt{stim}'s detector error model in the presence of $T$-gates.",
-   "cited_by": 1,
-   "venue": "arXiv",
-   "score": 2.69,
+   "abstract": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the next by a quantum memory. In this work, we treat the $N$ uses of a noisy $T$ gate as a quantum network and quantify them by a single number, the fidelity $F$ compared with $N$ ideal $T$ gates. We introduce a randomized routing protocol with random Clifford twirls that estimates $F$ with perfect stabilizer operations, final measurements and three qubits by sending each twirled use through a randomly chosen qubit. We prove that its estimator is unbiased and needs $\\lceil 4\\ln(2/λ)/\\varepsilon^2\\rceil$ runs for precision $\\varepsilon$ and failure probability $λ$, independently of $N$, and that this is optimal up to a constant factor even for procedures with arbitrary…",
+   "excerpt": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
    "tag": "qec"
+  },
+  {
+   "id": "2612.18976",
+   "title": "Universal logic with the toric code",
+   "url": "https://arxiv.org/abs/2612.18976",
+   "authors": [
+    "Kiran Amin",
+    "Andrew Patterson",
+    "Ophelia Crawford"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code. We report numerical simulations of our addressable transversal Clifford operations under $p=0.1\\%$ circuit-level, uniform depolarising noise and find that they consistently outperform the corresponding logical operations on the rotated planar code, while being competitive with existing methods for addressable logic in the toric code. Moreover, for a fixed target logical error probability at $p=0.1\\%$, we find that the toric code is $1.3$-$5\\times$ more qubit efficient than the rotated planar code for logic and memory. We also introduce novel techniques for magic state cultivation in the toric code that outperform previous methods for cultivation in the planar code.…",
+   "excerpt": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.18912",
+   "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
+   "url": "https://arxiv.org/abs/2612.18912",
+   "authors": [
+    "Sheng-Hsuan Huang",
+    "Hans Dang",
+    "Sebastian Luff"
+   ],
+   "n_authors": 23,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph",
+    "physics.atom-ph",
+    "physics.optics"
+   ],
+   "kw_hits": 1,
+   "abstract": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet. In recent years, there has been a focus on using satellites or other high-altitude platforms and free-space optical links to overcome distance limitations due to absorption in fiber networks. Yet, extending those connections beyond optical point-to-point links by introducing quantum memories/repeaters poses additional challenges, as the sources of quantum states have to be tuned and stabilized to narrow linewidth transitions while still complying with size and power constraints. The memory furthermore needs to be optimized for photon interaction efficiency. In this work, we demonstrate the successful coupling of light from a narrow-band downconversion source on board a research aircraft to a single trapped ion via an optical free-space link with a total link loss…",
+   "excerpt": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "comm"
+  },
+  {
+   "id": "2612.18565",
+   "title": "Interpretable machine learning of quantum dynamics reveals slow scars in driven Rydberg arrays",
+   "url": "https://arxiv.org/abs/2612.18565",
+   "authors": [
+    "Paulin de Schoulepnikoff",
+    "Hendrik Poulsen Nautrup",
+    "Maksym Serbyn"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Time-resolved projective measurements on quantum simulators can now access many-body dynamics in regimes that challenge classical methods. Yet extracting physical insight from such raw, stochastic data remains difficult. The main challenge is to find suitable observables that may help us characterize the wide variety of dynamical regimes these systems reach. Here we show that an interpretable generative model can identify such observables autonomously, and in doing so reveal dynamical phenomena that standard diagnostics miss. We introduce a variational autoencoder that compresses an entire time series of measurements into a few latent variables, while an autoregressive decoder generates samples at a user-specified time, even beyond the training window. We use this model to investigate a periodically driven chain of Rydberg atoms, where the model resolves the known frozen, thermalizing…",
+   "excerpt": "Time-resolved projective measurements on quantum simulators can now access many-body dynamics in regimes that challenge classical methods.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.17988",
+   "title": "Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation",
+   "url": "https://arxiv.org/abs/2612.17988",
+   "authors": [
+    "Yuto Morohoshi",
+    "Kosuke Mitarai",
+    "Chusei Kiumi"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Randomized product-formula algorithms offer advantages over their deterministic counterparts and are expected to play a key role in achieving the first practical quantum advantage in the early fault-tolerant era. Among them, qDRIFT trades bias against gate count, whereas Time Evolution by Probabilistic Angle Interpolation (TE-PAI) is unbiased but trades gate count against sampling overhead. In this work, we propose Generalized TE-PAI, a framework that unifies these ideas and allows the trade-off among bias, gate count, and sampling overhead to be tuned to a prescribed accuracy. Generalized TE-PAI continuously interpolates between TE-PAI and its biased variant (Biased TE-PAI), which is the counterpart of qDRIFT within the framework. Like TE-PAI, Generalized TE-PAI retains a finite expected gate count in the limit of infinitely many Trotter steps; in this limit, its error bound depends on…",
+   "excerpt": "Randomized product-formula algorithms offer advantages over their deterministic counterparts and are expected to play a key role in achieving the first practical quantum advantage in the early fault-tolerant era.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.17961",
+   "title": "Deep Generative Optimization for Quantum Control",
+   "url": "https://arxiv.org/abs/2612.17961",
+   "authors": [
+    "Shunsuke Daimon",
+    "Genko Genov",
+    "Ressa S. Said"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "High-fidelity qubit control requires optimizing control pulses in a high-dimensional waveform space. Conventional methods, such as a gradient-free dressed chopped random basis (dCRAB) method, restrict waveforms to a linear combination of a limited set of basis functions, limiting expressivity and requiring many costly evaluations. We propose a deep generative optimization protocol using a variational autoencoder (VAE) that compresses 500-dimensional pulse waveforms into an 8-dimensional latent vector. The trained VAE decoder serves as an expressive waveform generator, enabling direct optimization in the low-dimensional latent space without relying on any predefined basis. Because the number of optimization variables is reduced, a direct-search optimizer can find high-fidelity pulses with fewer cost-function evaluations than conventional methods. Applied to a spin qubit under…",
+   "excerpt": "High-fidelity qubit control requires optimizing control pulses in a high-dimensional waveform space.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
   },
   {
    "id": "2612.17305",
@@ -803,119 +922,19 @@
    "venue": "arXiv",
    "score": 2.0,
    "tag": "hardware"
-  },
-  {
-   "id": "2612.16818",
-   "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action",
-   "url": "https://arxiv.org/abs/2612.16818",
-   "authors": [
-    "Eric J. Kuehnke",
-    "Jens Eisert"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-10",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Transversal gates implement logical operations through independent single-qubit gates, so errors cannot spread between physical qubits during the operation. We identify when the search for Pauli stabilizer codes with transversal non-Clifford gates can be restricted to Calderbank-Shor-Steane (CSS) codes. To formalize this, we introduce a full logical action condition which is fulfilled when non-Pauli transversal actions collectively involve all encoded qubits, independently of the logical basis. Then, we prove that every non-decomposable stabilizer code of distance at least two with full logical action and a physically non-Clifford transversal gate has a CSS counterpart. This counterpart uses the same numbers of physical and logical qubits, has at least the original distance, and retains every original transversal logical action. The construction uses a diagonal-Clifford transformation…",
-   "excerpt": "Transversal gates implement logical operations through independent single-qubit gates, so errors cannot spread between physical qubits during the operation.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "qec"
-  },
-  {
-   "id": "2612.16733",
-   "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles",
-   "url": "https://arxiv.org/abs/2612.16733",
-   "authors": [
-    "Sangjin Lee",
-    "Sangkook Choi"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-10",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Simulating density-matrix dynamics is an important building block for early fault-tolerant quantum algorithms. This regime calls for accurate estimation with limited circuit depths and qubit counts while keeping sampling costs manageable. Here, we propose qSHIFT$^{+}$, an auxiliary-gate sampling protocol for higher-order simulation of density-matrix dynamics using signed ensembles. qSHIFT$^{+}$ achieves higher-order precision by matching the Taylor expansion of the ideal dynamics using signed sampling weights, which can lead to a sign problem. Auxiliary gates enable us to adjust the sampling weights and balance circuit length against sampling cost. We prove that a number of auxiliary gates cubic in the matching order suffices to bound the signed-sampling overhead by a constant. For a fixed Hamiltonian and evolution time, the gate complexity per circuit scales polylogarithmically with…",
-   "excerpt": "Simulating density-matrix dynamics is an important building block for early fault-tolerant quantum algorithms.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "algo"
-  },
-  {
-   "id": "2612.16620",
-   "title": "Andreev Spectroscopy via Higher Levels of a Superconducting Gatemon Qubit",
-   "url": "https://arxiv.org/abs/2612.16620",
-   "authors": [
-    "David Feldstein-Bofill",
-    "Zhenhai Sun",
-    "Ksenia Shagalov"
-   ],
-   "n_authors": 9,
-   "published": "2026-12-10",
-   "categories": [
-    "quant-ph",
-    "cond-mat.mes-hall"
-   ],
-   "kw_hits": 1,
-   "abstract": "The energy spectrum of a superconducting qubit carries information about the transmission channels of its Josephson junction. However, the lowest transitions provide limited information about the underlying channel distribution. Here, we use multilevel spectroscopy of a qubit with a gate-tunable semiconductor weak link to reconstruct individual channel transmissions. Transitions up to the fifth excited state reveal smoothly evolving channel trajectories and predominantly sequential channel opening under electrostatic gating. We further derive analytical relations between the qubit spectrum and the first three transmission power sums, allowing us to infer the microscopic channel structure without fitting individual transmissions. Finally, we include finite-length corrections, which do not change the qualitative channel evolution but modify the inferred transmission values.",
-   "excerpt": "The energy spectrum of a superconducting qubit carries information about the transmission channels of its Josephson junction.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "hardware"
-  },
-  {
-   "id": "2612.16619",
-   "title": "Beyond prepare-and-measure: Echo-mediated estimation of observable moments with fewer shots and suppressed noise-induced bias",
-   "url": "https://arxiv.org/abs/2612.16619",
-   "authors": [
-    "Sergey N. Filippov",
-    "Tommaso Tufarelli",
-    "Stefan Knecht"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-10",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Extracting reliable observable estimates from quantum computers is central to using these devices productively for studying complex many-body and molecular systems. Even the seemingly optimal direct-measurement estimation (DME), i.e., measuring the prepared state in the eigenbasis of the observable, is fundamentally limited in two ways: shot noise sets a floor on statistical precision (standard quantum limit), and residual hardware errors introduce a systematic estimation bias. Here we introduce echo-mediated estimation (EME), which infers certain functions $θ(\\langle A\\rangle, \\langle A^2\\rangle, \\ldots)$ of observable moments indirectly through the Loschmidt-echo return probability under a time-local perturbation $\\exp(-iδA)$, rather than by measuring them directly. We provide theoretical guarantees that EME reduces the statistical error by 12-50\\% relative to the standard quantum…",
-   "excerpt": "Extracting reliable observable estimates from quantum computers is central to using these devices productively for studying complex many-body and molecular systems.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": null
-  },
-  {
-   "id": "2612.16200",
-   "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
-   "url": "https://arxiv.org/abs/2612.16200",
-   "authors": [
-    "Remmy Zen",
-    "Giacomo Pantaleoni",
-    "Omprakash Chandra"
-   ],
-   "n_authors": 9,
-   "published": "2026-12-10",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford deformation, which optimizes a small repeating unit of qubits; global Clifford deformation; and direct code search. We test our framework on the surface, color, and bivariate bicycle codes. First, we find that the optimization needs an accurate model of the target noise. Deformations optimized in the code-capacity setting transfer poorly to the circuit-level setting, the code size matters, and the bias strength need not be known exactly but should…",
-   "excerpt": "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": "qec"
   }
  ],
  "papers_classic": [],
  "news": [
+  {
+   "title": "U.S. Restricts Exports of Critical Quantum Computing Technologies",
+   "url": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-14T08:11:22+00:00",
+   "desc": "Insider Brief The U.S. Department of Commerce is imposing worldwide export licensing requirements on several technologies used to develop advanced quantum computers and semiconductors. The restrictions cover large-scale helium refrigeration systems, specialized chip design software, ultra-stable optical resonators and advanced semiconductor manufacturing technologies. Federal officials said the controls are intended to slow adversaries’ development of",
+   "excerpt": "Insider Brief The U.S.",
+   "tag": null
+  },
   {
    "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
    "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
@@ -996,15 +1015,6 @@
    "desc": "Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy, biotechnology, and financial services and payments, with eight industry partners helping define challenges, provide expertise and support participating teams.",
    "excerpt": "Insider Brief The U.S.",
    "tag": "industry"
-  },
-  {
-   "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
-   "url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-11T09:09:49+00:00",
-   "desc": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled electrons, keeping some highly mobile for several nanoseconds. The method could help future radiation detectors collect charge more efficiently and respond faster. Image:",
-   "excerpt": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature.",
-   "tag": null
   },
   {
    "title": "When more qubits mean fewer errors",

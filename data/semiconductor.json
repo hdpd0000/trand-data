@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-13T08:58:25+00:00",
+ "updated": "2026-12-14T09:18:20+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -99,28 +99,6 @@
    "tag": "memory"
   },
   {
-   "id": "2611.40272",
-   "title": "LogPIM: Low-Overhead Logarithmic Arithmetic for HBM-Based Processing-in-Memory",
-   "url": "https://arxiv.org/abs/2611.40272",
-   "authors": [
-    "Taewoon Kang",
-    "Jonghyun Lee",
-    "Yujin Kim"
-   ],
-   "n_authors": 5,
-   "published": "2026-11-30",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 4,
-   "abstract": "Processing-in-memory (PIM) reduces data movement cost, but integrating processing units into DRAM memory cells incurs substantial area overhead and reduces available memory capacity. We propose LogPIM, an LNS-based PIM architecture that replaces FP16 multipliers with dual-mode SIMD adders, performing LNS multiplication using fixed-point addition and FP16 accumulation. The proposed LUT controller performs LNS-to-FP16 conversion using one DRAM row per bank, while the ping-pong mechanism overlaps matrix and LUT accesses across paired banks to avoid repeated row switching. Compared to conventional HBM-PIM, LogPIM reduces processing-unit area and GeMV kernel energy by 30.1% and 33.9%, respectively. LogPIM achieves a 1.68$\\times$ speedup on average for PIM kernels with pre-encoded LNS16 inputs. The LNS16-based GeMV outputs by LogPIM achieve an average cosine similarity of 99.99% to the FP32…",
-   "excerpt": "Processing-in-memory (PIM) reduces data movement cost, but integrating processing units into DRAM memory cells incurs substantial area overhead and reduces available memory capacity.",
-   "cited_by": null,
-   "venue": null,
-   "score": 8.0,
-   "tag": "memory"
-  },
-  {
    "id": "2612.01783",
    "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
    "url": "https://arxiv.org/abs/2612.01783",
@@ -142,6 +120,28 @@
    "venue": "arXiv",
    "score": 6.69,
    "tag": "arch"
+  },
+  {
+   "id": "2612.17516",
+   "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
+   "url": "https://arxiv.org/abs/2612.17516",
+   "authors": [
+    "Bipin Thapa Magar",
+    "Ishan Thakkar",
+    "Sudeep Pasricha"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-10",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 3,
+   "abstract": "Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance. However, their repetitive, sequential operations limit the computational and memory efficiency achievable with GPUs and TPUs. We propose M3D-FLOW, a novel monolithic 3D-stackable (M3D) DRAM-based processing-near-memory (PNM) architecture that eliminates memory bottlenecks using a Cu-Cu hybrid-bonded logic die integrated with an M3D DRAM die. The M3D DRAM provides dense bank integration and a tiered organization with variable access latencies that M3D-FLOW exploits for the efficient processing of different NF workloads. To maximize compute density while minimizing area, energy, and thermal overhead, M3D-FLOW employs hybrid binary--stochastic floating-point multipliers, performing mantissa multiplication in the stochastic domain and exponent operations…",
+   "excerpt": "Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "memory"
   },
   {
    "id": "2612.15178",
@@ -346,6 +346,99 @@
    "venue": "arXiv",
    "score": 6.0,
    "tag": "memory"
+  },
+  {
+   "id": "2612.18788",
+   "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+   "url": "https://arxiv.org/abs/2612.18788",
+   "authors": [
+    "Huanyu Zhang"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-11",
+   "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.MS",
+    "cs.PF"
+   ],
+   "kw_hits": 2,
+   "abstract": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix…",
+   "excerpt": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.18764",
+   "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+   "url": "https://arxiv.org/abs/2612.18764",
+   "authors": [
+    "Yanbo Li"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-11",
+   "categories": [
+    "cs.SD",
+    "cs.AR",
+    "eess.AS"
+   ],
+   "kw_hits": 2,
+   "abstract": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cortex-M33 QEMU emulation. We combine causal eight-frame block-max binary Kullback-Leibler distillation with negative clamping (12.5->100 Hz, 40K multiscale temporal convolution), a bitmasked ring with ARMv8-M INT8 SIMD packing state into SRAM (weights in XIP Flash), and state-gated raw-mic routing isolating standby KWS from nonlinear echo cancellation, bounded gain control, and full per-turn state…",
+   "excerpt": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.18439",
+   "title": "The Simplex Potts Machine for Combinatorial Optimization",
+   "url": "https://arxiv.org/abs/2612.18439",
+   "authors": [
+    "Robbe De Prins",
+    "Siebe Arnout",
+    "Karim Khalil"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-11",
+   "categories": [
+    "cs.ET",
+    "cond-mat.dis-nn",
+    "cond-mat.stat-mech",
+    "physics.app-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges. Ising machines (IMs) are promising hardware accelerators for CO, but they rely on binary decision variables. In contrast, many complex CO problems are naturally expressed with variables that take on $k>2$ categorical states. Typical examples are scheduling, resource allocation, and the traveling salesperson problem. This mismatch motivated the introduction of Potts machines (PMs) as multi-state extensions of IMs. Yet, our earlier study showed that existing analog PMs underperform IMs, even for multi-state CO problems. Here we show that the cause lies in how these machines represent the $k$ states, making some state transitions easier than others. We introduce the simplex Potts machine (SPM), which removes this bias through a symmetric state geometry and discretized variable interactions.…",
+   "excerpt": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
+  },
+  {
+   "id": "2612.17629",
+   "title": "Monolithic Graph Optimization and Co-Design for FPGA Vision Inference",
+   "url": "https://arxiv.org/abs/2612.17629",
+   "authors": [
+    "Uygar Ege Kocakir",
+    "H. Fatih Ugurdag"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-10",
+   "categories": [
+    "cs.AR",
+    "cs.CV",
+    "cs.PF"
+   ],
+   "kw_hits": 2,
+   "abstract": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host runtime. An end-to-end measurement combines these sources, so the loss is easily attributed to the wrong one. This paper describes a measurement-driven methodology that isolates the three sources in a fixed order. It first replaces unsupported activations, such as SiLU, with hardware-compatible alternatives and rewrites dynamic channel splits, such as the chunk operation of the C2f block, into function-preserving static branches. It then verifies that the exported network computes the trained function before quantization error is assessed, and finally evaluates host-side bottlenecks through staged runtime measurements. The use case is YOLOv8m on an FPGA-based deep-learning…",
+   "excerpt": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
   },
   {
    "id": "2612.16421",
@@ -842,103 +935,73 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2612.02622",
-   "title": "Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation",
-   "url": "https://arxiv.org/abs/2612.02622",
-   "authors": [
-    "Zehuan Zhang",
-    "Quan Deng",
-    "Wenxi Gao"
-   ],
-   "n_authors": 8,
-   "published": "2026-12-01",
-   "categories": [
-    "cs.LG",
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Magnetic resonance fingerprinting (MRF) estimates multiple tissue parameters from complex-valued signals and is increasingly explored for quantitative imaging in oncology and radiotherapy. Complex-valued neural networks (CVNNs) process these signals to predict tissue parameters while preserving the coupling between their real and imaginary parts, but their predictions are deterministic and cannot flag unreliable outputs. Bayesian complex-valued neural networks (BayesCVNN) provide uncertainty estimates at the cost of repeated stochastic inference. This work presents an algorithm-hardware co-design framework that exploits two types of sparsity in such models: Bayesian-layer sparsity, from making only a subset of layers Bayesian, and activation sparsity, from the dropout operations. A sparsity-aware exploration framework jointly searches Bayesian-layer configurations and dropout rates for…",
-   "excerpt": "Magnetic resonance fingerprinting (MRF) estimates multiple tissue parameters from complex-valued signals and is increasingly explored for quantitative imaging in oncology and radiotherapy.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.01391",
-   "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
-   "url": "https://arxiv.org/abs/2612.01391",
-   "authors": [
-    "Huihong Liang",
-    "Longtao Huang",
-    "Zhiyi Zeng"
-   ],
-   "n_authors": 9,
-   "published": "2026-12-01",
-   "categories": [
-    "cs.AR",
-    "cs.HC",
-    "cs.SD"
-   ],
-   "kw_hits": 2,
-   "abstract": "With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge. This paper introduces EchoChat, an intelligent system-on-chip (SoC) featuring an ultra-low latency, low-power KWS accelerator tailored for real-time voice interaction. We apply multi-dimensional optimizations to a lightweight KWS model, achieving a 98.3% reduction in memory usage and a 98.2% improvement in computation speed. Customized computations in the accelerator, including pipelining, sparsity, approximation, and aggressive diagonal computation, further boost efficiency. Postlayout simulations in a 40 nm CMOS process show that the KWS accelerator achieves 2.98 ms latency, 28.33 $μ\\mathrm{W}$ power consumption, and 0.28 $\\mathrm{mm}^2$ area. Compared with cutting-edge works, the accelerator…",
-   "excerpt": "With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge.",
-   "cited_by": null,
-   "venue": null,
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.00193",
-   "title": "CXL Is All You Need for Real-Time Quantum Error Correction",
-   "url": "https://arxiv.org/abs/2612.00193",
-   "authors": [
-    "Emmanouil Giortamis",
-    "Nicolò Carpentieri",
-    "Anubhav Panda"
-   ],
-   "n_authors": 5,
-   "published": "2026-11-30",
-   "categories": [
-    "quant-ph",
-    "cs.AR",
-    "cs.DC"
-   ],
-   "kw_hits": 2,
-   "abstract": "Quantum error correction turns a quantum computer into a distributed real-time system: every 1.0-3.2 $μ$s round, hundreds of controllers send syndromes to a set of decoders, and at a feed-forward point the outcome must reach its patch's controllers within the round. A late outcome stalls dependent gates for whole rounds and costs up to $1.5\\times$ as many qubits. Today's transports offer speed or reach: a raw serial link fits the round between two cards, while PCIe, RDMA, NVQLink, and FPGA RoCE need 2.7-8$\\times$ lower latency. Compute Express Link (CXL) 3.1 offers both: its loads and stores complete in 170-400 ns, and its switches route them peer to peer among up to 4,096 devices with no host on the path. Every piece of the loop's state has one writer at a time and a scheduled read, so posted stores suffice if reads check versions. We present QCXL, the first QEC control plane on CXL,…",
-   "excerpt": "Quantum error correction turns a quantum computer into a distributed real-time system: every 1.0-3.2 $μ$s round, hundreds of controllers send syndromes to a set of decoders, and at a feed-forward point the outcome must…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2611.41866",
-   "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
-   "url": "https://arxiv.org/abs/2611.41866",
-   "authors": [
-    "Jebacyril Arockiaraj",
-    "Dhruv Parikh",
-    "Viktor Prasanna"
-   ],
-   "n_authors": 3,
-   "published": "2026-11-30",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nyström kernel approximations. Existing FPGA implementations of Nyström-based HDC, however, primarily target small graph benchmarks and execute processing stages sequentially. This limits support for large graphs and increases end-to-end inference latency. To address these challenges, we propose StreamHD, a streaming FPGA architecture for Nyström based HDC graph classification at the edge that supports graphs exceeding on-chip storage capacity while reducing…",
-   "excerpt": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "arch"
   }
  ],
  "papers_classic": [],
  "news": [
+  {
+   "title": "New Approaches Open The Door To Mass-Market Chiplets",
+   "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-14T08:01:03+00:00",
+   "desc": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable.",
+   "excerpt": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable.",
+   "tag": "package"
+  },
+  {
+   "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+   "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+   "source": "EE Times",
+   "published": "2026-12-14T06:59:29+00:00",
+   "desc": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden.",
+   "excerpt": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden.",
+   "tag": null
+  },
+  {
+   "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+   "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-14T00:19:15+00:00",
+   "desc": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more",
+   "excerpt": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of…",
+   "tag": "package"
+  },
+  {
+   "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+   "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-14T00:10:34+00:00",
+   "desc": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more",
+   "excerpt": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.”…",
+   "tag": "accel"
+  },
+  {
+   "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+   "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-14T00:02:00+00:00",
+   "desc": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more",
+   "excerpt": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog…",
+   "tag": "memory"
+  },
+  {
+   "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+   "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-13T23:54:54+00:00",
+   "desc": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more",
+   "excerpt": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is…",
+   "tag": "arch"
+  },
+  {
+   "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+   "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-13T23:45:18+00:00",
+   "desc": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more",
+   "excerpt": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown…",
+   "tag": "accel"
+  },
   {
    "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
    "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
@@ -1066,15 +1129,6 @@
    "tag": null
   },
   {
-   "title": "Connector Selection for Safety and Security Systems",
-   "url": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
-   "source": "EE Times",
-   "published": "2026-12-10T15:00:00+00:00",
-   "desc": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also accommodate compact installation spaces, exposed cable routes, moving doors, and maintenance access. This white paper presents an application-based framework for selecting connectors and cable assemblies for surveillance cameras, video doorbells,",
-   "excerpt": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference.",
-   "tag": null
-  },
-  {
    "title": "The Future Of Memory: Where HBM Goes Next",
    "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
    "source": "Semiconductor Engineering",
@@ -1091,60 +1145,6 @@
    "desc": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width.",
    "excerpt": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width.",
    "tag": "package"
-  },
-  {
-   "title": "A Little AI Goes A Long Way",
-   "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:04:39+00:00",
-   "desc": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end.",
-   "excerpt": "Everyone is staring at the 1,000 TOPS end of the AI spectrum.",
-   "tag": null
-  },
-  {
-   "title": "Scaling Data Centers Exposes An Interconnect Gap",
-   "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:02:49+00:00",
-   "desc": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability.",
-   "excerpt": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability.",
-   "tag": "package"
-  },
-  {
-   "title": "Introduction To FP8 Formats: Part 2",
-   "url": "https://semiengineering.com/introduction-to-fp8-formats-part-2/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:02:49+00:00",
-   "desc": "8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products.",
-   "excerpt": "8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products.",
-   "tag": null
-  },
-  {
-   "title": "Moving Compute To The Data",
-   "url": "https://semiengineering.com/moving-compute-to-the-data/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:01:36+00:00",
-   "desc": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound.",
-   "excerpt": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound.",
-   "tag": null
-  },
-  {
-   "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
-   "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:01:28+00:00",
-   "desc": "Preventing corrupted traffic from spreading through the rest of the system.",
-   "excerpt": "Preventing corrupted traffic from spreading through the rest of the system.",
-   "tag": null
-  },
-  {
-   "title": "Designing For Less Memory",
-   "url": "https://semiengineering.com/designing-for-less-memory/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-10T08:01:25+00:00",
-   "desc": "Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained. How does the industry react?",
-   "excerpt": "Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained.",
-   "tag": "memory"
   },
   {
    "title": "TACC’s “Sagebrush” Cluster Is All About Flexible AI Inference For Science",
