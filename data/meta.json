@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-15T15:12:55+00:00",
+ "updated": "2026-12-16T09:24:14+00:00",
  "status": {
-  "semiconductor:arxiv": "ok",
-  "semiconductor:openalex-enrich": "ok",
+  "semiconductor:arxiv": "HTTPError: HTTP Error 429: Unknown Error",
   "semiconductor:openalex-classics": "ok",
-  "feed:Semiconductor Engineering": "ok (parsed=10, newest=2026-12-15, kept_in_window=10)",
+  "feed:Semiconductor Engineering": "ok (parsed=10, newest=2026-12-16, kept_in_window=10)",
   "feed:Chips and Cheese": "ok (parsed=20, newest=2026-11-26, kept_in_window=0)",
-  "feed:The Next Platform": "ParseError: not well-formed (invalid token): line 7, column 22",
-  "feed:EE Times": "ok (parsed=10, newest=2026-12-15, kept_in_window=10)",
+  "feed:The Next Platform": "ok (parsed=84, newest=2026-12-15, kept_in_window=12)",
+  "feed:EE Times": "ok (parsed=10, newest=2026-12-16, kept_in_window=10)",
   "feed:TrendForce News": "ok (parsed=20, newest=2026-07-01, kept_in_window=0)",
-  "quantum:arxiv": "ok",
-  "quantum:openalex-enrich": "ok",
+  "quantum:arxiv": "HTTPError: HTTP Error 429: Unknown Error",
   "quantum:openalex-classics": "ok",
   "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-15, kept_in_window=10)",
-  "feed:Physics World": "ok (parsed=160, newest=2026-12-15, kept_in_window=5)"
+  "feed:Physics World": "ok (parsed=160, newest=2026-12-16, kept_in_window=5)"
  }
 }
