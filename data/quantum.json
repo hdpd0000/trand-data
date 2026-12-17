@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-16T09:24:14+00:00",
+ "updated": "2026-12-17T01:40:33+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -28,7 +28,891 @@
    "label": "산업·동향"
   }
  ],
- "papers_new": [],
+ "papers_new": [
+  {
+   "id": "2612.16538",
+   "title": "Banana codes: High-Rate Planar Quantum Error Correction",
+   "url": "https://arxiv.org/abs/2612.16538",
+   "authors": [
+    "Yosi Atia",
+    "Dorit Aharonov",
+    "Zvika Brakerski"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "kw_hits": 6,
+   "abstract": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice. Accordingly, the codes have a local distance 3: any number of sufficiently separated errors can be corrected with a local decoder, and the marginal probability for a logical error on any specified logical qubit is independent of the code size $\\ell$. With weight-5 stabilizers, the $40\\%$ encoding rate of Banana codes nearly saturates an asymptotic upper bound of $\\approx42.9\\%$, and exceeds the $1/3$ upper bound on weight-5, distance-3 CSS codes. Globally, the codes are defined on tori (or…",
+   "excerpt": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 12.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.24639",
+   "title": "Hierarchical learning of device noise from syndrome data",
+   "url": "https://arxiv.org/abs/2612.24639",
+   "authors": [
+    "Manav Seksaria",
+    "Anil Prabhakar"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph",
+    "stat.AP"
+   ],
+   "kw_hits": 4,
+   "abstract": "Syndrome measurements in quantum error correction carry information on the noise of the hardware. Existing syndrome-based estimators learn Pauli fault probabilities of one circuit, not parameters of the device. We fit a non-Pauli noise model of the device to experimental syndrome shots. The model has relaxation, dephasing, coherent over-rotation, crosstalk, readout and reset errors, leakage, and a high-noise state of single shots. The proposed hierarchical fit adds parameters in four orders: hardware defects, noise of each qubit and coupler, pairwise correlations, and higher-order correlations. On 13/13 experiments with superconducting qubits (IBM), trapped ions (Quantinuum), neutral atoms (Infleqtion) and silicon spins (RIKEN), the hierarchical fit achieves closer replication of device behaviour than the Pauli baseline, in some cases by up to a $10\\times$ lower $z$ score. Parameters…",
+   "excerpt": "Syndrome measurements in quantum error correction carry information on the noise of the hardware.",
+   "cited_by": null,
+   "venue": null,
+   "score": 8.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.23715",
+   "title": "Single-ion logical qubit with strongly biased errors",
+   "url": "https://arxiv.org/abs/2612.23715",
+   "authors": [
+    "Jameson O'Reilly",
+    "Vikas Buchemmavari",
+    "Oliver Miller"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph",
+    "physics.atom-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "Encoding logical qubits in high-dimensional qudits provides a mechanism to reduce the resources needed to achieve fault-tolerant error correction. Here, we study the error structure of a $Z$-basis spin-cat encoded in the metastable D$_{5/2}$ manifold of a $^{40}$Ca$^+$ ion. During a bias-preserving maximally-entangling gate, we project a maximum erasure fraction of $>96\\%$, a bias of $\\sim1000$ for those erasure errors to originate from the lower qubit state, and a strong Pauli error bias towards phase flips. Leakage and bit flip errors are negligible due to the simple level structure and selection rules, respectively. Further, we experimentally demonstrate repeated autonomous correction of amplitude errors induced by spontaneous scattering and by single qubit gates, which helps to prevent bit flips across long circuits. The simultaneous presence of all three of these error biases is…",
+   "excerpt": "Encoding logical qubits in high-dimensional qudits provides a mechanism to reduce the resources needed to achieve fault-tolerant error correction.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.22323",
+   "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+   "url": "https://arxiv.org/abs/2612.22323",
+   "authors": [
+    "Yuanchen Zhao",
+    "Zhengyi Han",
+    "Zi-Wen Liu"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead. Existing theoretical analyses of single-shot QEC have focused primarily on phenomenological stochastic noise models. Here we establish single-shot thresholds under circuit-level general channel noise, where every elementary operation in the syndrome extraction and correction circuit is subject to arbitrary local CPTP channel noise. This setting accounts for circuit-level fault propagation, correlated data and readout errors, and coherent or non-Pauli errors across gates and measurements. We prove that any qLDPC code family with linear confinement admits a positive sustainable threshold, independent of the number of correction cycles, below which the logical error is exponentially suppressed in the confinement…",
+   "excerpt": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17210",
+   "title": "A General Framework for Decoding Equivalences",
+   "url": "https://arxiv.org/abs/2612.17210",
+   "authors": [
+    "Etienne Stock",
+    "Abhishek Rajput",
+    "Lucas Berent"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "Designing fast, accurate, and flexible decoders is a central challenge in fault-tolerant quantum computing. While the structure of some quantum codes can be leveraged to develop efficient decoding algorithms for them, constructing accurate and fast decoders for a general quantum code is a hard problem. One way around this is to exploit relations between quantum codes induced by local deformations: if a code is related in this way to another code with a good decoder, we can map the decoding problem to the latter, solve it there, and map the solution back. Here we provide a general and formal framework for such decoding equivalences. We characterize under which conditions a decoding equivalence preserves a non-zero threshold and show how such equivalences for code-capacity noise can be extended to the more general setting of data and measurement noise. We also construct decoding…",
+   "excerpt": "Designing fast, accurate, and flexible decoders is a central challenge in fault-tolerant quantum computing.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17131",
+   "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+   "url": "https://arxiv.org/abs/2612.17131",
+   "authors": [
+    "Aharon Brodutch",
+    "Andrii Maksymov",
+    "Dhruv Devulapalli"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA). We show that quantum Hamiltonian simulation circuits with 418 logical qubits can be executed over 19 modules with the same expected runtime as the monolithic WCA, using Bell states with 97.6% fidelity and entanglement distribution rates of 2.1 kHz per module, close to experimentally demonstrated values.",
+   "excerpt": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17014",
+   "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
+   "url": "https://arxiv.org/abs/2612.17014",
+   "authors": [
+    "J. Chen",
+    "Y. Jing",
+    "D. Niu"
+   ],
+   "n_authors": 8,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate. We address both challenges on surface codes with a single causal, multi-scale convolutional architecture, ASCEND. Progressively grown from distance 3 to 19 with favorable depth scaling, ASCEND reduces the logical error rate at distance 19 to 0.15 times that of envelope matching and 0.44 times that of its correlated variant under circuit-level noise. With final-readout loss flags, its effective loss distance scales nearly as $d$. Using only feed-forward convolutions without recurrent state, ASCEND decodes continuously in a streaming mode by evaluating each round once and maintains a stable logical error per round over 1,025 rounds…",
+   "excerpt": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.16311",
+   "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+   "url": "https://arxiv.org/abs/2612.16311",
+   "authors": [
+    "Ming-Yuan Liang",
+    "Hao-Wen Cheng",
+    "Yu-Hao Deng"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 3,
+   "abstract": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction and iterative decoding. In circuit-level simulations of the \\bbcode{} bivariate bicycle quantum LDPC code, \\texttt{LA-CNN} achieves a per-round, per-logical-qubit error rate of $3.9\\times 10^{-8}$ at a physical error rate of $10^{-3}$ with a 60\\% loss fraction, outperforming uniform-mixture Relay-BP by a factor of 4.4 and approaching the performance of an oracle decoder with access to exact loss timing. A fixed computational graph enables…",
+   "excerpt": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 6.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17257",
+   "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
+   "url": "https://arxiv.org/abs/2612.17257",
+   "authors": [
+    "Kun Liu",
+    "Shifan Xu",
+    "Yongshan Ding"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher encoding rates, making efficient $T$-state preparation on qLDPC architectures essential. We formulate parallel escape: transferring $m$ independently cultivated $T$ states simultaneously into designated logical qubits of one shared qLDPC host block. We construct two circuit-level methods: in-place code switching and logical teleportation via homomorphic CNOTs. We evaluate both under open-boundary postselection at $p = 10^{-3}$ uniform circuit-level depolarizing noise. More specifically, in-place code switching loads all eight logical qubits of a $[[56,8,6]]$ self-dual bivariate bicycle code…",
+   "excerpt": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 4.69,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17243",
+   "title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
+   "url": "https://arxiv.org/abs/2612.17243",
+   "authors": [
+    "Friederike Butt",
+    "Kaavya Sahay",
+    "Gefen Baranes"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging. We introduce a new framework for efficient addressable non-Clifford magic operations on high-rate codes. Our approach is based on embedding small codes into larger qLDPC code blocks. By first reliably preparing small codes in specific resource states using magic-state cultivation, we can, under certain conditions, assign the qubits of the cultivated small codes to positions in a larger host code, enabling postselected code switching while preserving logical information. Selected logical gates on an identical data qLDPC…",
+   "excerpt": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical…",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 4.69,
+   "tag": null
+  },
+  {
+   "id": "2612.13839",
+   "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts",
+   "url": "https://arxiv.org/abs/2612.13839",
+   "authors": [
+    "Danial Motlagh",
+    "Utkarsh Azad"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-08",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Single-qubit rotations are a fundamental building block of quantum algorithms, making their efficient fault-tolerant implementation a central task in quantum compilation. The previous state-of-the-art algorithm for Clifford+$T$ rotation synthesis achieves an empirical mean cost of $0.53\\log_2(1/ε)+4.86$ $T$ gates using mixed fallback, where $ε$ is the target error. With three catalyst qubits, we reduce this cost to approximately $0.290\\log_2(1/ε)+0.28$, roughly halving the expected $T$-count. A single-catalyst alternative achieves $0.327\\log_2(1/ε)+0.05$. The construction combines an exact two-$T$ implementation of a $π/3$ rotation with inexpensive irrational-angle rotations and cancellations between repeated uses, together with optimized classical branching in the fallback compiler. We prove that the two-$T$ primitive is optimal even with an arbitrary finite pure catalyst bank. We also…",
+   "excerpt": "Single-qubit rotations are a fundamental building block of quantum algorithms, making their efficient fault-tolerant implementation a central task in quantum compilation.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 4.69,
+   "tag": null
+  },
+  {
+   "id": "2612.22642",
+   "title": "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing",
+   "url": "https://arxiv.org/abs/2612.22642",
+   "authors": [
+    "Jakub Garwoła",
+    "Xiang Zou",
+    "Yuxuan Zhang"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "In fault-tolerant measurement-based quantum computation, logical qubits can be encoded as topological defects in a three-dimensional cluster state, and logical gates are implemented by manipulating these defects. While previous studies have established fault-tolerance thresholds for photonic quantum memories, noise benchmarks of a complete defect-based gate set under noise have not been explored. Here, we extend a physics-informed noise model for physical qubits encoded in Gottesman--Kitaev--Preskill states and derive the measurement error probabilities as functions of a single noise parameter. We compile the Clifford logical gates on the Raussendorf--Harrington--Goyal lattice, including a phase gate without magic states, outline how a non-Clifford gate can be added by state injection, verify the logical action of the Clifford gates, and simulate the Clifford gates under this noise.…",
+   "excerpt": "In fault-tolerant measurement-based quantum computation, logical qubits can be encoded as topological defects in a three-dimensional cluster state, and logical gates are implemented by manipulating these defects.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.22532",
+   "title": "Machine-checked limits of topological qubits",
+   "url": "https://arxiv.org/abs/2612.22532",
+   "authors": [
+    "Henry F. Legg"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-14",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con",
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Machine-checkable proofs, in languages such as Lean, have let artificial intelligence begin to change mathematics, because an AI agent can test every step it proposes against the checker. Physics has no such target that can be checked purely in silico, since a physical claim must ultimately agree with reality. However, wherever theoretical physics describes reality even approximately, machine-checkable bounds can be proved within the mathematics of that description. Here, we prove such bounds in Lean from explicit physical premises and evaluate them with highly optimistic measured values, so that we can benchmark a technology against a best-case scenario based on current measurements. As an example, we consider proposed topological qubits based on Majorana zero modes. We find that, even with optimistic inputs, current purported topological devices are far from the more stringent…",
+   "excerpt": "Machine-checkable proofs, in languages such as Lean, have let artificial intelligence begin to change mathematics, because an AI agent can test every step it proposes against the checker.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.22522",
+   "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+   "url": "https://arxiv.org/abs/2612.22522",
+   "authors": [
+    "Gongyu Liu",
+    "Zhide Lu",
+    "Yiren Zou"
+   ],
+   "n_authors": 42,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "High-rate quantum low-density parity-check codes encode many logical qubits in a single block, offering a route to fault-tolerant quantum computation with lower overhead than that for surface codes. Bivariate bicycle codes, a leading family of such codes, have been demonstrated as quantum memories, but logical operations on their encoded qubits have yet to be reported. Here we use a 36-qubit superconducting quantum processor to demonstrate three families of logical gates on a distance-4 bivariate bicycle code encoding four logical qubits. In particular, we implement six distinct transversal logical Clifford operations. We also demonstrate shift automorphisms and the fold-Hadamard logical gate by permuting data qubits through the check qubits. We achieve a memory error rate of 5.83% per logical qubit per cycle. Using logical randomized benchmarking, we find that transversal Clifford…",
+   "excerpt": "High-rate quantum low-density parity-check codes encode many logical qubits in a single block, offering a route to fault-tolerant quantum computation with lower overhead than that for surface codes.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.20011",
+   "title": "PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation",
+   "url": "https://arxiv.org/abs/2612.20011",
+   "authors": [
+    "Leo Niemikallio",
+    "Ioana Moflic",
+    "Alexandru Paler"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-12",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Lattice surgery, the leading approach to fault-tolerant computation on surface codes, is naturally expressed by ZX diagrams, which makes ZX simplification a candidate first stage of lattice-surgery compilation. We present PandoraZX, which stores ZX diagrams in a relational database and implements the full\\_reduce routine of PyZX as set-based SQL procedures with candidate selection inside the queries. On circuits with up to 250,000 gates, PandoraZX is up to $176\\times$ faster than PyZX, is faster than QuiZX (written in Rust) on the largest adder, multiplier and IQP circuits, and produces the fewest edges on all but one circuit. On circuits with up to 200 qubits, when compiled with TopoLS, the space-time volumes resulting from PandoraZX are smaller than the ones from PyZX (14 out of 18 circuits) and from QuiZX (12 out of 17). The source code is open sourced at…",
+   "excerpt": "Lattice surgery, the leading approach to fault-tolerant computation on surface codes, is naturally expressed by ZX diagrams, which makes ZX simplification a candidate first stage of lattice-surgery compilation.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.19591",
+   "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
+   "url": "https://arxiv.org/abs/2612.19591",
+   "authors": [
+    "Yi J. Zhu",
+    "Haley M. Nguyen",
+    "Bob Bao"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-12",
+   "categories": [
+    "quant-ph",
+    "cond-mat.quant-gas",
+    "physics.atom-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Emerging applications of neutral-atom arrays require continuous operation and atoms serving distinct roles, such as data and ancilla qubits. We realize a continuously reloaded $^{171}$Yb--$^{87}$Rb array, combining atoms well suited to each role, where Rb replenishment and imaging preserve Yb nuclear-spin coherence without shielding or shelving. Both species are delivered from a separate chamber at tunable relative rates. Electromagnetically induced transparency enables Rb cooling and imaging at a shared, static 18.7-G field. The Yb coherence time is $T_2 = 15.7\\pm1.1$~s with Rb loading and imaging, but 18-fold shorter with scattered Yb magneto-optical trap light, motivating metastable qubit encoding. This work lays the foundation for quantum architectures combining long-lived coherence with repeated measurement and feedback, from quantum error correction to quantum-computing-enhanced…",
+   "excerpt": "Emerging applications of neutral-atom arrays require continuous operation and atoms serving distinct roles, such as data and ancilla qubits.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.17841",
+   "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+   "url": "https://arxiv.org/abs/2612.17841",
+   "authors": [
+    "Yu Gan",
+    "Yuqing Li",
+    "Yue Yu"
+   ],
+   "n_authors": 9,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph",
+    "cs.AI",
+    "physics.comp-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation. Under ideal syndrome extraction and single-fault recovery, protected Clifford errors in the energy and exact gradient fall from first to second order in the physical Clifford noise strength $λ_C$, while pre-encoding noise on injected rotation states stays first order. In an exact logical-level simulation of the 19-qubit encoded protocol, encoding lowers the final energy error up to $λ_C = 0.15$, cutting it by 195 mHa at $λ_C = 0.05$ (176 mHa from execution bias and 19 mHa…",
+   "excerpt": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.17839",
+   "title": "Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout",
+   "url": "https://arxiv.org/abs/2612.17839",
+   "authors": [
+    "Tomoya Hayata"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Given local stabilizer generators, qubit coordinates, and an ideal syndrome for a distance-$d$ planar stabilizer code on $n$ qubits, our deterministic decoder corrects every Pauli error of weight below $d/2$ in time $n^{O(qr^2)}$, where $q$ bounds the number of qubits per lattice point and $r$ bounds the check range. For planar local Calderbank--Shor--Steane (CSS) codes encoding one logical qubit with identical $X$- and $Z$-check spaces, a polynomial-time parity rule uses the correction radius to attain, among binary decoders that correct every error within that radius, the smallest leading failure coefficient under independent bit flips. For destructive readout of any planar local CSS code, repeated tree verification of Shor-type cat ancillas preserves the distance of direct readout through any number of extraction rounds. From the verification records and final data bits, we recover…",
+   "excerpt": "Given local stabilizer generators, qubit coordinates, and an ideal syndrome for a distance-$d$ planar stabilizer code on $n$ qubits, our deterministic decoder corrects every Pauli error of weight below $d/2$ in time…",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17800",
+   "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+   "url": "https://arxiv.org/abs/2612.17800",
+   "authors": [
+    "Nicholas S. DiBrita",
+    "Ben Lindenbaum",
+    "Jason Ludmir"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-11",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "kw_hits": 2,
+   "abstract": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections. Belief propagation (BP) decoders are fast, but on many codes they converge slowly or get trapped in cycles, and their accurate variants, Relay-BP and BP+OSD, fix this with serial work that lengthens decoding. This work presents PanDEMonium, which makes any BP-family decoder embarrassingly parallel: it runs K unmodified copies of the decoder, each initialized with its own seeded perturbation of the detector error model (DEM) priors, and returns the first correction that satisfies the syndrome. Across bivariate-bicycle, surface, and color codes, PanDEMonium reduces BP's mean iterations by 65% and its logical error rate from 7% to 3% per round, and it reduces the iterations of Relay-BP and BP+OSD by 47-65% and 64% at an equal or lower…",
+   "excerpt": "Quantum error correction needs a classical decoder that keeps pace with the hardware, so that errors do not accumulate while qubits wait for corrections.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17638",
+   "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+   "url": "https://arxiv.org/abs/2612.17638",
+   "authors": [
+    "Alexandru Paler",
+    "Ioana Moflic"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that propagate logical Pauli operators from inputs to outputs. Computing these surfaces relies either on general SAT encodings or ad-hoc graph traversal. We show that correlation surfaces are solutions of an XOR-SAT instance, derived from a ZX-diagram by decomposing every spider into three-legged spiders with linear parity (``pairwise'') or equality (``all-or-none'') constraints. This formulation (i) is solvable in polynomial time by Gaussian elimination, (ii) detects local and non-local applications of the Hopf rule through unsatisfiability, and (iii) maps directly to a parity-check matrix, so that message-passing decoders such as belief-propagation (BP) and ordered statistics…",
+   "excerpt": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that…",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17631",
+   "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+   "url": "https://arxiv.org/abs/2612.17631",
+   "authors": [
+    "Karrie Kah Yee Chey",
+    "Giuseppe Di Guglielmo",
+    "Vince Kurtz"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph",
+    "cs.LG"
+   ],
+   "kw_hits": 2,
+   "abstract": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibility of co-locating in the cryogenics offering even further savings. This motivates studies of efficient decoders that may be translated to hardware. We study neural-network decoders based on gated recurrent units (GRUs) for rotated surface codes at distances d=5,7,9 under simulated circuit-level noise. Across the tested physical error rates of 0.3%, 0.4%, and 0.5%, single-basis Z-memory GRU decoders reduce logical error probabilities by 14.3-41.8% relative to uncorrelated minimum-weight perfect matching (MWPM). At p=0.4%, sharing recurrent layers between X- and Z-memory decoders reduces the total parameter count by 31-50% while retaining…",
+   "excerpt": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.17296",
+   "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+   "url": "https://arxiv.org/abs/2612.17296",
+   "authors": [
+    "Xinru Tang",
+    "Omprakash Chandra",
+    "Abhikbrata Sarkar"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level noise model, which captures the coherent and spatiotemporally correlated nature of the noise. On a $54$-dot spin qubit device, we map various small qLDPC codes, including color codes, surface codes, a quantum Reed-Muller code, etc. Circuit-level memory simulations of these codes are done under the developed noise model including dynamical decoupling pulse sequences, while SPAM errors are treated…",
+   "excerpt": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize…",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.16840",
+   "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+   "url": "https://arxiv.org/abs/2612.16840",
+   "authors": [
+    "Borna Zandkarimi",
+    "Christopher Malbon",
+    "Abhishek Mitra"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-10",
+   "categories": [
+    "physics.chem-ph",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state…",
+   "excerpt": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.16703",
+   "title": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+   "url": "https://arxiv.org/abs/2612.16703",
+   "authors": [
+    "Maida Wang",
+    "Xiao Xue",
+    "Minh Chung"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-10",
+   "categories": [
+    "quant-ph",
+    "cs.AI"
+   ],
+   "kw_hits": 2,
+   "abstract": "How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specifically by encoding relational information from history into quantum states, with the retrieval method determined by subsequent queries. In a controlled long-context relational task, we rigorously establish an upper bound on accuracy achievable by any classical memory given a fixed capacity and surpass this limit on the Quantinuum H2 trapped-ion processor. When storing relationships among 64 and 128 people, the single shot accuracy was 0.965 and 0.882, respectively, higher than that of any classical memory of the same scale. Frozen language models can turn this quantum readout directly into natural language answers. Scaling further to 12 qubits, we stored context…",
+   "excerpt": "How language models retain an ever growing context within limited memory is a major challenge in long-context tasks.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.16533",
+   "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness",
+   "url": "https://arxiv.org/abs/2612.16533",
+   "authors": [
+    "Ming-Fong Sie"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-10",
+   "categories": [
+    "cs.CY",
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Quantum computing attracts record public funding and capital-market attention, yet managers lack a consistent way to judge how close the technology is to delivering commercial value. Existing readiness frameworks rely on coarse readiness levels, and even logical-qubit counts are not comparable unless the type of error correction is reported. This article proposes a three-lens readiness framework that combines technical evidence (logical qubits, code distance, error-correction type, and use of postselection), application evidence (the strength of evidence for quantum speedup by problem class), and business evidence (revenue classified by buyer purpose, contracted backlog, and cash runway). Applying the framework to seven publicly listed pure-play quantum computing firms and to U.S. government programs as of early December 2026, we find that quantum revenue is real but not yet…",
+   "excerpt": "Quantum computing attracts record public funding and capital-market attention, yet managers lack a consistent way to judge how close the technology is to delivering commercial value.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.14493",
+   "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor",
+   "url": "https://arxiv.org/abs/2612.14493",
+   "authors": [
+    "Daniel C. Cole",
+    "Ely Novakoski",
+    "Rich Rines"
+   ],
+   "n_authors": 35,
+   "published": "2026-12-09",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 2,
+   "abstract": "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead. Useful implementations must control the cost of entangling gates, qubit transport, and, where error detection and postselection are included, rejected measurements. We report on instantaneous quantum polynomial-time (IQP) circuit sampling experiments on Infleqtion's Sqale neutral atom processor that use 30 logical qubits encoded in 80 physical qubits. In the first demonstration we execute a circuit that targets a 30 logical-qubit entangled hypergraph state with hyperedges involving up to three qubits (i.e. logical CCZ). This experiment leverages the processor's in-place entangling gates, to develop a hardware-efficient realization of the circuit containing only one array reconfiguration moment. By postselecting away detected errors, the proportion of accepted shots that…",
+   "excerpt": "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.17064",
+   "title": "Robust thermal topological order in sound quantum codes",
+   "url": "https://arxiv.org/abs/2612.17064",
+   "authors": [
+    "Wojciech De Roeck",
+    "Andrew Lucas",
+    "Nathan Vandenbosch"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-10",
+   "categories": [
+    "math-ph",
+    "cond-mat.stat-mech",
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "We prove that thermal topological order is robust to perturbations in quantum codes obeying a suitable soundness condition at sufficiently low temperature. Higher homological product codes, including the four-dimensional toric code, are natural applications of the general result. The dressed logical symmetry algebra of the unperturbed code is an emergent higher-form symmetry of the perturbed code, implying that quantum information is robustly stored in the perturbed system without requiring a new perturbation-dependent decoder. Our proof uses a generalized spacetime cluster expansion of the thermal partition function, applicable to perturbations around commuting but non-classical Hamiltonians.",
+   "excerpt": "We prove that thermal topological order is robust to perturbations in quantum codes obeying a suitable soundness condition at sufficiently low temperature.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 2.69,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.25012",
+   "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
+   "url": "https://arxiv.org/abs/2612.25012",
+   "authors": [
+    "Abhishek Panthee",
+    "Rajad Shakya"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-15",
+   "categories": [
+    "cs.DB",
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and distributed consensus into a unified database architecture. We explore this design space with QNDB, a proof-of-concept quantum-native database engine built on Google Cirq. Running entirely on a classical state-vector simulator, QNDB does not demonstrate quantum advantage but investigates whether theoretical speedups are preserved when quantum subroutines are composed end-to-end. The prototype contributes three design ideas: (1) a multi-strategy encoding layer that maps relational data to amplitude, basis-state, or QRAM representations depending on access patterns; (2) a fault-tolerant storage layer based on rotated surface codes with configurable code distances, magic state…",
+   "excerpt": "Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.24763",
+   "title": "Indefinite causal order in qubit--boson interactions",
+   "url": "https://arxiv.org/abs/2612.24763",
+   "authors": [
+    "B. M. Rodríguez-Lara",
+    "L. M. Procopio"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Quantum switches coherently superpose different orders of quantum operations, but extending this capability to stationary light--matter systems without spatial routing is challenging. We propose a quantum-switch protocol that uses spectral selection to place the interactions of a stationary target qubit with two independent bosonic modes in indefinite causal order. A control-dependent shift of the target frequency selectively activates Jaynes--Cummings or anti--Jaynes--Cummings interactions with either mode. With the control in superposition, we apply both drives, flip the control, and reapply both drives to coherently superpose the two interaction orders. We develop two experimentally motivated implementations using dispersive coupling in circuit quantum electrodynamics and spin-dependent forces in trapped ions. The three complementary signatures are order-dependent target and boson…",
+   "excerpt": "Quantum switches coherently superpose different orders of quantum operations, but extending this capability to stationary light--matter systems without spatial routing is challenging.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": null
+  },
+  {
+   "id": "2612.24567",
+   "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
+   "url": "https://arxiv.org/abs/2612.24567",
+   "authors": [
+    "Alexander Makarovskiy",
+    "Daniel J. Brod",
+    "Ulysse Chabaud"
+   ],
+   "n_authors": 15,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Recent experimental progress has brought photonic quantum computing into a regime where large-scale implementations of the non-universal boson sampling model can arguably exceed state-of-the-art classical simulation for sampling tasks. However, translating this capability into useful applications has proved uneven, with some early proposals overtaken by classical methods while new directions continue to emerge. At the same time, improvements in adaptive and nonlinear photonic technologies are pushing near-term photonic computing beyond linear optics, into a regime between sampling and universal quantum computation, broadening the range of applications and opening new paths to practical quantum advantage. In this review, we cover the theory and experimental implementation of boson sampling with linear optics, together with the classical simulation and verification methods against which…",
+   "excerpt": "Recent experimental progress has brought photonic quantum computing into a regime where large-scale implementations of the non-universal boson sampling model can arguably exceed state-of-the-art classical simulation for…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.24467",
+   "title": "Benchmarking Entanglement Swapping Strategies in Repeater Chains",
+   "url": "https://arxiv.org/abs/2612.24467",
+   "authors": [
+    "Matthew Barber",
+    "Stefano Pirandola"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Entanglement swapping is the main means by which quantum networks distribute entanglement over long distances. In practice, swaps do not always succeed, so the order in which a repeater chain performs them can greatly affect the rate at which it distributes end-to-end entanglement. We compare the performance of several established swapping strategies on random heterogeneous repeater chains. These include the optimal deterministic strategy, which uses a single fixed swapping tree; the optimal stochastic strategy, which chooses a tree at random for each entangled pair (ebit) it delivers; and several heuristic deterministic strategies. We give FastOpt, a quadratic-time algorithm for finding the optimal deterministic strategy on chains with arbitrary link rates and swap success probabilities. We compare the strategies with two metrics: their end-to-end rates and how long they make ebits…",
+   "excerpt": "Entanglement swapping is the main means by which quantum networks distribute entanglement over long distances.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.24107",
+   "title": "One-step circuits with gates for strongly coupled spins: a 16-spin fluorine NMR spectrum on 16 superconducting qubits",
+   "url": "https://arxiv.org/abs/2612.24107",
+   "authors": [
+    "Artemiy Burov",
+    "Clément Javerzac"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-15",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "We compute the fluorine-19 nuclear magnetic resonance spectrum of anti-3,5-difluoroheptane, a 16-spin system at 11.75 T, on 16 superconducting qubits, with circuits of one step per time point. For the thermal-state signal of this molecule, a single Trotter step, or a single step that evolves each coupled pair exactly, reproduces only the weak-coupling multiplet. We construct a one-step circuit with gates for the strongly coupled spins: each strongly coupled proton pair evolves exactly, conditioned on the spins that couple unequally to its two protons, and the fluorine-fluorine flip-flop is kept only between degenerate levels. Without noise the circuit reproduces nearly all peaks of the exact spectrum at about 450 two-qubit gates. We describe which parts of the construction follow from the chemical shifts and couplings and which were chosen by comparison with the exact spectrum. The…",
+   "excerpt": "We compute the fluorine-19 nuclear magnetic resonance spectrum of anti-3,5-difluoroheptane, a 16-spin system at 11.75 T, on 16 superconducting qubits, with circuits of one step per time point.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.23349",
+   "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+   "url": "https://arxiv.org/abs/2612.23349",
+   "authors": [
+    "Lauri Vuorenkoski"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware. Most algorithms for synthesizing Clifford circuits from Clifford tableaus assume a fully connected device, so their output must be routed to the target architecture afterwards, which adds many CNOT gates. We present a new architecture-aware algorithm (Pairwise Architecture-aware Clifford Synthesis, PACS) that synthesizes a Clifford tableau directly into a circuit that uses only CNOT gates allowed by the connectivity graph of the device. The algorithm disentangles the qubits one at a time, reducing each stabilizer row and its destabilizer row simultaneously, column by column, using decision rules based on a classification of column types. We benchmarked it against six existing algorithms on…",
+   "excerpt": "Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.23226",
+   "title": "Forecasting Local Quantum Dynamics with Quantum Simulators",
+   "url": "https://arxiv.org/abs/2612.23226",
+   "authors": [
+    "Ruojing Peng",
+    "Andrew Zhao",
+    "Lachlan P. Lindoy"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Quantum systems inherently exchange energy and information with their environment. The resulting open quantum dynamics are hard to simulate with classical computers, especially at long times and in complex environments. With advances in quantum technology, quantum simulators can realize such dynamics directly, but noise limits their reliability to short evolution times. Here, we propose learning environmental memory from short-time quantum-simulator data, then using it to classically forecast local dynamics to much longer times. We establish rigorous guarantees on the accuracy and efficiency of our method, and we show that regimes in which our algorithm succeeds remain hard for classical computers. We demonstrate the method using one- and two-site measurements from an 85-qubit quantum simulation of a two-dimensional XY model and numerical simulations of prototypical open quantum…",
+   "excerpt": "Quantum systems inherently exchange energy and information with their environment.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.23165",
+   "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
+   "url": "https://arxiv.org/abs/2612.23165",
+   "authors": [
+    "Oleksandr Kyriienko"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph",
+    "cond-mat.dis-nn"
+   ],
+   "kw_hits": 1,
+   "abstract": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that corresponds to an instantaneous quantum polynomial-time (IQP) circuit. We show that all spin occupations are learned to high accuracy through a closed-form relation, with guarantees for the full distribution. We demonstrate that datasets can be augmented by deploying the learned model on quantum processors at scale. Running circuits with up to $102$ superconducting qubits, we generate $10^6$ samples within about ten seconds of cloud runtime and recover all $102$ occupations to within $0.004$ in the root mean square. From the dynamics of $100$ interacting qubits we also learn $153$ couplings with a median error of $5\\%$. Classical samplers do…",
+   "excerpt": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.22638",
+   "title": "Exponential Lifetime Advantage of Secret Links in Adversarial Quantum Memory",
+   "url": "https://arxiv.org/abs/2612.22638",
+   "authors": [
+    "Qiwei Zhang",
+    "Weijian Liu"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-14",
+   "categories": [
+    "cs.IT",
+    "math-ph",
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "A long-range gate can move a qubit out of a region under attack. Yet a record of the gate tells the adversary where to strike next. Here we determine how the delay in releasing these records limits the lifetime of a quantum memory. A controller privately installs a matching of at most $s$ extra pairs on a square grid of $N$ qubits. After each layer a causal adversary may corrupt $b$ sites, where $b/N$ is a sufficiently small fixed fraction. For one logical qubit, $s\\to\\infty$ and $s=o(N)$, the optimal lifetime is $\\exp(Θ(s))$ layers without reports, $Θ(s/\\log s)$ with a one-layer delay and $Θ(1)$ with immediate reports. We fix the entanglement fidelity in $(1/2,1)$ after averaging over private choices for each attack. The model assumes a common ideal public encoder, ideal recovery and reliable private classical control. Fresh Pauli masks allow the controller to reuse the same hidden…",
+   "excerpt": "A long-range gate can move a qubit out of a region under attack.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 2.0,
+   "tag": null
+  },
+  {
+   "id": "2612.21421",
+   "title": "Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry",
+   "url": "https://arxiv.org/abs/2612.21421",
+   "authors": [
+    "Yusheng Yang",
+    "Xuhong Song"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-14",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "In decoded quantum interferometry (DQI), the same bit-flipping rule can recover different errors when applied to equivalent parity-check matrices. For binary MAX-XORSAT, an invertible row transformation $H=UA$ preserves the code and the number of syndrome qubits. After measurement, $x=U^Tx'$ recovers an assignment to the original problem. If the decoder recovers the same errors on both graphs, the accepted output distributions agree in these coordinates. In a four-vertex Max-Cut example, one row addition changes which errors the all-neighbors bit-flipping decoder (BP1) recovers. Decoding succeeds with probability 75% on both graphs. The probability of accepting and sampling an optimum rises from 37.2% to 45.5%. In ideal simulations with 16-24 clauses, selecting by acceptance per logical gate raises the mean optimum-hit probability by a factor of 1.25-1.67 and the mean optimum-hit…",
+   "excerpt": "In decoded quantum interferometry (DQI), the same bit-flipping rule can recover different errors when applied to equivalent parity-check matrices.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 2.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.21188",
+   "title": "Signal In, Denoised Signal Out: Quantum Wavelet Hard Thresholding with a Data-Generated Kraus Mask",
+   "url": "https://arxiv.org/abs/2612.21188",
+   "authors": [
+    "Brani Vidakovic"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-13",
+   "categories": [
+    "quant-ph",
+    "stat.CO"
+   ],
+   "kw_hits": 1,
+   "abstract": "Under amplitude encoding, wavelet coefficients are the amplitudes of a single quantum state, so coordinatewise shrinkage, a function of their magnitudes, is nonlinear in that state. We perform hard thresholding with a data-estimated threshold entirely inside a quantum circuit. The noisy signal enters as a reusable state-preparation unitary and leaves denoised as a heralded state; no coefficient, noise estimate, threshold or keep/kill decision is measured or supplied classically, and the data norm $|y|_2$ is needed only to report the readout in data units. The construction rests on a Hermitian, involutory threshold block using one loading and one inverse-loading call. Its diagonal is the signed gap $(|a_i|^2-κ_{\\ell(i)}p_F)/L$ between a coefficient energy and a cutoff proportional to the finest-band energy $p_F$; the level constants $κ_\\ell$ give global or levelwise thresholds at the…",
+   "excerpt": "Under amplitude encoding, wavelet coefficients are the amplitudes of a single quantum state, so coordinatewise shrinkage, a function of their magnitudes, is nonlinear in that state.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 2.0,
+   "tag": null
+  },
+  {
+   "id": "2612.20863",
+   "title": "Structural Resource Laws for Quantum Block Encoding",
+   "url": "https://arxiv.org/abs/2612.20863",
+   "authors": [
+    "Xi-Ning Zhuang",
+    "Chao Wang",
+    "Meng-Han Dou"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-13",
+   "categories": [
+    "quant-ph",
+    "cs.CC",
+    "physics.comp-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Fault-tolerant quantum algorithms promise exponential speedups for scientific computing, but the cost of block encoding their input operators can erase these gains. Quantum block-encoding complexity can vary from polylogarithmic to polynomial in the matrix dimension $N$, even among matrices with identical row-sparsity distributions. Here we establish a structural framework for quantum operator access through information-theoretic lower bounds and explicit Clifford+$T$ constructions. Circuit complexity is constrained by the information a computational task must resolve and the cost of routing it, while subnormalization reflects the strength and organization of operator couplings. For discrete connectivity, we uncover a hierarchy of distinguishable structures separating coordinate-dependent complexity from intrinsic topological and measurement-dependent barriers. For the same family of…",
+   "excerpt": "Fault-tolerant quantum algorithms promise exponential speedups for scientific computing, but the cost of block encoding their input operators can erase these gains.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.20553",
+   "title": "Nishimori-Calibrated Decoding Cascades for Topological Quantum Codes",
+   "url": "https://arxiv.org/abs/2612.20553",
+   "authors": [
+    "Tao Chen",
+    "Youjin Deng",
+    "Fusheng Chen"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-13",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Fast graph-matching decoders for topological quantum codes achieve high throughput but trail slower hypergraph solvers in accuracy. Confidence-gated cascades bridge this divide by deferring only uncertain syndromes, yet existing gates rely on empirical threshold tuning. Here we calibrate the complementary matching gap $g$ on surface and color codes so that its failure probability follows the Nishimori logistic law $\\Pr(\\mathrm{fail}\\mid g)\\simeq(1+e^{ag})^{-1}$ ($a\\simeq 1$). Combined with large-deviation scaling near the decision boundary, this symmetry sets the gate threshold from a chosen risk tolerance and proves that whenever the slow decoder's error-suppression factor $Λ_s$ stays below the square of the fast decoder's ($Λ_s<Λ_c^2$), deferral vanishes exponentially with distance---delivering hypergraph accuracy at matching-scale asymptotic cost. Paired with an exact boundary cap,…",
+   "excerpt": "Fast graph-matching decoders for topological quantum codes achieve high throughput but trail slower hypergraph solvers in accuracy.",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 2.0,
+   "tag": "qec"
+  }
+ ],
  "papers_classic": [
   {
    "title": "Surface codes: Towards practical large-scale quantum computation",
@@ -500,6 +1384,96 @@
  ],
  "news": [
   {
+   "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+   "url": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T17:27:21+00:00",
+   "desc": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research & Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication, testing and qualification of application-specific lasers for atomic clocks, magnetometers and other chip-scale quantum sensors. Mesa Quantum plans",
+   "excerpt": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research & Engineering to develop quantum-optimised VCSELs.",
+   "tag": "comm"
+  },
+  {
+   "title": "BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea",
+   "url": "https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:33:28+00:00",
+   "desc": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea’s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul. The agreement includes minimum financial commitments to BTQ totalling US$8.5 million across the partnership’s second and third years, subject to definitive agreements. The proposed",
+   "excerpt": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea’s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul.",
+   "tag": null
+  },
+  {
+   "title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+   "url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:26:02+00:00",
+   "desc": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants. The offering covers 50 million securities at $3 per share, while existing Class D Warrants will have their exercise price reduced from $9.25 to $5.60 upon closing. SEALSQ plans to use",
+   "excerpt": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants.",
+   "tag": null
+  },
+  {
+   "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:19:28+00:00",
+   "desc": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum programs in approximately three minutes on a standard laptop, compared with several hours for an earlier version. The release integrates",
+   "excerpt": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs.",
+   "tag": "qec"
+  },
+  {
+   "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+   "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:14:07+00:00",
+   "desc": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company’s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and undergoing benchmarking of error-detected and error-corrected operations. The system will be deployed and maintained in New Haven, Connecticut, where QuantumCT",
+   "excerpt": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company’s first customer for its gate-model systems.",
+   "tag": null
+  },
+  {
+   "title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+   "url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:07:08+00:00",
+   "desc": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT’s patented solid-state, chip-scale electrical cooling technology and related know-how. The technology generates cooling directly at the chip using electrical methods, with the aim of reducing reliance on large cryogenic systems and scarce refrigerants. Following successful laboratory demonstrations, SemiQon is working to develop a commercial solution",
+   "excerpt": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT’s patented solid-state, chip-scale electrical cooling technology and related know-how.",
+   "tag": null
+  },
+  {
+   "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T13:05:00+00:00",
+   "desc": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum processors to communicate over optical fiber, and is already in use by IBM",
+   "excerpt": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing.",
+   "tag": "industry"
+  },
+  {
+   "title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+   "url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T12:55:19+00:00",
+   "desc": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027. The technology uses light to read and write magnetic data bits, eliminating the need for optical-to-electrical conversion and allowing data to be",
+   "excerpt": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027.",
+   "tag": "industry"
+  },
+  {
+   "title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+   "url": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T09:46:36+00:00",
+   "desc": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC’s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across independent nodes, allowing SQC to expand cooling capacity as its quantum processors develop. The partnership supports SQC’s broader plan to develop",
+   "excerpt": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC’s Sydney facility in 2027.",
+   "tag": "hardware"
+  },
+  {
+   "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+   "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-16T09:39:22+00:00",
+   "desc": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.839 bits per sample across 135 channels on ibm_fez. The authors report",
+   "excerpt": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy.",
+   "tag": null
+  },
+  {
    "title": "Transforming quantum dots into programmable sources of coherent light",
    "url": "https://physicsworld.com/a/transforming-quantum-dots-into-programmable-sources-of-coherent-light/",
    "source": "Physics World",
@@ -507,96 +1481,6 @@
    "desc": "Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots",
    "excerpt": "Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots",
    "tag": null
-  },
-  {
-   "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
-   "url": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T18:48:51+00:00",
-   "desc": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for product development, commercialisation, sales, strategic investments, intellectual property and working capital. PRESS RELEASE — BTQ Technologies Corp.",
-   "excerpt": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors.",
-   "tag": "industry"
-  },
-  {
-   "title": "Atom Computing Opens Toronto Office for Photonics Research",
-   "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T18:19:36+00:00",
-   "desc": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of utility-scale quantum computers. The expansion follows the company’s $355 million Series",
-   "excerpt": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers.",
-   "tag": null
-  },
-  {
-   "title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
-   "url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T18:14:37+00:00",
-   "desc": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has been announced. The state’s own assessment finds strong research but no major anchor company",
-   "excerpt": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space.",
-   "tag": null
-  },
-  {
-   "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
-   "url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T18:09:23+00:00",
-   "desc": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company’s Quantum Pilot platform, the tool updates quantum resource estimates and timelines using advances in algorithm research and announced hardware roadmaps. The Q-Day Clock currently estimates July 1,",
-   "excerpt": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards.",
-   "tag": "industry"
-  },
-  {
-   "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
-   "url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T14:01:11+00:00",
-   "desc": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature algorithm, to authenticate net asset valuations for tokenized funds from BlackRock, Neuberger, Hamilton Lane and Apollo. RedStone plans to deploy",
-   "excerpt": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet.",
-   "tag": "comm"
-  },
-  {
-   "title": "Quantinuum Invests $40 Million in Monarch Quantum",
-   "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T13:26:14+00:00",
-   "desc": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum‘s total growth capital to $95 million, potentially reaching $115 million, and expands its strategic partnership with Quantinuum. Monarch Quantum plans to use the funding",
-   "excerpt": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth.",
-   "tag": "industry"
-  },
-  {
-   "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
-   "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T12:35:11+00:00",
-   "desc": "Insider Brief Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The companies amended their merger agreement to give certain Terra Quantum shareholders greater voting power while maintaining the original valuation",
-   "excerpt": "Insider Brief Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation…",
-   "tag": "industry"
-  },
-  {
-   "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
-   "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T12:32:03+00:00",
-   "desc": "Insider Brief NVision has demonstrated optical readout of the electron spin of a single custom-designed organic molecule at room temperature, advancing its molecular quantum sensing platform. The molecule combines ambient stability, a 27% photoluminescence quantum yield and approximately 12 GHz spin-state splitting, enabling room-temperature spin readout without cryogenic cooling. NVision is exploring two potential sensor",
-   "excerpt": "Insider Brief NVision has demonstrated optical readout of the electron spin of a single custom-designed organic molecule at room temperature, advancing its molecular quantum sensing platform.",
-   "tag": "hardware"
-  },
-  {
-   "title": "Atomionics and DTU Space Sign MoU to Advance Drone-Based Quantum Gravimetry",
-   "url": "https://thequantuminsider.com/2026/12/15/atomionics-and-dtu-space-sign-mou-to-advance-drone-based-quantum-gravimetry/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T12:16:15+00:00",
-   "desc": "Insider Brief Atomionics and DTU Space signed a three-year memorandum of understanding to collaborate on quantum gravimetry, with an initial focus on developing and testing drone-based gravity sensors. Combining Atomionics’ GRAVIO quantum gravimeter with its ORE-O artificial intelligence platform could enable detailed subsurface mapping and mineral exploration in remote regions such as Greenland and the",
-   "excerpt": "Insider Brief Atomionics and DTU Space signed a three-year memorandum of understanding to collaborate on quantum gravimetry, with an initial focus on developing and testing drone-based gravity sensors.",
-   "tag": null
-  },
-  {
-   "title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
-   "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-15T08:50:25+00:00",
-   "desc": "Insider Brief IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million. The consortium will develop a programmable 150-qubit superconducting quantum computing testbed at EPCC for independent evaluation by the National Quantum Computing Centre. IQM also plans",
-   "excerpt": "Insider Brief IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million.",
-   "tag": "industry"
   },
   {
    "title": "A Review on quantum materials based energy harvesting",
