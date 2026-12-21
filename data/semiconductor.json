@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-19T23:40:47+00:00",
+ "updated": "2026-12-21T00:04:53+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -941,7 +941,7 @@
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1674,
+   "cited_by": 1675,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -973,7 +973,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 651,
+   "cited_by": 652,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -989,7 +989,7 @@
   {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 435,
+   "cited_by": 436,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -1115,6 +1115,22 @@
    "tag": "package"
   },
   {
+   "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
+   "year": 2022,
+   "cited_by": 286,
+   "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology",
+   "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
+   "query": "chiplet",
+   "authors": [
+    "Debendra Das Sharma",
+    "Gerald Pasdast",
+    "Zhiguo Qian"
+   ],
+   "abstract": "Universal Chiplet Interconnect Express (UCIe) is an open industry standard interconnect for developing an open chiplet ecosystem, where chiplets from any supplier can be packaged anywhere in an interoperable manner. This article delves into the architectural, circuit, channel, and packaging aspects that we developed that has been adopted in the UCIe 1.0 Specification. We present our results based on our channel and circuit implementation studies.",
+   "excerpt": "Universal Chiplet Interconnect Express (UCIe) is an open industry standard interconnect for developing an open chiplet ecosystem, where chiplets from any supplier can be packaged anywhere in an interoperable manner.",
+   "tag": "package"
+  },
+  {
    "title": "Processing-in-memory: A workload-driven perspective",
    "year": 2019,
    "cited_by": 285,
@@ -1129,22 +1145,6 @@
    "abstract": "Many modern and emerging applications must process increasingly large volumes of data. Unfortunately, prevalent computing paradigms are not designed to efficiently handle such large-scale data: The energy and performance costs to move this data between the memory subsystem and the CPU now dominate the total costs of computation. This forces system architects and designers to fundamentally rethink how to design computers. Processing-in-memory (PIM) is a computing paradigm that avoids most data movement costs by bringing computation to the data. New opportunities in modern memory systems are enabling architectures that can perform varying degrees of processing inside the memory subsystem. However, many practical system-level issues must be tackled to construct PIM architectures, including enabling workloads and programmers to easily take advantage of PIM. This article examines three key…",
    "excerpt": "Many modern and emerging applications must process increasingly large volumes of data.",
    "tag": "memory"
-  },
-  {
-   "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
-   "year": 2022,
-   "cited_by": 284,
-   "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology",
-   "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
-   "query": "chiplet",
-   "authors": [
-    "Debendra Das Sharma",
-    "Gerald Pasdast",
-    "Zhiguo Qian"
-   ],
-   "abstract": "Universal Chiplet Interconnect Express (UCIe) is an open industry standard interconnect for developing an open chiplet ecosystem, where chiplets from any supplier can be packaged anywhere in an interoperable manner. This article delves into the architectural, circuit, channel, and packaging aspects that we developed that has been adopted in the UCIe 1.0 Specification. We present our results based on our channel and circuit implementation studies.",
-   "excerpt": "Universal Chiplet Interconnect Express (UCIe) is an open industry standard interconnect for developing an open chiplet ecosystem, where chiplets from any supplier can be packaged anywhere in an interoperable manner.",
-   "tag": "package"
   },
   {
    "title": "Active Memory Cube: A processing-in-memory architecture for exascale systems",
@@ -1165,7 +1165,7 @@
   {
    "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
    "year": 2019,
-   "cited_by": 240,
+   "cited_by": 241,
    "venue": "Proceedings of the ACM on Programming Languages",
    "url": "https://doi.org/10.1145/3290384",
    "query": "RISC-V",
@@ -1213,7 +1213,7 @@
   {
    "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
    "year": 2020,
-   "cited_by": 227,
+   "cited_by": 228,
    "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
    "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
    "query": "RISC-V",
@@ -1307,7 +1307,7 @@
   {
    "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
    "year": 2020,
-   "cited_by": 187,
+   "cited_by": 189,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2020.2976067",
    "query": "chiplet",
@@ -1418,6 +1418,15 @@
   }
  ],
  "news": [
+  {
+   "title": "AMD’s Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "Chips and Cheese",
+   "published": "2026-12-20T00:16:17+00:00",
+   "desc": "Hello you fine Internet folks,",
+   "excerpt": "Hello you fine Internet folks,",
+   "tag": "arch"
+  },
   {
    "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
    "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
