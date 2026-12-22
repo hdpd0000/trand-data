@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-21T00:04:53+00:00",
+ "updated": "2026-12-22T02:30:57+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -74,6 +74,30 @@
    "cited_by": 0,
    "venue": "arXiv",
    "score": 8.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.30573",
+   "title": "DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads",
+   "url": "https://arxiv.org/abs/2612.30573",
+   "authors": [
+    "Zhi Yue",
+    "Umut Baser",
+    "Yonggon Park"
+   ],
+   "n_authors": 14,
+   "published": "2026-12-18",
+   "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.LG"
+   ],
+   "kw_hits": 3,
+   "abstract": "Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heterogeneous architectures, such as systems combining GPUs with processing-in-memory (PIM) units, attempt to accommodate this phase variability. However, this heterogeneity induces excessive data movement between different hardware units and provides limited adaptability to varying operational intensities, causing severe resource underutilization. To address these challenges, we introduce elastic compute-bandwidth architecture (ECBA), which can dynamically convert memory bandwidth into compute capability within a unified architecture, thereby minimizing data movement between heterogeneous components. We propose DYNAMO, an ECBA realized on 3D DRAM, leveraging dense hybrid-bonding interconnects and massive bank parallelism. DYNAMO dynamically switches thousands…",
+   "excerpt": "Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
    "tag": "memory"
   },
   {
@@ -213,6 +237,95 @@
    "venue": "arXiv",
    "score": 6.0,
    "tag": "accel"
+  },
+  {
+   "id": "2612.18788",
+   "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+   "url": "https://arxiv.org/abs/2612.18788",
+   "authors": [
+    "Huanyu Zhang"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-11",
+   "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.MS",
+    "cs.PF"
+   ],
+   "kw_hits": 2,
+   "abstract": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix…",
+   "excerpt": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 4.69,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.31869",
+   "title": "Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory",
+   "url": "https://arxiv.org/abs/2612.31869",
+   "authors": [
+    "Gunjan Jha",
+    "Anshul Jha",
+    "Jeeho Ryoo"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-19",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in which every query head has its own key/value head. Most current LLMs use grouped-query attention (GQA), in which several query heads share one key/value head, and many add mixture-of-experts layers. This paper determines how these two changes affect the performance and benefit of bank-level PIM for LLM inference, in order to identify when PIM remains beneficial and to derive guidance for future PIM architectures, compiler mapping strategies and the placement of model layers across hardware. We characterize these layers on two bank-level PIM designs with command-level simulation and the tiling search of a PIM compiler, which separates the cost set by the hardware from the…",
+   "excerpt": "Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.29893",
+   "title": "PIMeval-Area: Compositional Area Modeling for DRAM-Based Processing-in-Memory",
+   "url": "https://arxiv.org/abs/2612.29893",
+   "authors": [
+    "Deyuan Guo",
+    "Ashish Venkat",
+    "Kevin Skadron"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-18",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Published DRAM processing-in-memory (PIM) designs add different hardware, from modified sense amplifiers to bit-level logic and bit-parallel ALUs, and report its area under different DRAM setups, estimation methods, and assumptions, so their values cannot be compared directly. We present PIMeval-Area, a first-order cost-modeling framework that estimates the area of this hardware under consistent assumptions. PIMeval-Area counts the transistors of the added PIM components, composes them by replication across bitlines, subarrays, and banks, and converts the total to normalized area with an explicit logic transistor to memory cell area factor. The estimates support relative comparison rather than prediction of die area. Applied to representative designs, PIMeval-Area shows that the subarray shape and the replication level of the added hardware strongly affect its area cost. With a separate…",
+   "excerpt": "Published DRAM processing-in-memory (PIM) designs add different hardware, from modified sense amplifiers to bit-level logic and bit-parallel ALUs, and report its area under different DRAM setups, estimation methods, and…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.29771",
+   "title": "DAxSyn: Dependable Approximate Circuit Synthesis by Circuits and Input Co-Evolution",
+   "url": "https://arxiv.org/abs/2612.29771",
+   "authors": [
+    "Sizhe Zhang",
+    "Mingzhe Li",
+    "Dongning Ma"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-17",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Approximate circuits save area and energy in accelerators for machine learning by intentionally introducing errors. A bound on their worst-case error (WCE), i.e., the largest error that any input can cause, specifies the dependability of the system that deploys them. Most approximate logic synthesis methods bound only an average error. The methods that bound the WCE check it either exactly by brute force, at a cost that grows quickly with the circuit, or on a random sample of test inputs, where we show that error escapes happen frequently. Searches that check the WCE on a sample, evolutionary or greedy, often fail to detect these rare worst cases, since they overfit their tests. We present DAxSyn, which closes these escapes by co-evolving the circuits with adversarial test inputs. Our experiments show that DAxSyn keeps the WCE bounds that sampled search violates, without a cost in…",
+   "excerpt": "Approximate circuits save area and energy in accelerators for machine learning by intentionally introducing errors.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
   },
   {
    "id": "2612.29033",
@@ -457,29 +570,6 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": null
-  },
-  {
-   "id": "2612.18788",
-   "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
-   "url": "https://arxiv.org/abs/2612.18788",
-   "authors": [
-    "Huanyu Zhang"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-11",
-   "categories": [
-    "cs.AR",
-    "cs.DC",
-    "cs.MS",
-    "cs.PF"
-   ],
-   "kw_hits": 2,
-   "abstract": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix…",
-   "excerpt": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
   },
   {
    "id": "2612.18764",
@@ -843,105 +933,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2612.08375",
-   "title": "RaBitQ Vector Search on the Arm Cores of a CXL Memory Device: Costs, Energy, and a Hot Tier",
-   "url": "https://arxiv.org/abs/2612.08375",
-   "authors": [
-    "Shiju Li",
-    "Younghoon Min",
-    "Hoshik Kim"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-04",
-   "categories": [
-    "cs.AR",
-    "cs.DB",
-    "cs.IR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Some CXL memory devices carry processors. We measure two-stage RaBitQ vector search on one, Marvell's Structera A with 16 Arm cores. Its speed depends on four costs: the call, the memory path, the waiting host thread, and irregular refinement. With these handled, one board reaches the single-query IVF latency of a tuned 32-core host socket at about a third of the incremental energy. On billion-scale DEEP1B, the board keeps the most-probed clusters as a hot tier in front of CXL memory, which lowers median latency by 18% and energy by 17%. Against a host DRAM cache with the same clusters, it saves 13% energy at equal latency. The gain grows with the memory its cores reach.",
-   "excerpt": "Some CXL memory devices carry processors.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.13774",
-   "title": "Can LLMs Survive Analog In-Memory Computing Without Retraining?",
-   "url": "https://arxiv.org/abs/2612.13774",
-   "authors": [
-    "Antonio Faria",
-    "Pedro G. Morais",
-    "Patrick Murray"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-04",
-   "categories": [
-    "cs.AR",
-    "cs.ET",
-    "cs.LG"
-   ],
-   "kw_hits": 2,
-   "abstract": "Analog in-memory computing (AIMC) could cut the energy of large language model (LLM) inference by computing matrix-vector products inside memory arrays, but its arithmetic is noisy, and whether a published checkpoint can be programmed into such hardware without retraining is unknown. We address this with a pre-registered simulation study: 1,509 simulated chips, seven LLMs of 0.8 to 9 billion parameters, and five memory technologies (SRAM, CMOS, FeFET, ReRAM, PCM), evaluated on held-out GSM8K. We find that each model of 2B parameters or more has a sharp threshold in per-access read noise: accuracy is flat below it and collapses over a two- to three-fold rise. Measured on one technology, this threshold outperforms a single SNR threshold shared across models at predicting the survival class on all five: in an exploratory analysis it classifies 37 of 42 conditions above the accuracy floor…",
-   "excerpt": "Analog in-memory computing (AIMC) could cut the energy of large language model (LLM) inference by computing matrix-vector products inside memory arrays, but its arithmetic is noisy, and whether a published checkpoint…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.07747",
-   "title": "SAAM: Spintronic Adaptive Approximate Memory",
-   "url": "https://arxiv.org/abs/2612.07747",
-   "authors": [
-    "Abdolah Amirany",
-    "HamidReza Imani",
-    "Samuel Farid"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-04",
-   "categories": [
-    "cs.ET"
-   ],
-   "kw_hits": 2,
-   "abstract": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network. Benefiting from the stochastic behavior of magnetic tunnel junctions (MTJ) we propose a methodology adaptive approximation. SAAM offers an innovative solution for storing neural network weights with input data-dependent controlled accuracy. The proposed memory significantly reduces power consumption and area overhead while minimizing the loss of accuracy. Key features include bitwise control over memory accuracy, an approximation-aware learning algorithm, and an adaptive write circuit which broadens applications of the designed approximate memory, beyond neural network hardware accelerators. The paper evaluates SAAM\\textquotesingle s performance through functional simulations, statistical analyses, and neural network implementations, demonstrating its advantages over…",
-   "excerpt": "This paper proposes a novel spintronic adaptive approximate memory (SAAM) for hardware implementation of neural network.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.07388",
-   "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
-   "url": "https://arxiv.org/abs/2612.07388",
-   "authors": [
-    "Haoran Wang",
-    "Jie Ren",
-    "Nazek El-Atab"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-04",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention…",
-   "excerpt": "Large language model (LLM) inference serves ever longer contexts.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1675,
+   "cited_by": 1676,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -989,7 +987,7 @@
   {
    "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
    "year": 2016,
-   "cited_by": 436,
+   "cited_by": 438,
    "venue": "Nature Neuroscience",
    "url": "https://doi.org/10.1038/nn.4457",
    "query": "processing-in-memory",
@@ -1419,6 +1417,159 @@
  ],
  "news": [
   {
+   "title": "The new way to build with Google Cloud databases",
+   "url": "https://intelligence.theregister.com/paper/view/21565",
+   "source": "The Next Platform",
+   "published": "2026-12-22T00:00:00+00:00",
+   "desc": "Explore real-world success stories across 10 industries like retail, financial services, and technology.",
+   "excerpt": "Explore real-world success stories across 10 industries like retail, financial services, and technology.",
+   "tag": null
+  },
+  {
+   "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+   "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+   "source": "EE Times",
+   "published": "2026-12-21T23:00:00+00:00",
+   "desc": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction.",
+   "excerpt": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade…",
+   "tag": "industry"
+  },
+  {
+   "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+   "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T18:37:33+00:00",
+   "desc": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theory of the energy-reliability tradeoffs inherent to this new type of hardware,... » read more",
+   "excerpt": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by…",
+   "tag": "accel"
+  },
+  {
+   "title": "As Goes The HBM Market, So Goes The AI Market",
+   "url": "https://www.nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+   "source": "The Next Platform",
+   "published": "2026-12-21T18:09:06+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": "memory"
+  },
+  {
+   "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+   "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+   "source": "EE Times",
+   "published": "2026-12-21T16:19:49+00:00",
+   "desc": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
+   "excerpt": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
+   "tag": "industry"
+  },
+  {
+   "title": "Link the Supply Chain for Shared Resilience",
+   "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
+   "source": "EE Times",
+   "published": "2026-12-21T15:30:45+00:00",
+   "desc": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spanned industry trends shaped by AI, efforts to rebuild supply chain resilience, and",
+   "excerpt": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel.",
+   "tag": "industry"
+  },
+  {
+   "title": "Smarter Chip for A Clearer View Ahead",
+   "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
+   "source": "EE Times",
+   "published": "2026-12-21T15:15:20+00:00",
+   "desc": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore",
+   "excerpt": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen…",
+   "tag": null
+  },
+  {
+   "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
+   "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
+   "source": "EE Times",
+   "published": "2026-12-21T14:00:00+00:00",
+   "desc": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments.",
+   "excerpt": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments.",
+   "tag": null
+  },
+  {
+   "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
+   "url": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/",
+   "source": "EE Times",
+   "published": "2026-12-21T13:05:07+00:00",
+   "desc": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth.",
+   "excerpt": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth.",
+   "tag": null
+  },
+  {
+   "title": "Five Levels of Agentic AI Autonomy (eBook)",
+   "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:04:59+00:00",
+   "desc": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3.",
+   "excerpt": "Prompt, wait, interpret, repeat.",
+   "tag": null
+  },
+  {
+   "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+   "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:03:22+00:00",
+   "desc": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.",
+   "excerpt": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.",
+   "tag": "package"
+  },
+  {
+   "title": "Agentic Coverage Closure",
+   "url": "https://semiengineering.com/agentic-coverage-closure/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:02:39+00:00",
+   "desc": "Accelerating functional verification with multi-agent AI.",
+   "excerpt": "Accelerating functional verification with multi-agent AI.",
+   "tag": null
+  },
+  {
+   "title": "Limiters To An AI Flow",
+   "url": "https://semiengineering.com/limiters-to-an-ai-flow/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:01:51+00:00",
+   "desc": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change.",
+   "excerpt": "If you just use AI to automate existing tasks, the total gains will be limited.",
+   "tag": null
+  },
+  {
+   "title": "Foundry Technologies For AI-Driven Mobile Devices",
+   "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:01:49+00:00",
+   "desc": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices.",
+   "excerpt": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices.",
+   "tag": "industry"
+  },
+  {
+   "title": "So Long, And Thanks For All The MIPs",
+   "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:01:39+00:00",
+   "desc": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.",
+   "excerpt": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.",
+   "tag": null
+  },
+  {
+   "title": "Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC",
+   "url": "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-21T08:01:12+00:00",
+   "desc": "Partitioning on-die transport for modern multi-core SoCs",
+   "excerpt": "Partitioning on-die transport for modern multi-core SoCs",
+   "tag": "arch"
+  },
+  {
+   "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+   "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+   "source": "EE Times",
+   "published": "2026-12-21T07:01:06+00:00",
+   "desc": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium.",
+   "excerpt": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium.",
+   "tag": null
+  },
+  {
    "title": "AMD’s Venice SoC: Navigating the Data Canals",
    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
    "source": "Chips and Cheese",
@@ -1455,42 +1606,6 @@
    "tag": "industry"
   },
   {
-   "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-   "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-18T22:53:25+00:00",
-   "desc": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more",
-   "excerpt": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but…",
-   "tag": "arch"
-  },
-  {
-   "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
-   "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-18T22:37:50+00:00",
-   "desc": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more",
-   "excerpt": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University.",
-   "tag": null
-  },
-  {
-   "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-   "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-18T22:04:56+00:00",
-   "desc": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more",
-   "excerpt": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the…",
-   "tag": null
-  },
-  {
-   "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
-   "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-18T21:49:00+00:00",
-   "desc": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more",
-   "excerpt": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of…",
-   "tag": "package"
-  },
-  {
    "title": "Spain Creates One Semiconductor Company Every Month",
    "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
    "source": "EE Times",
@@ -1518,24 +1633,6 @@
    "tag": null
   },
   {
-   "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
-   "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
-   "source": "EE Times",
-   "published": "2026-12-18T08:45:00+00:00",
-   "desc": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care.",
-   "excerpt": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care.",
-   "tag": null
-  },
-  {
-   "title": "Chip Industry Week In Review",
-   "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-18T08:01:34+00:00",
-   "desc": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global.",
-   "excerpt": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes;…",
-   "tag": "industry"
-  },
-  {
    "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex",
    "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
    "source": "The Next Platform",
@@ -1543,96 +1640,6 @@
    "desc": "",
    "excerpt": "",
    "tag": "industry"
-  },
-  {
-   "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-   "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-   "source": "EE Times",
-   "published": "2026-12-17T19:10:12+00:00",
-   "desc": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
-   "excerpt": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
-   "tag": null
-  },
-  {
-   "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-   "url": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-   "source": "EE Times",
-   "published": "2026-12-17T15:30:09+00:00",
-   "desc": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines.",
-   "excerpt": "Nordic CEO said that edge AI will come to every device.",
-   "tag": null
-  },
-  {
-   "title": "De-Risk Electronics Design with Material Characterization",
-   "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-   "source": "EE Times",
-   "published": "2026-12-17T15:00:00+00:00",
-   "desc": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed material selection Verify in-application durability under stress and strain Ensure adequate thermal stability and thermal management Whether you’re",
-   "excerpt": "Precise Validation for Your Electronics Design.",
-   "tag": null
-  },
-  {
-   "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-   "url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-   "source": "EE Times",
-   "published": "2026-12-17T14:15:00+00:00",
-   "desc": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust.",
-   "excerpt": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust.",
-   "tag": null
-  },
-  {
-   "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
-   "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
-   "source": "EE Times",
-   "published": "2026-12-17T14:00:00+00:00",
-   "desc": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES 2027, January 6-9 in Las Vegas, Nevada. At SP3404, Level 3, Venetian Expo, BIWIN will place the spotlight on its enterprise portfolio,",
-   "excerpt": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES…",
-   "tag": "memory"
-  },
-  {
-   "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
-   "url": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
-   "source": "EE Times",
-   "published": "2026-12-17T14:00:00+00:00",
-   "desc": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades.",
-   "excerpt": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades.",
-   "tag": null
-  },
-  {
-   "title": "High-NA EUV: Up In Stitches",
-   "url": "https://semiengineering.com/high-na-euv-up-in-stitches/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-17T08:07:26+00:00",
-   "desc": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge.",
-   "excerpt": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge.",
-   "tag": "process"
-  },
-  {
-   "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-   "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-17T08:06:08+00:00",
-   "desc": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history.",
-   "excerpt": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history.",
-   "tag": "process"
-  },
-  {
-   "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-   "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-17T08:03:18+00:00",
-   "desc": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck.",
-   "excerpt": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck.",
-   "tag": "memory"
-  },
-  {
-   "title": "The New CIO Mandate: Closing the Gap Between AI Ambition and Execution",
-   "url": "https://intelligence.theregister.com/paper/view/21555",
-   "source": "The Next Platform",
-   "published": "2026-12-17T00:00:00+00:00",
-   "desc": "IT environments have become more complex — more services, more dependencies, more systems that don’t talk to each other.",
-   "excerpt": "IT environments have become more complex — more services, more dependencies, more systems that don’t talk to each other.",
-   "tag": null
   },
   {
    "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
@@ -1684,15 +1691,6 @@
    "url": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
    "source": "The Next Platform",
    "published": "2026-12-08T15:33:41+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
-   "url": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
-   "source": "The Next Platform",
-   "published": "2026-12-07T18:48:53+00:00",
    "desc": "",
    "excerpt": "",
    "tag": null
