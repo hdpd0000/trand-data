@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-23T00:56:41+00:00",
+ "updated": "2026-12-24T01:03:46+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -69,8 +69,8 @@
    "kw_hits": 3,
    "abstract": "High bandwidth memory (HBM) stacked above the compute die shortens signaling distance, but it creates a severe thermal challenge for memory-on-processor stacks. Conventional channel layouts also retain long lateral paths from through-silicon vias (TSVs) to DRAM banks and to the compute units (CUs) that consume the data, limiting datapath locality. We propose Verti-Channel (VC) HBM, which realizes each HBM4 channel as a vertical column with a local TSV array above its CU. The resulting CU-VC tile shortens the bank-to-TSV route, returns data in zero fabric hops, and places compute tasks with their data under thermal-aware placement. Compared against a planar HBM baseline with centralized TSVs, VC-HBM under natural mapping lowers peak DRAM temperature by 27.5°C on FLAME-MoE and 22.6°C on Llama-3.1, while supporting 1.28x the normalized load before reaching a 105°C cap. Per-VC adaptive…",
    "excerpt": "High bandwidth memory (HBM) stacked above the compute die shortens signaling distance, but it creates a severe thermal challenge for memory-on-processor stacks.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 6.0,
    "tag": "memory"
   },
@@ -238,6 +238,28 @@
    "tag": "accel"
   },
   {
+   "id": "2612.36913",
+   "title": "VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality",
+   "url": "https://arxiv.org/abs/2612.36913",
+   "authors": [
+    "Seungmin Baek",
+    "Hwayong Nam",
+    "Jumin Kim"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-22",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid spatial locality exposes a fundamental drawback in fixed-granularity memory interfaces. Fine-grained interfaces (e.g., conventional HBM) incur high command/address (C/A) overhead and scheduling complexity during bulk transfers. By contrast, recent coarse-grained, row-level memory systems (e.g., RoMe) suffer from data overfetch and energy waste as spatial locality deteriorates. To break this trade-off, we propose VG-HBM, a variable-granularity HBM architecture that combines column-level selectivity with a compact row-level command abstraction. VG-HBM dynamically chooses between full-row and range-based column-level accesses, scaling the transfer size…",
+   "excerpt": "Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
    "id": "2612.34744",
    "title": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
    "url": "https://arxiv.org/abs/2612.34744",
@@ -256,10 +278,32 @@
    "kw_hits": 2,
    "abstract": "Top-k selection is a critical bottleneck in workloads such as retrieval-augmented generation and long-context sparse attention, where AI accelerators must offload compare-and-swap operations to vector units that are orders of magnitude slower than matrix units. Prior two-stage approximate methods alleviate this bottleneck by partitioning the input into buckets, retaining a few candidates per bucket, and applying an exact top-k over the reduced pool. However, deploying two-stage approximate top-k on vector processors exposes three limitations: a steep recall-latency trade-off caused by the slow exact second stage, inefficient hardware mapping that leaves lanes idle and writes intermediate candidates to memory, and the lack of a general hardware-accurate model for parameter selection. Motivated by profiling on a Google TPU v6e, we present a hardware-aware framework for approximate top-k…",
    "excerpt": "Top-k selection is a critical bottleneck in workloads such as retrieval-augmented generation and long-context sparse attention, where AI accelerators must offload compare-and-swap operations to vector units that are…",
+   "cited_by": 0,
+   "venue": "arXiv",
+   "score": 4.0,
+   "tag": "arch"
+  },
+  {
+   "id": "2612.35546",
+   "title": "RTA-SMA: Harnessing Ray Tracing Accelerators for Learned Speculative Memory Access in GPUs",
+   "url": "https://arxiv.org/abs/2612.35546",
+   "authors": [
+    "Xinjin Gao",
+    "Wei Chen",
+    "Sen Yang"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-21",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late. Idle ray tracing accelerators (RTAs) offer the concurrency to issue such requests earlier. However, exploiting this capacity is challenging. Traversal-oriented RTA reuse relies on an explicitly supplied structure that determines what to access and how to proceed, whereas speculative application accesses have no such input. Our key insight is that the execution structure an RTA needs can be constructed online from demand accesses. Learned successor rules describe likely future accesses, while per-stream contexts track progress. Together, they provide executable memory work without an application-defined traversal structure. We present RTA-SMA, an architecture that learns these rules and combines them with progression…",
+   "excerpt": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late.",
    "cited_by": null,
    "venue": null,
    "score": 4.0,
-   "tag": "arch"
+   "tag": "accel"
   },
   {
    "id": "2612.34230",
@@ -279,8 +323,8 @@
    "kw_hits": 2,
    "abstract": "Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challenging. A typical VLA model cascades a relatively compute-intensive Vision-Language Model (VLM) and a memory-bound Action Expert (AE). While VLM and AE support asynchronous parallelism algorithmically, running them concurrently via dual streams on a single GPU yields negligible speedup, motivating heterogeneous hardware. In this work, we propose VLA-PIM, a heterogeneous architecture-dataflow co-design that pairs a GPU with LPDDR5X Processing-in-Memory (PIM) for edge VLA inference. VLA-PIM uses rank-level partitioning to co-execute the VLM on the GPU and the AE on LPDDR-PIM. However, shared-bus contention limits GPU-PIM concurrency, as conventional PIM execution leaves fragmented idle windows on the data (DQ) bus and heavily occupies it with…",
    "excerpt": "Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challenging.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -301,8 +345,8 @@
    "kw_hits": 2,
    "abstract": "Systolic arrays have gained renewed relevance driven by the computational demands of modern deep learning workloads, where matrix operations represent a dominant bottleneck. This work proposes the design and optimization of a matrix multiplication accelerator based on a systolic array, evaluated on an AMD Kria KV260 FPGA platform. This work uses High-Level Synthesis with Vitis HLS 2023.2 for rapid architectural exploration at the Register-Transfer Level. Starting from an open-source baseline design, four incremental optimizations are systematically evaluated: matrix tiling for scalability, array partitioning for memory hierarchy control, shift-register memory bindings to remove BRAM-induced pipeline stalls, and transfer-loop restructuring with direct accumulation to achieve single-cycle initiation intervals. The final design targets $32{\\times}32$ matrix tiles and achieves a latency of…",
    "excerpt": "Systolic arrays have gained renewed relevance driven by the computational demands of modern deep learning workloads, where matrix operations represent a dominant bottleneck.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -323,8 +367,8 @@
    "kw_hits": 2,
    "abstract": "While a matrix-multiply unit specifies the floating-point formats of its inputs and outputs, its internal arithmetic is typically not disclosed. This arithmetic can differ in the accumulation width, in the order of accumulation and in the stages at which partial results are rounded, which affects the output bits and can in turn affect model training and inference. Previous work has studied the internal arithmetic of GPU tensor cores, while that of commonly used systolic-array-based AI accelerators remains unclear. This work fills the gap by characterizing representative ones, the Google TPU series (v5e, v6e and v7) and AWS Trainium3. From numerical probes on the devices, we recover the arithmetic microarchitecture of their processing elements and model it bit-exactly at the instruction level for the BF16 and FP8 formats. Like GPU tensor cores, the TPU processing elements are dot-product…",
    "excerpt": "While a matrix-multiply unit specifies the floating-point formats of its inputs and outputs, its internal arithmetic is typically not disclosed.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -346,8 +390,8 @@
    "kw_hits": 2,
    "abstract": "Microscaling floating-point (MXFP) quantization enables efficient LLM inference, but it remains challenging to (1) support multiple formats efficiently in hardware, and (2) evaluate their system-level tradeoffs. We present MxGemmini, an open-source MX accelerator generator for hardware-software co-design of mixed-precision LLM inference. MxGemmini features a fused, configurable processing element (PE) supporting all 25 MXFP4/6/8 format pairings through shared arithmetic, with runtime format selection and optional lookup-table (LUT) projection to improve higher-precision throughput. Per-instruction precision state enables format and LUT configuration changes without pipeline drains. MxGemmini integrates bit-exact LLM evaluation, ASIC area and power, and cycle-accurate RISC-V SoC simulation in one flow. In 16 nm, the fused PE reduces area by 1.8-6.4x compared with per-pair datapaths.…",
    "excerpt": "Microscaling floating-point (MXFP) quantization enables efficient LLM inference, but it remains challenging to (1) support multiple formats efficiently in hardware, and (2) evaluate their system-level tradeoffs.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -370,8 +414,8 @@
    "kw_hits": 2,
    "abstract": "A GPU with a defect can return wrong numbers without any error signal, and the stress tests that fleets run before deployment miss most such devices. Screening for this silent data corruption is a testing problem whose hard part is the oracle: floating-point kernels are not exact, so a check needs a healthy peer device or a tolerance, which either raises false alarms or hides small corruptions, and re-running a test on the same device cannot see a fault that corrupts every run alike. We screen with qualified exact transformations: changes to a test's input, such as permuting or duplicating rows or shifting exponents along the reduction dimension, that alter where and on which bit patterns a kernel computes but, on healthy hardware, not a single output bit. Because this depends on the library's kernels, each transformation is admitted per operator and data type only after it has held on…",
    "excerpt": "A GPU with a defect can return wrong numbers without any error signal, and the stress tests that fleets run before deployment miss most such devices.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -392,8 +436,8 @@
    "kw_hits": 2,
    "abstract": "Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in which every query head has its own key/value head. Most current LLMs use grouped-query attention (GQA), in which several query heads share one key/value head, and many add mixture-of-experts layers. This paper determines how these two changes affect the performance and benefit of bank-level PIM for LLM inference, in order to identify when PIM remains beneficial and to derive guidance for future PIM architectures, compiler mapping strategies and the placement of model layers across hardware. We characterize these layers on two bank-level PIM designs with command-level simulation and the tiling search of a PIM compiler, which separates the cost set by the hardware from the…",
    "excerpt": "Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in…",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -869,77 +913,34 @@
    "tag": "arch"
   },
   {
-   "id": "2612.12701",
-   "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
-   "url": "https://arxiv.org/abs/2612.12701",
+   "id": "2612.37207",
+   "title": "Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications",
+   "url": "https://arxiv.org/abs/2612.37207",
    "authors": [
-    "Kevin Jude Concessao",
-    "Unnikrishnan Cheramangalath"
+    "Samarth Shivakumar Titti",
+    "Biplab Das S",
+    "Shreyas Sen"
    ],
-   "n_authors": 2,
-   "published": "2026-12-08",
+   "n_authors": 5,
+   "published": "2026-12-22",
    "categories": [
     "cs.AR",
-    "cs.LG"
-   ],
-   "kw_hits": 2,
-   "abstract": "Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN processing inherits the sparse, irregular memory access patterns that have affected graph analytics while interleaving dense neural network operations. Full-batch training uses the entire graph in every epoch, but is confronted by a large working set, graph irregularity, and off-chip memory traffic. To avoid the associated memory bandwidth wall, previous FPGA-based GNN training efforts resorted to sampling-based methods with carefully chosen hyperparameters for algorithm-architecture co-optimizations, to obtain scalability at the cost of stochastic approximation. This work presents an energy-efficient multi-SLR FPGA-based accelerator for full-batch training for Graph Convolutional Networks (GCN), a popular GNN model. To overcome these challenges of…",
-   "excerpt": "Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.12488",
-   "title": "XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq UltraScale+ FPGA",
-   "url": "https://arxiv.org/abs/2612.12488",
-   "authors": [
-    "Yu-Chen Chao",
-    "Chi-Chia Tseng",
-    "How-Rern Lin"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-08",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of RV32I on a Zynq UltraScale+ FPGA (PYNQ-ZU). The operation itself matches the existing CORE-V instruction cv.dotsp.h, which we found only after implementation; the contribution is an end-to-end, measured integration into a small core. XDOTP16 is an R-type instruction in the custom-0 opcode space that executes in a single cycle in the EX stage on two DSP48E2 slices; the existing forwarding and hazard logic is reused without modification. The core also supports the Zbb bit-manipulation extension and the MUL instruction of RV32M. It is packaged as an AXI4-Lite IP and controlled from Python on the processing system. Verification combines an independently written Python ISA…",
-   "excerpt": "This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "arch"
-  },
-  {
-   "id": "2612.34918",
-   "title": "Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU",
-   "url": "https://arxiv.org/abs/2612.34918",
-   "authors": [
-    "Stef Cuyckens",
-    "Robin Geens",
-    "Chao Fang"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-21",
-   "categories": [
-    "cs.AR"
+    "cs.CR"
    ],
    "kw_hits": 1,
-   "abstract": "Single-user large language model (LLM) decoding on edge devices is bottlenecked by small, expensive DRAM, as each token fetches all weights and key-value (KV) cache entries. Looped transformers reach the reasoning accuracy of larger models with fewer weights by reusing one layer stack in loop iterations (LIs), which recent work pipelines as self-speculative decoding to fetch the weights once for several tokens in parallel. Yet, each LI keeps a separate KV cache, and these caches cause most of the DRAM accesses beyond short contexts and overwhelm the DRAM storage. To curb this, we propose (1) a fine-tuning method that makes existing looped transformers work with one KV cache shared by all LIs. We then adapt three existing techniques to this shared cache. (2) We combine fewer KV bits in early LIs with an early exit, as fewer bits save DRAM accesses only if tokens skip later LIs. (3) We…",
-   "excerpt": "Single-user large language model (LLM) decoding on edge devices is bottlenecked by small, expensive DRAM, as each token fetches all weights and key-value (KV) cache entries.",
+   "abstract": "Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers for wireless security. In contrast to block ciphers designed primarily for bulk data encryption, stream ciphers inherently match the latency-sensitive, energy-constrained, and real-time operational requirements of emerging 5G systems, offering superior throughput-per-area efficiency with iso-security guarantees. Among the stream cipher candidates, SNOW-V offers strong security and authenticated encryption. However, the hardware design space remains largely unexplored. This work presents a design space analysis of SNOW-V Galois Counter Mode (GCM) implementations in 65nm CMOS technology, targeting practical deployment scenarios. We explore two datapath organizations: a 64-bit version optimized for area and a 128-bit version optimized for throughput.…",
+   "excerpt": "Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers for wireless security.",
    "cited_by": null,
    "venue": null,
    "score": 2.0,
-   "tag": "accel"
+   "tag": null
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1676,
+   "cited_by": 1677,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -955,7 +956,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1143,
+   "cited_by": 1144,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -971,7 +972,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 653,
+   "cited_by": 654,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -1003,7 +1004,7 @@
   {
    "title": "Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence",
    "year": 2024,
-   "cited_by": 430,
+   "cited_by": 431,
    "venue": "Science",
    "url": "https://doi.org/10.1126/science.adl1203",
    "query": "chiplet",
@@ -1035,7 +1036,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 418,
+   "cited_by": 419,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1083,7 +1084,7 @@
   {
    "title": "NullHop: A Flexible Convolutional Neural Network Accelerator Based on Sparse Representations of Feature Maps",
    "year": 2018,
-   "cited_by": 337,
+   "cited_by": 338,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
    "url": "https://doi.org/10.1109/tnnls.2018.2852335",
    "query": "neural network accelerator",
@@ -1147,7 +1148,7 @@
   {
    "title": "Active Memory Cube: A processing-in-memory architecture for exascale systems",
    "year": 2015,
-   "cited_by": 245,
+   "cited_by": 246,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2015.2409732",
    "query": "processing-in-memory",
@@ -1163,7 +1164,7 @@
   {
    "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
    "year": 2019,
-   "cited_by": 241,
+   "cited_by": 243,
    "venue": "Proceedings of the ACM on Programming Languages",
    "url": "https://doi.org/10.1145/3290384",
    "query": "RISC-V",
@@ -1227,7 +1228,7 @@
   {
    "title": "A Reconfigurable Streaming Deep Convolutional Neural Network Accelerator for Internet of Things",
    "year": 2017,
-   "cited_by": 227,
+   "cited_by": 228,
    "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
    "url": "https://doi.org/10.1109/tcsi.2017.2735490",
    "query": "neural network accelerator",
@@ -1257,7 +1258,7 @@
   {
    "title": "Hardware Approximate Techniques for Deep Neural Network Accelerators: A Survey",
    "year": 2022,
-   "cited_by": 217,
+   "cited_by": 218,
    "venue": "ACM Computing Surveys",
    "url": "https://doi.org/10.1145/3527156",
    "query": "neural network accelerator",
@@ -1305,7 +1306,7 @@
   {
    "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
    "year": 2020,
-   "cited_by": 189,
+   "cited_by": 191,
    "venue": "IEEE Micro",
    "url": "https://doi.org/10.1109/mm.2020.2976067",
    "query": "chiplet",
@@ -1349,22 +1350,6 @@
    "abstract": "",
    "excerpt": "",
    "tag": "arch"
-  },
-  {
-   "title": "IntAct: A 96-Core Processor With Six Chiplets 3D-Stacked on an Active Interposer With Distributed Interconnects and Integrated Power Management",
-   "year": 2020,
-   "cited_by": 163,
-   "venue": "IEEE Journal of Solid-State Circuits",
-   "url": "https://doi.org/10.1109/jssc.2020.3036341",
-   "query": "chiplet",
-   "authors": [
-    "Pascal Vivet",
-    "Èric Guthmuller",
-    "Yvain Thonnart"
-   ],
-   "abstract": "In the context of high-performance computing, the integration of more computing capabilities with generic cores or dedicated accelerators for artificial intelligence (AI) application is raising more and more challenges. Due to the increasing costs of advanced nodes and the difficulties of shrinking analog and circuit input output signals (IOs), alternative architecture solutions to single die are becoming mainstream. Chiplet-based systems using 3D technologies enable modular and scalable architecture and technology partitioning. Nevertheless, there are still limitations due to chiplet integration on passive interposers-silicon or organic. In this article we present the first CMOS active interposer, integrating: 1) power management without any external components; 2) distributed interconnects enabling any chiplet-to-chiplet communication; and 3) system infrastructure, design-for-test,…",
-   "excerpt": "In the context of high-performance computing, the integration of more computing capabilities with generic cores or dedicated accelerators for artificial intelligence (AI) application is raising more and more challenges.",
-   "tag": "package"
   },
   {
    "title": "An Agile Approach to Building RISC-V Microprocessors",
@@ -1413,9 +1398,106 @@
    "abstract": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important. In particular, large-scale graph processing is gaining attention due to its broad applicability from social science to machine learning. However, scalable hardware design that can efficiently process large graphs in main memory is still an open problem. Ideally, cost-effective and scalable graph processing systems can be realized by building a system whose performance increases proportionally with the sizes of graphs that can be stored in the system, which is extremely challenging in conventional systems due to severe memory bandwidth limitations. In this work, we argue that the conventional concept of processing-in-memory (PIM) can be a viable solution to achieve such an objective. The key modern enabler for PIM is the recent…",
    "excerpt": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important.",
    "tag": "memory"
+  },
+  {
+   "title": "SparseP: Towards Efficient Sparse Matrix Vector Multiplication on Real Processing-In-Memory Architectures",
+   "year": 2022,
+   "cited_by": 145,
+   "venue": "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
+   "url": "https://doi.org/10.1145/3508041",
+   "query": "processing-in-memory",
+   "authors": [
+    "Christina Giannoula",
+    "Ivan Fernandez",
+    "Juan Gómez-Luna"
+   ],
+   "abstract": "Several manufacturers have already started to commercialize near-bank Processing-In-Memory (PIM) architectures, after decades of research efforts. Near-bank PIM architectures place simple cores close to DRAM banks. Recent research demonstrates that they can yield significant performance and energy improvements in parallel applications by alleviating data access costs. Real PIM systems can provide high levels of parallelism, large aggregate memory bandwidth and low memory access latency, thereby being a good fit to accelerate the Sparse Matrix Vector Multiplication (SpMV) kernel. SpMV has been characterized as one of the most significant and thoroughly studied scientific computation kernels. It is primarily a memory-bound kernel with intensive memory accesses due its algorithmic nature, the compressed matrix format used, and the sparsity patterns of the input matrices given. This paper…",
+   "excerpt": "Several manufacturers have already started to commercialize near-bank Processing-In-Memory (PIM) architectures, after decades of research efforts.",
+   "tag": "memory"
   }
  ],
  "news": [
+  {
+   "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+   "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+   "source": "EE Times",
+   "published": "2026-12-23T23:00:00+00:00",
+   "desc": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.",
+   "excerpt": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.",
+   "tag": null
+  },
+  {
+   "title": "Lawrence Livermore Keeps Its Options Wide Open For “El Capitan” Successor",
+   "url": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
+   "source": "The Next Platform",
+   "published": "2026-12-23T22:37:06+00:00",
+   "desc": "",
+   "excerpt": "",
+   "tag": null
+  },
+  {
+   "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+   "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-23T16:04:32+00:00",
+   "desc": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.",
+   "excerpt": "AI can now write properties, models and proof scripts.",
+   "tag": null
+  },
+  {
+   "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+   "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+   "source": "EE Times",
+   "published": "2026-12-23T15:13:55+00:00",
+   "desc": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge",
+   "excerpt": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps.",
+   "tag": null
+  },
+  {
+   "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+   "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+   "source": "EE Times",
+   "published": "2026-12-23T13:00:00+00:00",
+   "desc": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
+   "excerpt": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
+   "tag": null
+  },
+  {
+   "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+   "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-23T08:01:51+00:00",
+   "desc": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes.",
+   "excerpt": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes.",
+   "tag": null
+  },
+  {
+   "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+   "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-23T08:01:46+00:00",
+   "desc": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection.",
+   "excerpt": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers;…",
+   "tag": null
+  },
+  {
+   "title": "Blog Review: Dec. 23",
+   "url": "https://semiengineering.com/blog-review-dec-23-2/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-23T08:01:00+00:00",
+   "desc": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.",
+   "excerpt": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.",
+   "tag": null
+  },
+  {
+   "title": "Four Giants and a Wedding",
+   "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
+   "source": "EE Times",
+   "published": "2026-12-23T01:00:00+00:00",
+   "desc": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.",
+   "excerpt": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.",
+   "tag": null
+  },
   {
    "title": "A Tale Of Three Ethernets",
    "url": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
@@ -1534,15 +1616,6 @@
    "tag": null
   },
   {
-   "title": "Physics Matters More In AI-Driven EDA",
-   "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:01:08+00:00",
-   "desc": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical.",
-   "excerpt": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical.",
-   "tag": null
-  },
-  {
    "title": "The new way to build with Google Cloud databases",
    "url": "https://intelligence.theregister.com/paper/view/21565",
    "source": "The Next Platform",
@@ -1561,15 +1634,6 @@
    "tag": "industry"
   },
   {
-   "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-   "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-21T18:37:33+00:00",
-   "desc": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theory of the energy-reliability tradeoffs inherent to this new type of hardware,... » read more",
-   "excerpt": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by…",
-   "tag": "accel"
-  },
-  {
    "title": "As Goes The HBM Market, So Goes The AI Market",
    "url": "https://www.nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
    "source": "The Next Platform",
@@ -1577,60 +1641,6 @@
    "desc": "",
    "excerpt": "",
    "tag": "memory"
-  },
-  {
-   "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
-   "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
-   "source": "EE Times",
-   "published": "2026-12-21T16:19:49+00:00",
-   "desc": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
-   "excerpt": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
-   "tag": "industry"
-  },
-  {
-   "title": "Link the Supply Chain for Shared Resilience",
-   "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
-   "source": "EE Times",
-   "published": "2026-12-21T15:30:45+00:00",
-   "desc": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spanned industry trends shaped by AI, efforts to rebuild supply chain resilience, and",
-   "excerpt": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel.",
-   "tag": "industry"
-  },
-  {
-   "title": "Smarter Chip for A Clearer View Ahead",
-   "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
-   "source": "EE Times",
-   "published": "2026-12-21T15:15:20+00:00",
-   "desc": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore",
-   "excerpt": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen…",
-   "tag": null
-  },
-  {
-   "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
-   "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
-   "source": "EE Times",
-   "published": "2026-12-21T14:00:00+00:00",
-   "desc": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments.",
-   "excerpt": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments.",
-   "tag": null
-  },
-  {
-   "title": "Five Levels of Agentic AI Autonomy (eBook)",
-   "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-21T08:04:59+00:00",
-   "desc": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3.",
-   "excerpt": "Prompt, wait, interpret, repeat.",
-   "tag": null
-  },
-  {
-   "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-   "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-21T08:03:22+00:00",
-   "desc": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.",
-   "excerpt": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.",
-   "tag": "package"
   },
   {
    "title": "AMD’s Venice SoC: Navigating the Data Canals",
