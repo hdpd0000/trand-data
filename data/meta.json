@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T01:03:46+00:00",
+ "updated": "2026-12-25T01:00:06+00:00",
  "status": {
   "semiconductor:arxiv": "ok",
   "semiconductor:openalex-enrich": "ok",
   "semiconductor:openalex-classics": "ok",
   "feed:Semiconductor Engineering": "ok (parsed=10, newest=2026-12-23, kept_in_window=10)",
   "feed:Chips and Cheese": "ok (parsed=20, newest=2026-12-20, kept_in_window=1)",
-  "feed:The Next Platform": "ok (parsed=87, newest=2026-12-23, kept_in_window=11)",
-  "feed:EE Times": "ok (parsed=10, newest=2026-12-23, kept_in_window=10)",
+  "feed:The Next Platform": "ok (parsed=87, newest=2026-12-24, kept_in_window=9)",
+  "feed:EE Times": "ok (parsed=10, newest=2026-12-24, kept_in_window=10)",
   "feed:TrendForce News": "ok (parsed=20, newest=2026-07-01, kept_in_window=0)",
-  "quantum:arxiv": "TimeoutError: The read operation timed out",
+  "quantum:arxiv": "HTTPError: HTTP Error 429: Unknown Error",
   "quantum:openalex-classics": "ok",
-  "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-23, kept_in_window=10)",
-  "feed:Physics World": "ok (parsed=160, newest=2026-12-23, kept_in_window=4)"
+  "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-24, kept_in_window=10)",
+  "feed:Physics World": "ok (parsed=160, newest=2026-12-24, kept_in_window=4)"
  }
 }
