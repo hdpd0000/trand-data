@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:00:06+00:00",
+ "updated": "2026-12-26T00:48:33+00:00",
  "status": {
   "semiconductor:arxiv": "ok",
   "semiconductor:openalex-enrich": "ok",
@@ -9,7 +9,8 @@
   "feed:The Next Platform": "ok (parsed=87, newest=2026-12-24, kept_in_window=9)",
   "feed:EE Times": "ok (parsed=10, newest=2026-12-24, kept_in_window=10)",
   "feed:TrendForce News": "ok (parsed=20, newest=2026-07-01, kept_in_window=0)",
-  "quantum:arxiv": "HTTPError: HTTP Error 429: Unknown Error",
+  "quantum:arxiv": "ok",
+  "quantum:openalex-enrich": "ok",
   "quantum:openalex-classics": "ok",
   "feed:The Quantum Insider": "ok (parsed=10, newest=2026-12-24, kept_in_window=10)",
   "feed:Physics World": "ok (parsed=160, newest=2026-12-24, kept_in_window=4)"
