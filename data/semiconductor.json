@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-27T00:17:36+00:00",
+ "updated": "2026-12-28T00:30:04+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -937,7 +937,7 @@
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1678,
+   "cited_by": 1679,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -949,6 +949,21 @@
    "abstract": "A number of recent efforts have attempted to design accelerators for popular machine learning algorithms, such as those involving convolutional and deep neural networks (CNNs and DNNs). These algorithms typically involve a large number of multiply-accumulate (dot-product) operations. A recent project, DaDianNao, adopts a near data processing approach, where a specialized neural functional unit performs all the digital arithmetic operations and receives input weights from adjacent eDRAM banks. This work explores an in-situ processing approach, where memristor crossbar arrays not only store input weights, but are also used to perform dot-product operations in an analog manner. While the use of crossbar memory as an analog dot-product engine is well known, no prior work has designed or characterized a full-fledged accelerator based on crossbars. In particular, our work makes the following…",
    "excerpt": "A number of recent efforts have attempted to design accelerators for popular machine learning algorithms, such as those involving convolutional and deep neural networks (CNNs and DNNs).",
    "tag": "accel"
+  },
+  {
+   "title": "Memory and Information Processing in Neuromorphic Systems",
+   "year": 2015,
+   "cited_by": 1399,
+   "venue": "Proceedings of the IEEE",
+   "url": "https://doi.org/10.1109/jproc.2015.2444094",
+   "query": "processing-in-memory",
+   "authors": [
+    "Giacomo Indiveri",
+    "Shih‐Chii Liu"
+   ],
+   "abstract": "A striking difference between brain-inspired neuromorphic processors and current von Neumann processor architectures is the way in which memory and processing is organized. As information and communication technologies continue to address the need for increased computational power through the increase of cores within a digital processor, neuromorphic engineers and scientists can complement this need by building processor architectures where memory is distributed with the processing. In this paper, we present a survey of brain-inspired processor architectures that support models of cortical networks and deep neural networks. These architectures range from serial clocked implementations of multineuron systems to massively parallel asynchronous ones and from purely digital systems to mixed analog/digital systems which implement more biological-like models of neurons and synapses together…",
+   "excerpt": "A striking difference between brain-inspired neuromorphic processors and current von Neumann processor architectures is the way in which memory and processing is organized.",
+   "tag": "memory"
   },
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
@@ -983,16 +998,48 @@
    "tag": "arch"
   },
   {
-   "title": "A cortical–hippocampal–cortical loop of information processing during memory consolidation",
-   "year": 2016,
-   "cited_by": 438,
-   "venue": "Nature Neuroscience",
-   "url": "https://doi.org/10.1038/nn.4457",
+   "title": "In-Memory Big Data Management and Processing: A Survey",
+   "year": 2015,
+   "cited_by": 504,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "url": "https://doi.org/10.1109/tkde.2015.2427795",
    "query": "processing-in-memory",
    "authors": [
-    "Gideon Rothschild",
-    "Elad Eban",
-    "Loren M. Frank"
+    "Hao Zhang",
+    "Gang Chen",
+    "Beng Chin Ooi"
+   ],
+   "abstract": "Growing main memory capacity has fueled the development of in-memory big data management and processing. By eliminating disk I/O bottleneck, it is now possible to support interactive data analytics. However, in-memory systems are much more sensitive to other sources of overhead that do not matter in traditional I/O-bounded disk-based systems. Some issues such as fault-tolerance and consistency are also more challenging to handle in in-memory environment. We are witnessing a revolution in the design of database systems that exploits main memory as its data storage layer. Many of these researches have focused along several dimensions: modern CPU and memory hierarchy utilization, time/space efficiency, parallelism, and concurrency control. In this survey, we aim to provide a thorough review of a wide range of in-memory data management and processing proposals and systems, including both…",
+   "excerpt": "Growing main memory capacity has fueled the development of in-memory big data management and processing.",
+   "tag": "memory"
+  },
+  {
+   "title": "An organic electrochemical transistor for multi-modal sensing, memory and processing",
+   "year": 2023,
+   "cited_by": 474,
+   "venue": "Nature Electronics",
+   "url": "https://doi.org/10.1038/s41928-023-00950-y",
+   "query": "processing-in-memory",
+   "authors": [
+    "Shijie Wang",
+    "Xi Chen",
+    "Chao Zhao"
+   ],
+   "abstract": "By integrating sensing, memory and processing functionalities, biological nervous systems are energy and area efficient. Emulating such capabilities in artificial systems is, however, challenging and is limited by the device heterogeneity of sensing and processing cores. Here we report an organic electrochemical transistor capable of sensing, memory and processing. The device has a vertical traverse architecture and a crystalline–amorphous channel that can be selectively doped by ions to enable two reconfigurable modes: a volatile receptor and a non-volatile synapse. As a volatile receptor, the device is capable of multi-modal sensing and is responsive to stimuli such as ions and light. As a non-volatile synapse, it is capable of 10-bit analogue states, low switching stochasticity and good state retention. We also show that the homogeneous integration of the devices could provide…",
+   "excerpt": "By integrating sensing, memory and processing functionalities, biological nervous systems are energy and area efficient.",
+   "tag": "memory"
+  },
+  {
+   "title": "Processing data where it makes sense: Enabling in-memory computation",
+   "year": 2019,
+   "cited_by": 452,
+   "venue": "Microprocessors and Microsystems",
+   "url": "https://doi.org/10.1016/j.micpro.2019.01.009",
+   "query": "processing-in-memory",
+   "authors": [
+    "Onur Mutlu",
+    "Saugata Ghose",
+    "Juan Gómez-Luna"
    ],
    "abstract": "",
    "excerpt": "",
@@ -1095,6 +1142,21 @@
    "tag": "accel"
   },
   {
+   "title": "Ligra: a lightweight graph processing framework for shared memory",
+   "year": 2013,
+   "cited_by": 332,
+   "venue": "ACM SIGPLAN Notices",
+   "url": "https://doi.org/10.1145/2517327.2442530",
+   "query": "processing-in-memory",
+   "authors": [
+    "Julian Shun",
+    "Guy E. Blelloch"
+   ],
+   "abstract": "There has been significant recent interest in parallel frameworks for processing graphs due to their applicability in studying social networks, the Web graph, networks in biology, and unstructured meshes in scientific simulation. Due to the desire to process large graphs, these systems have emphasized the ability to run on distributed memory machines. Today, however, a single multicore server can support more than a terabyte of memory, which can fit graphs with tens or even hundreds of billions of edges. Furthermore, for graph algorithms, shared-memory multicores are generally significantly more efficient on a per core, per dollar, and per joule basis than distributed memory systems, and shared-memory algorithms tend to be simpler than their distributed counterparts. In this paper, we present a lightweight graph processing framework that is specific for shared-memory parallel/multicore…",
+   "excerpt": "There has been significant recent interest in parallel frameworks for processing graphs due to their applicability in studying social networks, the Web graph, networks in biology, and unstructured meshes in scientific…",
+   "tag": "memory"
+  },
+  {
    "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
    "year": 2020,
    "cited_by": 313,
@@ -1109,6 +1171,36 @@
    "abstract": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which is a promising way to tackle the failure of Moore’s law and Dennard scaling. Currently, as process nodes move forward, dramatically rising cost, design cycle, and complexity are driving industry to focus on the chiplets. Chiplets allows IC designers to merge dies fabricated at different process nodes and reuse them in different projects, which helps to reduce the cost during design and improve yield. In this review, we look back at the industry’s efforts over the past decade and summary the concepts and techniques associated with chiplets. In the end, a discussion and conclusion will be given to forecast the future of chiplets.",
    "excerpt": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which…",
    "tag": "package"
+  },
+  {
+   "title": "Cognitive Risk Factors for Specific Learning Disorder: Processing Speed, Temporal Processing, and Working Memory",
+   "year": 2014,
+   "cited_by": 312,
+   "venue": "Journal of Learning Disabilities",
+   "url": "https://doi.org/10.1177/0022219414547221",
+   "query": "processing-in-memory",
+   "authors": [
+    "Kristina Moll",
+    "Silke Melanie Göbel",
+    "Debbie Gooch"
+   ],
+   "abstract": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors might be shared between the disorders. Three domain-general cognitive abilities were investigated in children with RD and MD: processing speed, temporal processing, and working memory. Since attention problems frequently co-occur with learning disorders, the study examined whether these three factors, which are known to be associated with attention problems, account for the comorbidity between these disorders. The sample comprised 99 primary school children in four groups: children with RD, children with MD, children with both disorders (RD+MD), and typically developing children (TD controls). Measures of processing speed, temporal processing, and memory were analyzed in a…",
+   "excerpt": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors…",
+   "tag": "memory"
+  },
+  {
+   "title": "Parsing and Working Memory in Bilingual Sentence Processing",
+   "year": 2016,
+   "cited_by": 304,
+   "venue": "Bilingualism: Language and Cognition",
+   "url": "https://doi.org/10.1017/s1366728916000675",
+   "query": "processing-in-memory",
+   "authors": [
+    "Ian Cunnings"
+   ],
+   "abstract": "A growing body of research has investigated bilingual sentence processing. How to account for differences in native (L1) and non-native (L2) processing is controversial. Some explain L1/L2 differences in terms of different parsing mechanisms, and the hypothesis that L2 learners adopt ‘shallow’ parsing has received considerable attention. Others assume L1/L2 processing is similar, and explain L1/L2 differences in terms of capacity-based limitations being exceeded during L2 processing. More generally, the role that working memory plays in language acquisition and processing has garnered increasing interest. Based on research investigating L2 sentence processing, I claim that a primary source of L1/L2 differences lies in the ability to retrieve information constructed during sentence processing from memory. In contrast to describing L1/L2 differences in terms of shallow parsing or capacity…",
+   "excerpt": "A growing body of research has investigated bilingual sentence processing.",
+   "tag": "memory"
   },
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
@@ -1159,6 +1251,20 @@
    "tag": "memory"
   },
   {
+   "title": "A dual-subsystem model of the brain's default network: Self-referential processing, memory retrieval processes, and autobiographical memory retrieval",
+   "year": 2012,
+   "cited_by": 244,
+   "venue": "NeuroImage",
+   "url": "https://doi.org/10.1016/j.neuroimage.2012.03.025",
+   "query": "processing-in-memory",
+   "authors": [
+    "Hongkeun Kim"
+   ],
+   "abstract": "",
+   "excerpt": "",
+   "tag": "memory"
+  },
+  {
    "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
    "year": 2019,
    "cited_by": 244,
@@ -1175,9 +1281,25 @@
    "tag": "arch"
   },
   {
+   "title": "Colonnade: A Reconfigurable SRAM-Based Digital Bit-Serial Compute-In-Memory Macro for Processing Neural Networks",
+   "year": 2021,
+   "cited_by": 239,
+   "venue": "IEEE Journal of Solid-State Circuits",
+   "url": "https://doi.org/10.1109/jssc.2021.3061508",
+   "query": "processing-in-memory",
+   "authors": [
+    "Hyunjoon Kim",
+    "Taegeun Yoo",
+    "Tony Tae-Hyoung Kim"
+   ],
+   "abstract": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro. The digital CIM macro is designed for processing neural networks with reconfigurable 1-16 bit input and weight precisions based on bit-serial computing architecture and a novel all-digital bitcell structure. A column of bitcells forms a column MAC and used for computing a multiply-and-accumulate (MAC) operation. The column MACs placed in a row work as a single neuron and computes a dot-product, which is an essential building block of neural network accelerators. Several key features differentiate the proposed Colonnade architecture from the existing analog and digital implementations. First, its full-digital circuit implementation is free from process variation, noise susceptibility, and data-conversion overhead that are prevalent in prior analog CIM macros. A bitwise MAC operation in a bitcell…",
+   "excerpt": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro.",
+   "tag": "memory"
+  },
+  {
    "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
    "year": 2023,
-   "cited_by": 237,
+   "cited_by": 239,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2023.3246491",
    "query": "RISC-V",
@@ -1189,6 +1311,22 @@
    "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
    "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
    "tag": "arch"
+  },
+  {
+   "title": "Effects of noise and working memory capacity on memory processing of speech for hearing-aid users",
+   "year": 2013,
+   "cited_by": 235,
+   "venue": "International Journal of Audiology",
+   "url": "https://doi.org/10.3109/14992027.2013.776181",
+   "query": "processing-in-memory",
+   "authors": [
+    "Elaine Hoi Ning Ng",
+    "Mary Rudner",
+    "Thomas Lunner"
+   ],
+   "abstract": "OBJECTIVES: It has been shown that noise reduction algorithms can reduce the negative effects of noise on memory processing in persons with normal hearing. The objective of the present study was to investigate whether a similar effect can be obtained for persons with hearing impairment and whether such an effect is dependent on individual differences in working memory capacity. DESIGN: A sentence-final word identification and recall (SWIR) test was conducted in two noise backgrounds with and without noise reduction as well as in quiet. Working memory capacity was measured using a reading span (RS) test. STUDY SAMPLE: Twenty-six experienced hearing-aid users with moderate to moderately severe sensorineural hearing loss. RESULTS: Noise impaired recall performance. Competing speech disrupted memory performance more than speech-shaped noise. For late list items the disruptive effect of the…",
+   "excerpt": "OBJECTIVES: It has been shown that noise reduction algorithms can reduce the negative effects of noise on memory processing in persons with normal hearing.",
+   "tag": "memory"
   },
   {
    "title": "GRIM-Filter: Fast seed location filtering in DNA read mapping using processing-in-memory technologies",
@@ -1209,7 +1347,7 @@
   {
    "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
    "year": 2020,
-   "cited_by": 229,
+   "cited_by": 230,
    "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
    "url": "https://doi.org/10.46586/tches.v2020.i4.239-280",
    "query": "RISC-V",
@@ -1225,7 +1363,7 @@
   {
    "title": "A Reconfigurable Streaming Deep Convolutional Neural Network Accelerator for Internet of Things",
    "year": 2017,
-   "cited_by": 228,
+   "cited_by": 229,
    "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
    "url": "https://doi.org/10.1109/tcsi.2017.2735490",
    "query": "neural network accelerator",
@@ -1267,150 +1405,6 @@
    "abstract": "Deep Neural Networks (DNNs) are very popular because of their high performance in various cognitive tasks in Machine Learning (ML). Recent advancements in DNNs have brought levels beyond human accuracy in many tasks, but at the cost of high computational complexity. To enable efficient execution of DNN inference, more and more research works, therefore, are exploiting the inherent error resilience of DNNs and employing Approximate Computing (AC) principles to address the elevated energy demands of DNN accelerators. This article provides a comprehensive survey and analysis of hardware approximation techniques for DNN accelerators. First, we analyze the state of the art, and by identifying approximation families, we cluster the respective works with respect to the approximation type. Next, we analyze the complexity of the performed evaluations (with respect to the dataset and DNN size) to…",
    "excerpt": "Deep Neural Networks (DNNs) are very popular because of their high performance in various cognitive tasks in Machine Learning (ML).",
    "tag": "accel"
-  },
-  {
-   "title": "GraphH: A Processing-in-Memory Architecture for Large-Scale Graph Processing",
-   "year": 2018,
-   "cited_by": 202,
-   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
-   "url": "https://doi.org/10.1109/tcad.2018.2821565",
-   "query": "processing-in-memory",
-   "authors": [
-    "Guohao Dai",
-    "Tianhao Huang",
-    "Yuze Chi"
-   ],
-   "abstract": "Large-scale graph processing requires the high bandwidth of data access. However, as graph computing continues to scale, it becomes increasingly challenging to achieve a high bandwidth on generic computing architectures. The primary reasons include: the random access pattern causing local bandwidth degradation, the poor locality leading to unpredictable global data access, heavy conflicts on updating the same vertex, and unbalanced workloads across processing units. Processing-in-memory (PIM) has been explored as a promising solution to providing high bandwidth, yet open questions of graph processing on PIM devices remain in: 1) how to design hardware specializations and the interconnection scheme to fully utilize bandwidth of PIM devices and ensure locality and 2) how to allocate data and schedule processing flow to avoid conflicts and balance workloads. In this paper, we propose…",
-   "excerpt": "Large-scale graph processing requires the high bandwidth of data access.",
-   "tag": "memory"
-  },
-  {
-   "title": "LazyPIM: An Efficient Cache Coherence Mechanism for Processing-in-Memory",
-   "year": 2016,
-   "cited_by": 202,
-   "venue": "IEEE Computer Architecture Letters",
-   "url": "https://doi.org/10.1109/lca.2016.2577557",
-   "query": "processing-in-memory",
-   "authors": [
-    "Amirali Boroumand",
-    "Saugata Ghose",
-    "Minesh Patel"
-   ],
-   "abstract": "Processing-in-memory (PIM) architectures cannot use traditional approaches to cache coherence due to the high off-chip traffic consumed by coherence messages. We propose LazyPIM, a new hardware cache coherence mechanism designed specifically for PIM. LazyPIM uses a combination of speculative cache coherence and compressed coherence signatures to greatly reduce the overhead of keeping PIM coherent with the processor. We find that LazyPIM improves average performance across a range of PIM applications by 49.1 percent over the best prior approach, coming within 5.5 percent of an ideal PIM mechanism.",
-   "excerpt": "Processing-in-memory (PIM) architectures cannot use traditional approaches to cache coherence due to the high off-chip traffic consumed by coherence messages.",
-   "tag": "memory"
-  },
-  {
-   "title": "TeraPHY: A Chiplet Technology for Low-Power, High-Bandwidth In-Package Optical I/O",
-   "year": 2020,
-   "cited_by": 192,
-   "venue": "IEEE Micro",
-   "url": "https://doi.org/10.1109/mm.2020.2976067",
-   "query": "chiplet",
-   "authors": [
-    "Mark T. Wade",
-    "Erik F. Anderson",
-    "Shahab Ardalan"
-   ],
-   "abstract": "In this article, we present TeraPHY, a monolithic electronic-photonic chiplet technology for low power and low latency, multi-Tb/s chip-to-chip communications. Integration of the TeraPHY optical technology with open source advanced interconnect bus interface enables communication between chips at board, rack, and row level at the energy and latency cost of in-package interconnect. This enables the design of logically connected but physically separated large-scale and high-performance digital systems. The copackaging integration approach is demonstrated by integrating the TeraPHY die into the Intel Stratix10 FPGA multichip package.",
-   "excerpt": "In this article, we present TeraPHY, a monolithic electronic-photonic chiplet technology for low power and low latency, multi-Tb/s chip-to-chip communications.",
-   "tag": "package"
-  },
-  {
-   "title": "Using Dataflow to Optimize Energy Efficiency of Deep Neural Network Accelerators",
-   "year": 2017,
-   "cited_by": 173,
-   "venue": "IEEE Micro",
-   "url": "https://doi.org/10.1109/mm.2017.54",
-   "query": "neural network accelerator",
-   "authors": [
-    "Yu‐Hsin Chen",
-    "Joel S. Emer",
-    "Vivienne Sze"
-   ],
-   "abstract": "The authors demonstrate the key role dataflows play in the optimization of energy efficiency for deep neural network (DNN) accelerators. By introducing a systematic approach to analyze the problem and a new dataflow, called Row-Stationary, which is up to 2.5 times more energy efficient than existing dataflows in processing a state-of-the-art DNN, this work provides guidelines for future DNN accelerator designs.",
-   "excerpt": "The authors demonstrate the key role dataflows play in the optimization of energy efficiency for deep neural network (DNN) accelerators.",
-   "tag": "accel"
-  },
-  {
-   "title": "A RISC-V 32-bit microprocessor based on two-dimensional semiconductors",
-   "year": 2025,
-   "cited_by": 170,
-   "venue": "Nature",
-   "url": "https://doi.org/10.1038/s41586-025-08759-9",
-   "query": "RISC-V",
-   "authors": [
-    "Mingrui Ao",
-    "Xiucheng Zhou",
-    "Xinjie Kong"
-   ],
-   "abstract": "",
-   "excerpt": "",
-   "tag": "arch"
-  },
-  {
-   "title": "An Agile Approach to Building RISC-V Microprocessors",
-   "year": 2016,
-   "cited_by": 158,
-   "venue": "IEEE Micro",
-   "url": "https://doi.org/10.1109/mm.2016.11",
-   "query": "RISC-V",
-   "authors": [
-    "Yunsup Lee",
-    "Andrew S. Waterman",
-    "Henry M. Cook"
-   ],
-   "abstract": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures. However, even huge teams are struggling to complete large, complex designs on schedule using traditional rigid development flows. This article presents an agile hardware development methodology, which the authors adopted for 11 RISC-V microprocessor tape-outs on modern 28-nm and 45-nm CMOS processes in the past five years. The authors discuss how this approach enabled small teams to build energy-efficient, cost-effective, and industry-competitive high-performance microprocessors in a matter of months. Their agile methodology relies on rapid iterative improvement of fabricatable prototypes using hardware generators written in Chisel, a new hardware description language…",
-   "excerpt": "The final phase of CMOS technology scaling provides continued increases in already vast transistor counts, but only minimal improvements in energy efficiency, thus requiring innovation in circuits and architectures.",
-   "tag": "arch"
-  },
-  {
-   "title": "VPQC: A Domain-Specific Vector Processor for Post-Quantum Cryptography Based on RISC-V Architecture",
-   "year": 2020,
-   "cited_by": 154,
-   "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
-   "url": "https://doi.org/10.1109/tcsi.2020.2983185",
-   "query": "RISC-V",
-   "authors": [
-    "Guozhu Xin",
-    "Jun Shu Han",
-    "Tianyu Yin"
-   ],
-   "abstract": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers. Lattice-based cryptography (LBC) is one of the most promising types of schemes in all post-quantum cryptography (PQC) due to its security and efficiency. To meet the requirements of high-throughput and diverse application scenarios of 5G, we investigate the vectorization of kernel algorithms of several LBC candidates and thus present a domain-specific vector processor, VPQC, leveraging the extensible RISC-V architecture. To support the parallel computation of number theoretic transform (NTT) of different dimensions (from 64 to 2048), a vector NTT unit is implemented in VPQC. Besides, a vector sampler executing both uniform sampling and binomial sampling is also employed. Evaluated under TSMC 28nm…",
-   "excerpt": "In the 5G era, massive devices need to be securely connected to the edge of communication networks, while emerging quantum computers can easily crack the traditional public-key ciphers.",
-   "tag": "arch"
-  },
-  {
-   "title": "A scalable processing-in-memory accelerator for parallel graph processing",
-   "year": 2015,
-   "cited_by": 151,
-   "venue": "ACM SIGARCH Computer Architecture News",
-   "url": "https://doi.org/10.1145/2872887.2750386",
-   "query": "processing-in-memory",
-   "authors": [
-    "Junwhan Ahn",
-    "Sungpack Hong",
-    "Sungjoo Yoo"
-   ],
-   "abstract": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important. In particular, large-scale graph processing is gaining attention due to its broad applicability from social science to machine learning. However, scalable hardware design that can efficiently process large graphs in main memory is still an open problem. Ideally, cost-effective and scalable graph processing systems can be realized by building a system whose performance increases proportionally with the sizes of graphs that can be stored in the system, which is extremely challenging in conventional systems due to severe memory bandwidth limitations. In this work, we argue that the conventional concept of processing-in-memory (PIM) can be a viable solution to achieve such an objective. The key modern enabler for PIM is the recent…",
-   "excerpt": "The explosion of digital data and the ever-growing need for fast data analysis have made in-memory big-data processing in computer systems increasingly important.",
-   "tag": "memory"
-  },
-  {
-   "title": "High-performance, power-efficient three-dimensional system-in-package designs with universal chiplet interconnect express",
-   "year": 2024,
-   "cited_by": 147,
-   "venue": "Nature Electronics",
-   "url": "https://doi.org/10.1038/s41928-024-01126-y",
-   "query": "chiplet",
-   "authors": [
-    "Debendra Das Sharma",
-    "Gerald Pasdast",
-    "Sathya Tiagaraj"
-   ],
-   "abstract": "Universal chiplet interconnect express (UCIe) is an open industry standard interconnect for a chiplet ecosystem in which chiplets from multiple suppliers can be packaged together. The UCIe 1.0 specification defines interoperability using standard and advanced packaging technologies with planar interconnects. Here we examine the development of UCIe as the bump interconnect pitches reduce with advances in packaging technologies for three-dimensional integration of chiplets. We report a die-to-die solution for the continuum of package bump pitches down to 1 µm, providing circuit architecture details and performance results. Our analysis suggests that—contrary to trends seen in traditional signalling interfaces—the most power-efficient performance for these architectures can be achieved by reducing the frequency as the bump pitch goes down. Our architectural approach provides power,…",
-   "excerpt": "Universal chiplet interconnect express (UCIe) is an open industry standard interconnect for a chiplet ecosystem in which chiplets from multiple suppliers can be packaged together.",
-   "tag": "package"
   }
  ],
  "news": [

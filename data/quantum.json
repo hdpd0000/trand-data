@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-27T00:17:36+00:00",
+ "updated": "2026-12-28T00:30:04+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -52,6 +52,28 @@
    "tag": "qec"
   },
   {
+   "id": "2612.40740",
+   "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+   "url": "https://arxiv.org/abs/2612.40740",
+   "authors": [
+    "Marco Venere",
+    "M. Subhi Abo Rdan",
+    "Adrian Liu"
+   ],
+   "n_authors": 12,
+   "published": "2026-12-24",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 4,
+   "abstract": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. While literature mostly focused on memory experiments and fixed circuits, whose sequence of instructions is static and known in advance, decoding dynamic circuits in real time introduces novel challenges. Here, we develop methods for this dynamic decoding problem, focusing on fast transversal architectures. These architectures require only a constant number of syndrome extraction rounds per logical gate, significantly improving the logical clock speed, but introduce correlations across logical qubits…",
+   "excerpt": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements.",
+   "cited_by": 1,
+   "venue": "arXiv",
+   "score": 8.69,
+   "tag": "qec"
+  },
+  {
    "id": "2612.35071",
    "title": "Theseus: An end-to-end architecture for continuously operating fault-tolerant neutral-atom quantum memory",
    "url": "https://arxiv.org/abs/2612.35071",
@@ -74,28 +96,6 @@
    "tag": "qec"
   },
   {
-   "id": "2612.40740",
-   "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
-   "url": "https://arxiv.org/abs/2612.40740",
-   "authors": [
-    "Marco Venere",
-    "M. Subhi Abo Rdan",
-    "Adrian Liu"
-   ],
-   "n_authors": 12,
-   "published": "2026-12-24",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 4,
-   "abstract": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. While literature mostly focused on memory experiments and fixed circuits, whose sequence of instructions is static and known in advance, decoding dynamic circuits in real time introduces novel challenges. Here, we develop methods for this dynamic decoding problem, focusing on fast transversal architectures. These architectures require only a constant number of syndrome extraction rounds per logical gate, significantly improving the logical clock speed, but introduce correlations across logical qubits…",
-   "excerpt": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 8.0,
-   "tag": "qec"
-  },
-  {
    "id": "2612.33981",
    "title": "A code-agnostic streaming AI decoder for real-time quantum error correction",
    "url": "https://arxiv.org/abs/2612.33981",
@@ -112,9 +112,9 @@
    "kw_hits": 4,
    "abstract": "Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To address these limitations, we introduce the Generalized Sparse Mamba Decoder (GSMD), a neural decoder for real-time streaming across diverse codes. It processes sparse sequences of detection events in linear time, avoiding the quadratic cost of full self-attention. We train its selective state-space models using the circuit's detector error model to capture memory-experiment event correlations. In simulations of 120 syndrome extraction rounds under SI1000 circuit-level noise, the same architecture decodes surface, color, and bivariate bicycle codes at $3.9$ to $18.3~μ\\mathrm{s}$ per round on one NVIDIA GB200 GPU, faster than all matched GPU…",
    "excerpt": "Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation.",
-   "cited_by": 0,
+   "cited_by": 1,
    "venue": "arXiv",
-   "score": 8.0,
+   "score": 8.69,
    "tag": "qec"
   },
   {
@@ -473,6 +473,28 @@
    "tag": "qec"
   },
   {
+   "id": "2612.30075",
+   "title": "Upper Quantum Turán Numbers",
+   "url": "https://arxiv.org/abs/2612.30075",
+   "authors": [
+    "Abdulrahman Sahmoud"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-18",
+   "categories": [
+    "math.OA",
+    "math.CO",
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible. A quantum $k$-clique of an operator system $V\\subseteq M_n(\\mathbb{C})$ is a rank-$k$ projection $P$ with $PVP=PM_n(\\mathbb{C})P$. Weaver defined the upper quantum Turán number $T^{\\uparrow}(n,k)$, the largest dimension of an operator system in $M_n(\\mathbb{C})$ with no quantum $(k+1)$-clique, and showed $2(k-1)n-(k-1)^2+3 \\le T^{\\uparrow}(n,k) < 16(k+1)^8 n$. Our main result computes $T^{\\uparrow}(n,k)$ exactly in every nontrivial case: $T^{\\uparrow}(n,k)=2(k-1)n-(k-1)^2+3$ for all $n\\ge 3$ and $1\\le k\\le n-2$. Together with the case $k=n-1$, this shows that Weaver's lower bound is attained for every $1\\le k\\le n-1$. Passing to the Hermitian part $W$ of $V^{\\perp}$, the absence of a quantum $(n-q)$-clique becomes…",
+   "excerpt": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible.",
+   "cited_by": 3,
+   "venue": "arXiv",
+   "score": 3.39,
+   "tag": null
+  },
+  {
    "id": "2612.31347",
    "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
    "url": "https://arxiv.org/abs/2612.31347",
@@ -494,28 +516,6 @@
    "venue": "arXiv",
    "score": 3.1,
    "tag": "hardware"
-  },
-  {
-   "id": "2612.30075",
-   "title": "Upper Quantum Turán Numbers",
-   "url": "https://arxiv.org/abs/2612.30075",
-   "authors": [
-    "Abdulrahman Sahmoud"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-18",
-   "categories": [
-    "math.OA",
-    "math.CO",
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible. A quantum $k$-clique of an operator system $V\\subseteq M_n(\\mathbb{C})$ is a rank-$k$ projection $P$ with $PVP=PM_n(\\mathbb{C})P$. Weaver defined the upper quantum Turán number $T^{\\uparrow}(n,k)$, the largest dimension of an operator system in $M_n(\\mathbb{C})$ with no quantum $(k+1)$-clique, and showed $2(k-1)n-(k-1)^2+3 \\le T^{\\uparrow}(n,k) < 16(k+1)^8 n$. Our main result computes $T^{\\uparrow}(n,k)$ exactly in every nontrivial case: $T^{\\uparrow}(n,k)=2(k-1)n-(k-1)^2+3$ for all $n\\ge 3$ and $1\\le k\\le n-2$. Together with the case $k=n-1$, this shows that Weaver's lower bound is attained for every $1\\le k\\le n-1$. Passing to the Hermitian part $W$ of $V^{\\perp}$, the absence of a quantum $(n-q)$-clique becomes…",
-   "excerpt": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible.",
-   "cited_by": 2,
-   "venue": "arXiv",
-   "score": 3.1,
-   "tag": null
   },
   {
    "id": "2612.37065",
@@ -916,7 +916,7 @@
   {
    "title": "Surface codes: Towards practical large-scale quantum computation",
    "year": 2012,
-   "cited_by": 4698,
+   "cited_by": 4705,
    "venue": "Physical Review A",
    "url": "https://doi.org/10.1103/physreva.86.032324",
    "query": "surface code",
@@ -932,7 +932,7 @@
   {
    "title": "Quantum error correction below the surface code threshold",
    "year": 2024,
-   "cited_by": 2556,
+   "cited_by": 2562,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-024-08449-y",
    "query": "quantum error correction",
@@ -948,7 +948,7 @@
   {
    "title": "Quantum error correction for quantum memories",
    "year": 2015,
-   "cited_by": 2350,
+   "cited_by": 2353,
    "venue": "Reviews of Modern Physics",
    "url": "https://doi.org/10.1103/revmodphys.87.307",
    "query": "quantum error correction",
@@ -962,7 +962,7 @@
   {
    "title": "Superconducting quantum circuits at the surface code threshold for fault tolerance",
    "year": 2014,
-   "cited_by": 2245,
+   "cited_by": 2246,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/nature13171",
    "query": "surface code",
@@ -978,7 +978,7 @@
   {
    "title": "Suppressing quantum errors by scaling a surface code logical qubit",
    "year": 2023,
-   "cited_by": 2110,
+   "cited_by": 2113,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-022-05434-1",
    "query": "surface code",
@@ -994,7 +994,7 @@
   {
    "title": "Bulk locality and quantum error correction in AdS/CFT",
    "year": 2015,
-   "cited_by": 1389,
+   "cited_by": 1390,
    "venue": "Journal of High Energy Physics",
    "url": "https://doi.org/10.1007/jhep04(2015)163",
    "query": "quantum error correction",
@@ -1026,7 +1026,7 @@
   {
    "title": "Realizing repeated quantum error correction in a distance-three surface code",
    "year": 2022,
-   "cited_by": 1144,
+   "cited_by": 1146,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-022-04566-8",
    "query": "quantum error correction",
@@ -1058,7 +1058,7 @@
   {
    "title": "A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery",
    "year": 2019,
-   "cited_by": 1053,
+   "cited_by": 1054,
    "venue": "Quantum",
    "url": "https://doi.org/10.22331/q-2019-03-05-128",
    "query": "surface code",
@@ -1072,7 +1072,7 @@
   {
    "title": "Real-time quantum error correction beyond break-even",
    "year": 2023,
-   "cited_by": 794,
+   "cited_by": 795,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-023-05782-6",
    "query": "quantum error correction",
@@ -1088,7 +1088,7 @@
   {
    "title": "Realization of three-qubit quantum error correction with superconducting circuits",
    "year": 2012,
-   "cited_by": 749,
+   "cited_by": 750,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/nature10786",
    "query": "quantum error correction",
@@ -1151,7 +1151,7 @@
   {
    "title": "Quantum error correction: an introductory guide",
    "year": 2019,
-   "cited_by": 678,
+   "cited_by": 679,
    "venue": "Contemporary Physics",
    "url": "https://doi.org/10.1080/00107514.2019.1667078",
    "query": "quantum error correction",
@@ -1241,7 +1241,7 @@
   {
    "title": "The XZZX surface code",
    "year": 2021,
-   "cited_by": 490,
+   "cited_by": 491,
    "venue": "Nature Communications",
    "url": "https://doi.org/10.1038/s41467-021-22274-1",
    "query": "surface code",
