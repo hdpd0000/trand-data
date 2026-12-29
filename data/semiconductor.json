@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-28T00:30:04+00:00",
+ "updated": "2026-12-29T03:24:11+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -29,6 +29,52 @@
   }
  ],
  "papers_new": [
+  {
+   "id": "2612.42243",
+   "title": "ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs",
+   "url": "https://arxiv.org/abs/2612.42243",
+   "authors": [
+    "Zukang Xu",
+    "Xing Hu",
+    "Jiangyong Yu"
+   ],
+   "n_authors": 8,
+   "published": "2026-12-25",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 4,
+   "abstract": "Hybrid Gated Delta Network (GDN) and Mixture-of-Experts (MoE) models pose three challenges for speculative decoding on edge accelerators. Large block-diffusion draft models exceed on-chip compute-in-memory (CIM) capacity, concurrent expert requests contend for near-memory processing (NMP) banks, and partial acceptance requires committing a prefix of recurrent state updates. We present ResiSpec-CIM, which pins draft entry projections in SRAM-CIM and executes the remaining draft layers in place across 16 hybrid-bonded DRAM-NMP channels. Co-activation-aware expert placement, selective replication and two-way spill reduce peak bank queue depth by 20.6-22.2%. An on-die controller selects verification width in three cycles. A 64-slice, 1,024-lane engine commits accepted GDN updates in groups of up to eight while the next draft runs, reducing mean exposed stall from 27.855 to 0.697…",
+   "excerpt": "Hybrid Gated Delta Network (GDN) and Mixture-of-Experts (MoE) models pose three challenges for speculative decoding on edge accelerators.",
+   "cited_by": null,
+   "venue": null,
+   "score": 8.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.41597",
+   "title": "RAN/Edge-AI Shared Silicon: PHY Co-Design for the 6G O-RAN AAL",
+   "url": "https://arxiv.org/abs/2612.41597",
+   "authors": [
+    "Hao Xu",
+    "Raymond Knopp",
+    "Luhan Wang"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-24",
+   "categories": [
+    "cs.NI",
+    "cs.AR",
+    "eess.SP"
+   ],
+   "kw_hits": 3,
+   "abstract": "Sharing base-station silicon between radio processing and edge inference requires more than fast kernels. Accelerator completion, resource availability and decision validity impose distinct timing constraints. We study the information an acceleration interface should provide when a receiver lends a core to an inference task. Our analysis combines measurements across five receiver partitions on three testbeds with processor simulations. After decoder offload, the host spent almost as long preparing the input as it did waiting for the decoder. We ran two RISC-V implementations of the OpenAirInterface decoder on separate SpacemiT K3 boards. On both boards, changing the decoding schedule and memory layout reversed the ranking of the two core types. The receiver sustained one verified output per slot in a 40-megahertz replay at a mean input power of 14.86 watts. In a separate 20-megahertz…",
+   "excerpt": "Sharing base-station silicon between radio processing and edge inference requires more than fast kernels.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "accel"
+  },
   {
    "id": "2612.40521",
    "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
@@ -167,28 +213,6 @@
    "tag": "arch"
   },
   {
-   "id": "2612.17516",
-   "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
-   "url": "https://arxiv.org/abs/2612.17516",
-   "authors": [
-    "Bipin Thapa Magar",
-    "Ishan Thakkar",
-    "Sudeep Pasricha"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-10",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 3,
-   "abstract": "Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance. However, their repetitive, sequential operations limit the computational and memory efficiency achievable with GPUs and TPUs. We propose M3D-FLOW, a novel monolithic 3D-stackable (M3D) DRAM-based processing-near-memory (PNM) architecture that eliminates memory bottlenecks using a Cu-Cu hybrid-bonded logic die integrated with an M3D DRAM die. The M3D DRAM provides dense bank integration and a tiered organization with variable access latencies that M3D-FLOW exploits for the efficient processing of different NF workloads. To maximize compute density while minimizing area, energy, and thermal overhead, M3D-FLOW employs hybrid binary--stochastic floating-point multipliers, performing mantissa multiplication in the stochastic domain and exponent operations…",
-   "excerpt": "Normalizing Flows (NFs) have shown strong results in generative modeling, recently reaching state-of-the-art image generation performance.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
-   "tag": "memory"
-  },
-  {
    "id": "2612.18788",
    "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
    "url": "https://arxiv.org/abs/2612.18788",
@@ -209,6 +233,73 @@
    "cited_by": 1,
    "venue": "arXiv",
    "score": 4.69,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.42346",
+   "title": "HuffEdge: A Resource-Efficient FPGA Accelerator for Memory-Bound LLM Inference via Entropy-Aware Quantization and Huffman Coding",
+   "url": "https://arxiv.org/abs/2612.42346",
+   "authors": [
+    "Ehsan Shaafi",
+    "AmirMahdi Zeighami",
+    "Hossein Moghim"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-25",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "The growing size of large language models creates big demands on memory bandwidth and data transfer, which makes it challenging to infer them on edge and embedded platforms with limited memory bandwidth, such as FPGAs. During the inference phase, LLMs need to load entire model weights over and over. Thus, data reuse is low, and the memory bandwidth is the main bottleneck. Low-bit quantization helps, but fixed-length quantization does not take redundancy into account, which leads to inefficient model compression leading. In this paper, we introduce Huff-Edge LLM, a hardware-software co-design framework using entropy-aware quantization and Huffman coding to accelerate LLMs on edge and embedded FPGAs. On the algorithm side, an entropy-regularized quantization scheme is proposed that reduces both the quantization error and the expected number of bits needed to encode the weights. Accuracy…",
+   "excerpt": "The growing size of large language models creates big demands on memory bandwidth and data transfer, which makes it challenging to infer them on edge and embedded platforms with limited memory bandwidth, such as FPGAs.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
+   "id": "2612.41766",
+   "title": "Reconfigurable Keccak Implementation in 65nm for Post-Quantum Applications",
+   "url": "https://arxiv.org/abs/2612.41766",
+   "authors": [
+    "Vishnu Padmakumar",
+    "Abhinava De",
+    "Debayan Das"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-25",
+   "categories": [
+    "cs.AR",
+    "cs.CR"
+   ],
+   "kw_hits": 2,
+   "abstract": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for resource-constrained edge platforms. Cryptographic hashing, particularly SHA-3 and SHAKE, based on the Keccak-f[1600] permutation, is a key component of most PQC schemes and contributes significantly to area, power consumption, and execution cycles. To address this bottleneck, we propose a high-performance and resource-efficient ASIC hash accelerator with integrated padding logic and input/output alignment units. In particular, this work presents the first ASIC-oriented PQC-aware reconfigurable Keccak architecture with integrated padding and efficient multi-squeeze state reuse, tailored for post-quantum workloads. A configurable multi-core Keccak-f permutation architecture is employed…",
+   "excerpt": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
+  },
+  {
+   "id": "2612.41744",
+   "title": "Cross-Channel Resource Sharing for Diffusion LLM Inference on GPU-PNM Systems",
+   "url": "https://arxiv.org/abs/2612.41744",
+   "authors": [
+    "Tenghao Zhao",
+    "Linye Wei",
+    "Weikai Xu"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-25",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Diffusion large language models (dLLMs) process varying numbers of tokens across denoising steps and requests, shifting batched GEMM and per-request attention between compute- and memory-intensive regimes. This creates an opportunity to exploit the GPU's substantial compute capacity and the high internal memory bandwidth of processing-near-memory (PNM). However, conventional PNM binds compute to memory banks or channels. Prior systems therefore either separate GPU access and PNM computation by channel or use data replication or additional memory-access paths, making adaptation across steps and user requests difficult or costly. To address these challenges, we present Resource-Decoupled Operator-Aware Dataflow (ROAD), a channel-granular framework for dLLM inference on a platform with a GPU and hybrid-bonded PNM. ROAD keeps weight and KV-cache partitions in their assigned channels, while…",
+   "excerpt": "Diffusion large language models (dLLMs) process varying numbers of tokens across denoising steps and requests, shifting batched GEMM and per-request attention between compute- and memory-intensive regimes.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
    "tag": "accel"
   },
   {
@@ -839,98 +930,6 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": null
-  },
-  {
-   "id": "2612.18764",
-   "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
-   "url": "https://arxiv.org/abs/2612.18764",
-   "authors": [
-    "Yanbo Li"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-11",
-   "categories": [
-    "cs.SD",
-    "cs.AR",
-    "eess.AS"
-   ],
-   "kw_hits": 2,
-   "abstract": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cortex-M33 QEMU emulation. We combine causal eight-frame block-max binary Kullback-Leibler distillation with negative clamping (12.5->100 Hz, 40K multiscale temporal convolution), a bitmasked ring with ARMv8-M INT8 SIMD packing state into SRAM (weights in XIP Flash), and state-gated raw-mic routing isolating standby KWS from nonlinear echo cancellation, bounded gain control, and full per-turn state…",
-   "excerpt": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.18439",
-   "title": "The Simplex Potts Machine for Combinatorial Optimization",
-   "url": "https://arxiv.org/abs/2612.18439",
-   "authors": [
-    "Robbe De Prins",
-    "Siebe Arnout",
-    "Karim Khalil"
-   ],
-   "n_authors": 6,
-   "published": "2026-12-11",
-   "categories": [
-    "cs.ET",
-    "cond-mat.dis-nn",
-    "cond-mat.stat-mech",
-    "physics.app-ph"
-   ],
-   "kw_hits": 2,
-   "abstract": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges. Ising machines (IMs) are promising hardware accelerators for CO, but they rely on binary decision variables. In contrast, many complex CO problems are naturally expressed with variables that take on $k>2$ categorical states. Typical examples are scheduling, resource allocation, and the traveling salesperson problem. This mismatch motivated the introduction of Potts machines (PMs) as multi-state extensions of IMs. Yet, our earlier study showed that existing analog PMs underperform IMs, even for multi-state CO problems. Here we show that the cause lies in how these machines represent the $k$ states, making some state transitions easier than others. We introduce the simplex Potts machine (SPM), which removes this bias through a symmetric state geometry and discretized variable interactions.…",
-   "excerpt": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": null
-  },
-  {
-   "id": "2612.17629",
-   "title": "Monolithic Graph Optimization and Co-Design for FPGA Vision Inference",
-   "url": "https://arxiv.org/abs/2612.17629",
-   "authors": [
-    "Uygar Ege Kocakir",
-    "H. Fatih Ugurdag"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-10",
-   "categories": [
-    "cs.AR",
-    "cs.CV",
-    "cs.PF"
-   ],
-   "kw_hits": 2,
-   "abstract": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host runtime. An end-to-end measurement combines these sources, so the loss is easily attributed to the wrong one. This paper describes a measurement-driven methodology that isolates the three sources in a fixed order. It first replaces unsupported activations, such as SiLU, with hardware-compatible alternatives and rewrites dynamic channel splits, such as the chunk operation of the C2f block, into function-preserving static branches. It then verifies that the exported network computes the trained function before quantization error is assessed, and finally evaluates host-side bottlenecks through staged runtime measurements. The use case is YOLOv8m on an FPGA-based deep-learning…",
-   "excerpt": "Fixed-instruction-set neural accelerators execute only the operators that their compilers support, and a loss of accuracy or speed after deployment can originate in the network graph, in its numerics, or in the host…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.32117",
-   "title": "Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs",
-   "url": "https://arxiv.org/abs/2612.32117",
-   "authors": [
-    "Hailong Zou",
-    "Taohong Han",
-    "Maoliang Li"
-   ],
-   "n_authors": 8,
-   "published": "2026-12-19",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 1,
-   "abstract": "Looped language models (LoopLMs) are particularly attractive for memory-constrained smartphones, as they improve reasoning capabilities by increasing computational depth without increasing parameter storage. However, sequential dependencies between loops prolong token generation. Self-speculative decoding (SSD) alleviates this limitation by batching early-loop drafting with later-loop verification. On mobile SoCs, however, the increased execution cost per step can outweigh the benefits of fewer decoding steps. We find that speculative tokens incur non-uniform NPU execution costs, dynamic batch shapes and branches inflate memory consumption, and per-loop key--value (KV) accesses intensify memory bandwidth pressure. We present Loop.xpu, a heterogeneous inference runtime that adapts speculation to hardware costs and verification feedback, shares memory across execution plans and…",
-   "excerpt": "Looped language models (LoopLMs) are particularly attractive for memory-constrained smartphones, as they improve reasoning capabilities by increasing computational depth without increasing parameter storage.",
-   "cited_by": 1,
-   "venue": "arXiv",
-   "score": 2.69,
-   "tag": "accel"
   }
  ],
  "papers_classic": [
@@ -953,7 +952,7 @@
   {
    "title": "Memory and Information Processing in Neuromorphic Systems",
    "year": 2015,
-   "cited_by": 1399,
+   "cited_by": 1402,
    "venue": "Proceedings of the IEEE",
    "url": "https://doi.org/10.1109/jproc.2015.2444094",
    "query": "processing-in-memory",
@@ -1080,7 +1079,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 422,
+   "cited_by": 423,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1157,6 +1156,22 @@
    "tag": "memory"
   },
   {
+   "title": "Cognitive Risk Factors for Specific Learning Disorder: Processing Speed, Temporal Processing, and Working Memory",
+   "year": 2014,
+   "cited_by": 313,
+   "venue": "Journal of Learning Disabilities",
+   "url": "https://doi.org/10.1177/0022219414547221",
+   "query": "processing-in-memory",
+   "authors": [
+    "Kristina Moll",
+    "Silke Melanie Göbel",
+    "Debbie Gooch"
+   ],
+   "abstract": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors might be shared between the disorders. Three domain-general cognitive abilities were investigated in children with RD and MD: processing speed, temporal processing, and working memory. Since attention problems frequently co-occur with learning disorders, the study examined whether these three factors, which are known to be associated with attention problems, account for the comorbidity between these disorders. The sample comprised 99 primary school children in four groups: children with RD, children with MD, children with both disorders (RD+MD), and typically developing children (TD controls). Measures of processing speed, temporal processing, and memory were analyzed in a…",
+   "excerpt": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors…",
+   "tag": "memory"
+  },
+  {
    "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
    "year": 2020,
    "cited_by": 313,
@@ -1171,22 +1186,6 @@
    "abstract": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which is a promising way to tackle the failure of Moore’s law and Dennard scaling. Currently, as process nodes move forward, dramatically rising cost, design cycle, and complexity are driving industry to focus on the chiplets. Chiplets allows IC designers to merge dies fabricated at different process nodes and reuse them in different projects, which helps to reduce the cost during design and improve yield. In this review, we look back at the industry’s efforts over the past decade and summary the concepts and techniques associated with chiplets. In the end, a discussion and conclusion will be given to forecast the future of chiplets.",
    "excerpt": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which…",
    "tag": "package"
-  },
-  {
-   "title": "Cognitive Risk Factors for Specific Learning Disorder: Processing Speed, Temporal Processing, and Working Memory",
-   "year": 2014,
-   "cited_by": 312,
-   "venue": "Journal of Learning Disabilities",
-   "url": "https://doi.org/10.1177/0022219414547221",
-   "query": "processing-in-memory",
-   "authors": [
-    "Kristina Moll",
-    "Silke Melanie Göbel",
-    "Debbie Gooch"
-   ],
-   "abstract": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors might be shared between the disorders. Three domain-general cognitive abilities were investigated in children with RD and MD: processing speed, temporal processing, and working memory. Since attention problems frequently co-occur with learning disorders, the study examined whether these three factors, which are known to be associated with attention problems, account for the comorbidity between these disorders. The sample comprised 99 primary school children in four groups: children with RD, children with MD, children with both disorders (RD+MD), and typically developing children (TD controls). Measures of processing speed, temporal processing, and memory were analyzed in a…",
-   "excerpt": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors…",
-   "tag": "memory"
   },
   {
    "title": "Parsing and Working Memory in Bilingual Sentence Processing",
@@ -1205,7 +1204,7 @@
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
    "year": 2022,
-   "cited_by": 288,
+   "cited_by": 289,
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
    "query": "chiplet",
@@ -1379,7 +1378,7 @@
   {
    "title": "A Survey of ReRAM-Based Architectures for Processing-In-Memory and Neural Networks",
    "year": 2018,
-   "cited_by": 226,
+   "cited_by": 227,
    "venue": "Machine Learning and Knowledge Extraction",
    "url": "https://doi.org/10.3390/make1010005",
    "query": "processing-in-memory",
@@ -1408,6 +1407,87 @@
   }
  ],
  "news": [
+  {
+   "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+   "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T22:41:38+00:00",
+   "desc": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled... » read more",
+   "excerpt": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue…",
+   "tag": "process"
+  },
+  {
+   "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+   "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T22:32:18+00:00",
+   "desc": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more",
+   "excerpt": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.",
+   "tag": "accel"
+  },
+  {
+   "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+   "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T22:22:59+00:00",
+   "desc": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions.... » read more",
+   "excerpt": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research.",
+   "tag": "package"
+  },
+  {
+   "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+   "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T22:16:42+00:00",
+   "desc": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this... » read more",
+   "excerpt": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).",
+   "tag": "arch"
+  },
+  {
+   "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+   "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T22:08:54+00:00",
+   "desc": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... » read more",
+   "excerpt": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta.",
+   "tag": "memory"
+  },
+  {
+   "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+   "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T21:56:34+00:00",
+   "desc": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification. Language models... » read more",
+   "excerpt": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC).",
+   "tag": null
+  },
+  {
+   "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+   "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-28T21:46:35+00:00",
+   "desc": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more",
+   "excerpt": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+   "tag": "memory"
+  },
+  {
+   "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+   "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+   "source": "EE Times",
+   "published": "2026-12-28T16:00:00+00:00",
+   "desc": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+   "excerpt": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+   "tag": "process"
+  },
+  {
+   "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+   "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+   "source": "EE Times",
+   "published": "2026-12-28T09:15:42+00:00",
+   "desc": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
+   "excerpt": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
+   "tag": "industry"
+  },
   {
    "title": "What Do You Want to Build This Holiday?",
    "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
@@ -1508,15 +1588,6 @@
    "tag": null
   },
   {
-   "title": "Blog Review: Dec. 23",
-   "url": "https://semiengineering.com/blog-review-dec-23-2/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-23T08:01:00+00:00",
-   "desc": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.",
-   "excerpt": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.",
-   "tag": null
-  },
-  {
    "title": "Four Giants and a Wedding",
    "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
    "source": "EE Times",
@@ -1544,24 +1615,6 @@
    "tag": null
   },
   {
-   "title": "Solving Supply Chain Challenges",
-   "url": "https://www.eetimes.com/solving-supply-chain-challenges/",
-   "source": "EE Times",
-   "published": "2026-12-22T19:52:24+00:00",
-   "desc": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity.",
-   "excerpt": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity.",
-   "tag": "industry"
-  },
-  {
-   "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
-   "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-   "source": "EE Times",
-   "published": "2026-12-22T19:41:22+00:00",
-   "desc": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.",
-   "excerpt": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.",
-   "tag": null
-  },
-  {
    "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
    "url": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
    "source": "The Next Platform",
@@ -1569,60 +1622,6 @@
    "desc": "PARTNER CONTENT: A new center of gravity",
    "excerpt": "PARTNER CONTENT: A new center of gravity",
    "tag": "memory"
-  },
-  {
-   "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-   "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:08:11+00:00",
-   "desc": "Replace rule tables for better wafer uniformity.",
-   "excerpt": "Replace rule tables for better wafer uniformity.",
-   "tag": "process"
-  },
-  {
-   "title": "2026 In Review: Faster Design, Harder To Trust",
-   "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:05:24+00:00",
-   "desc": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security.",
-   "excerpt": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security.",
-   "tag": null
-  },
-  {
-   "title": "A Link Is Not Architecture",
-   "url": "https://semiengineering.com/a-link-is-not-architecture/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:05:01+00:00",
-   "desc": "Why multi-die systems need more than die-to-die connectivity.",
-   "excerpt": "Why multi-die systems need more than die-to-die connectivity.",
-   "tag": null
-  },
-  {
-   "title": "Can AI Capture Chip Design Expertise?",
-   "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:03:10+00:00",
-   "desc": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts?",
-   "excerpt": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts?",
-   "tag": null
-  },
-  {
-   "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-   "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:02:23+00:00",
-   "desc": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements.",
-   "excerpt": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements.",
-   "tag": "package"
-  },
-  {
-   "title": "Designing Quieter Ships With Acoustic Simulation Software",
-   "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-22T08:01:14+00:00",
-   "desc": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential.",
-   "excerpt": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential.",
-   "tag": null
   },
   {
    "title": "As Goes The HBM Market, So Goes The AI Market",
@@ -1668,15 +1667,6 @@
    "desc": "",
    "excerpt": "",
    "tag": "industry"
-  },
-  {
-   "title": "To Infinity And Beyond With AI Server Spending!",
-   "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
-   "source": "The Next Platform",
-   "published": "2026-12-15T01:46:27+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": null
   }
  ],
  "score_rule": "score = 2*keyword_hits(title+abstract) + ln(1+citations); source: arXiv API, OpenAlex"

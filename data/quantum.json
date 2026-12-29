@@ -1,7 +1,7 @@
 {
  "field": "quantum",
  "label": "양자",
- "updated": "2026-12-28T00:30:04+00:00",
+ "updated": "2026-12-29T03:24:11+00:00",
  "subfields": [
   {
    "id": "qec",
@@ -29,28 +29,6 @@
   }
  ],
  "papers_new": [
-  {
-   "id": "2612.29986",
-   "title": "A scaling law for logical gate error in color codes",
-   "url": "https://arxiv.org/abs/2612.29986",
-   "authors": [
-    "Ziqing Guo",
-    "Ziwen Pan",
-    "Jan Balewski"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-18",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 5,
-   "abstract": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit. Determining the frequency of corrections is a fundamental design decision in fault-tolerant quantum computing. A recent experiment involving neutral atoms characterized the error of a logical gate at a specific code distance using a straightforward two-term law, which considers the correction interval as the number of logical gates between two rounds. This study examines the applicability of this law across various code distances and explores its implications. The law incorporates the fault content of a single logical gate and that of a single correction round, with an exponent determined by the code distance. Through randomized benchmarking of two logical qubits in simulated color codes across six distances, we demonstrate that the law accurately…",
-   "excerpt": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 10.0,
-   "tag": "qec"
-  },
   {
    "id": "2612.40740",
    "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
@@ -450,51 +428,6 @@
    "tag": "qec"
   },
   {
-   "id": "2612.30517",
-   "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
-   "url": "https://arxiv.org/abs/2612.30517",
-   "authors": [
-    "Xiaotian Nie",
-    "Yuqing Wang",
-    "Tao Zhang"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-18",
-   "categories": [
-    "quant-ph",
-    "cond-mat.quant-gas"
-   ],
-   "kw_hits": 2,
-   "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical…",
-   "excerpt": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "qec"
-  },
-  {
-   "id": "2612.30075",
-   "title": "Upper Quantum Turán Numbers",
-   "url": "https://arxiv.org/abs/2612.30075",
-   "authors": [
-    "Abdulrahman Sahmoud"
-   ],
-   "n_authors": 1,
-   "published": "2026-12-18",
-   "categories": [
-    "math.OA",
-    "math.CO",
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible. A quantum $k$-clique of an operator system $V\\subseteq M_n(\\mathbb{C})$ is a rank-$k$ projection $P$ with $PVP=PM_n(\\mathbb{C})P$. Weaver defined the upper quantum Turán number $T^{\\uparrow}(n,k)$, the largest dimension of an operator system in $M_n(\\mathbb{C})$ with no quantum $(k+1)$-clique, and showed $2(k-1)n-(k-1)^2+3 \\le T^{\\uparrow}(n,k) < 16(k+1)^8 n$. Our main result computes $T^{\\uparrow}(n,k)$ exactly in every nontrivial case: $T^{\\uparrow}(n,k)=2(k-1)n-(k-1)^2+3$ for all $n\\ge 3$ and $1\\le k\\le n-2$. Together with the case $k=n-1$, this shows that Weaver's lower bound is attained for every $1\\le k\\le n-1$. Passing to the Hermitian part $W$ of $V^{\\perp}$, the absence of a quantum $(n-q)$-clique becomes…",
-   "excerpt": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible.",
-   "cited_by": 3,
-   "venue": "arXiv",
-   "score": 3.39,
-   "tag": null
-  },
-  {
    "id": "2612.31347",
    "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
    "url": "https://arxiv.org/abs/2612.31347",
@@ -516,6 +449,28 @@
    "venue": "arXiv",
    "score": 3.1,
    "tag": "hardware"
+  },
+  {
+   "id": "2612.31101",
+   "title": "Measurement order and the minimum number of syndrome extraction rounds",
+   "url": "https://arxiv.org/abs/2612.31101",
+   "authors": [
+    "Qiwei Zhang",
+    "Weijian Liu"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-18",
+   "categories": [
+    "quant-ph",
+    "cs.IT"
+   ],
+   "kw_hits": 1,
+   "abstract": "How many noisy syndrome extraction rounds does an encoded block need before reuse? On the three-dimensional intertwined toric code, measuring the original checks by Pauli type suffices in one round. Moving one boundary measurement can hide a single-qubit error indefinitely. Adding local pair checks restores the missing signs. With the check list and detector rank fixed, clustering $\\ell$ early measurements along the boundary gives an optimal duration of $Θ(\\min\\{1+\\ell,τ\\})$ rounds for exception probability $e^{-Ω(τ)}$, where $τ$ ranges from a constant times $\\log n$ to the dressed distance of the $n$-qubit code. We compare histories with indistinguishable records and require the physical residual to vanish in strength with fresh noise at fixed incoming error rate. When the history constraints admit sparse equations, recovery is equivalent to a linear lower bound on the fresh cost of…",
+   "excerpt": "How many noisy syndrome extraction rounds does an encoded block need before reuse?",
+   "cited_by": 2,
+   "venue": "arXiv",
+   "score": 3.1,
+   "tag": "qec"
   },
   {
    "id": "2612.37065",
@@ -561,28 +516,6 @@
    "tag": "qec"
   },
   {
-   "id": "2612.31101",
-   "title": "Measurement order and the minimum number of syndrome extraction rounds",
-   "url": "https://arxiv.org/abs/2612.31101",
-   "authors": [
-    "Qiwei Zhang",
-    "Weijian Liu"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-18",
-   "categories": [
-    "quant-ph",
-    "cs.IT"
-   ],
-   "kw_hits": 1,
-   "abstract": "How many noisy syndrome extraction rounds does an encoded block need before reuse? On the three-dimensional intertwined toric code, measuring the original checks by Pauli type suffices in one round. Moving one boundary measurement can hide a single-qubit error indefinitely. Adding local pair checks restores the missing signs. With the check list and detector rank fixed, clustering $\\ell$ early measurements along the boundary gives an optimal duration of $Θ(\\min\\{1+\\ell,τ\\})$ rounds for exception probability $e^{-Ω(τ)}$, where $τ$ ranges from a constant times $\\log n$ to the dressed distance of the $n$-qubit code. We compare histories with indistinguishable records and require the physical residual to vanish in strength with fresh noise at fixed incoming error rate. When the history constraints admit sparse equations, recovery is equivalent to a linear lower bound on the fresh cost of…",
-   "excerpt": "How many noisy syndrome extraction rounds does an encoded block need before reuse?",
-   "cited_by": 1,
-   "venue": "arXiv",
-   "score": 2.69,
-   "tag": "qec"
-  },
-  {
    "id": "2612.31036",
    "title": "Benchmarking and improving decoder confidence for quantum LDPC codes",
    "url": "https://arxiv.org/abs/2612.31036",
@@ -604,26 +537,136 @@
    "tag": "qec"
   },
   {
-   "id": "2612.29978",
-   "title": "Exact stabilizer lengths for addressable transversal phase gates",
-   "url": "https://arxiv.org/abs/2612.29978",
+   "id": "2612.42235",
+   "title": "Inter-Module Surface-Code Communication at Full Distance with $\\boldsymbol{d}$ Noisy Links and $\\boldsymbol{d/2}$ Rounds",
+   "url": "https://arxiv.org/abs/2612.42235",
    "authors": [
-    "Qiwei Zhang",
-    "Weijian Liu"
+    "Yuga Hirai",
+    "Yasunari Suzuki"
    ],
    "n_authors": 2,
-   "published": "2026-12-18",
+   "published": "2026-12-25",
    "categories": [
-    "quant-ph",
-    "cs.IT"
+    "quant-ph"
    ],
    "kw_hits": 1,
-   "abstract": "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight. Independent control of groups splits these eigenspaces. For $k$ logical qubits in $g$ independently addressable groups, the minimum binary stabilizer code length for single-qubit error detection is $3k+4g+4+3ε$, where $ε=1$ if any group has odd size and $ε=0$ otherwise. We derive the lower bound from the joint logical spectrum, allowing arbitrary one-qubit gates and any fixed encoding. A separate overlap count proves that the $3k+8$ columns of Bravyi--Haah triorthogonal matrices are optimal for even $k$ at $Z$-distance at least two. Coherent storage of group weights gives general codes with $n\\le k+2g+o(k)$ for $2\\le d=o(k)$. At these lengths, if physical powers of $T$ implement the requests, every exact Clifford+$T$ encoder requires at least $3k/44-o(k)$ gates $T^{\\pm1}$ per nonzero branch.…",
-   "excerpt": "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight.",
-   "cited_by": 1,
-   "venue": "arXiv",
-   "score": 2.69,
+   "abstract": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers. However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small. In the surface code, conventional inter-module lattice surgery requires $2d$ noisy links per round and $d$ rounds of syndrome extraction to preserve the full fault distance $d$. Although extensive efforts have been made to reduce the number of links, they cannot preserve the full fault distance, require more than $d$ links, or require $d$ syndrome-extraction rounds. Moreover, the existing literature mainly focuses on inter-module lattice surgery, and the applicability of these techniques to boundary-connected surface codes has not been well studied. Here, we propose inter-module surface-code communication protocols that require only $d$ noisy…",
+   "excerpt": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
    "tag": "qec"
+  },
+  {
+   "id": "2612.42099",
+   "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
+   "url": "https://arxiv.org/abs/2612.42099",
+   "authors": [
+    "Mostafizur Rahaman Laskar",
+    "Sajad Daei",
+    "Gabor Fodor"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-25",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and…",
+   "excerpt": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "algo"
+  },
+  {
+   "id": "2612.41979",
+   "title": "Towards Reliable Bosonic Quantum Error Correction: A Theory of Code Reliability",
+   "url": "https://arxiv.org/abs/2612.41979",
+   "authors": [
+    "Yuan-De Jin",
+    "Ze-Qun Pan",
+    "Wen-Long Ma"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-25",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "Bosonic quantum error correction (QEC) has reached the break-even point, yet a quantitative measure that directly connects the code structure and noise model to the logical lifetime in repeated QEC cycles is still lacking. Here we develop a reliability theory for bosonic QEC codes, where the reliability of a quantum memory is defined as the total weight of the quantum trajectories that remain in a survival subspace at all monitoring times. Under frequent monitoring, the reliability is governed by quantum Zeno dynamics and decomposes into the decay modes of the noise generator projected onto the survival subspace, which is spanned by the encoded state and its correctable error words. For a bosonic code correcting up to $K$ excitation losses, we analytically show that the unreliability agrees with the process infidelity of a single QEC cycle to leading order, both given by the probability…",
+   "excerpt": "Bosonic quantum error correction (QEC) has reached the break-even point, yet a quantitative measure that directly connects the code structure and noise model to the logical lifetime in repeated QEC cycles is still…",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "qec"
+  },
+  {
+   "id": "2612.41837",
+   "title": "Joint Compilation of AOD and Dynamic-SLM Transport in Neutral-Atom Arrays",
+   "url": "https://arxiv.org/abs/2612.41837",
+   "authors": [
+    "Xi Zhao",
+    "Zhenming Zhang",
+    "Jingbo Wang"
+   ],
+   "n_authors": 4,
+   "published": "2026-12-25",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "A crossed acousto-optic deflector (AOD) must preserve row and column order as it moves neutral atoms. A dynamic spatial light modulator (SLM) can move blocked atoms independently, but refreshing it affects the entire register. Duo decides when to offload moves to the SLM and when to run both carriers concurrently. Duo first optimizes the AOD route. On 29 circuits with native arrays, Duo-Static's fast solver runs $37.9\\times$ faster than NEAT and improves effective fidelity per CZ (+6.58 basis points, bp). Duo skips SLM routing when a lower bound rules out improvement. At $700\\,μ\\mathrm{s}$ per frame, all 29 circuits retain their static routes. At a projected $2\\,μ\\mathrm{s}$, Duo gains $17.42$ bp over Static Quality. Serial offload accounts for $16.44$ bp and overlap adds $0.97$ bp. In 7 stages, concurrent transport beats every serial schedule with the same endpoints under the…",
+   "excerpt": "A crossed acousto-optic deflector (AOD) must preserve row and column order as it moves neutral atoms.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.41758",
+   "title": "Bogoliubov-Mode Spectroscopy and Indirect Motional Thermometry via Floquet-Induced Sideband Transitions in a Trapped Ion",
+   "url": "https://arxiv.org/abs/2612.41758",
+   "authors": [
+    "Tetsu Kinase",
+    "Ippei Nakamura",
+    "Atsushi Noguchi"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-25",
+   "categories": [
+    "quant-ph",
+    "physics.atom-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "We demonstrate the generation of Bogoliubov modes in the motion of a single trapped ion. By applying a detuned single-mode squeezing drive, we resolve signal and idler motional sidebands and observe that the idler transitions obey selection rules opposite to those of the signal transitions. We further demonstrate phase-dependent quantum interference between signal and idler sideband transitions. Extending this approach to two-mode squeezing, we perform indirect motional thermometry by extracting the phonon occupation of one mode from the idler sideband asymmetry of another. Our results establish trapped-ion motion as a platform for probing and controlling Bogoliubov excitations, with potential applications in synthetic-dimensional quantum simulation and thermometry of modes inaccessible to direct spectroscopy.",
+   "excerpt": "We demonstrate the generation of Bogoliubov modes in the motion of a single trapped ion.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": "hardware"
+  },
+  {
+   "id": "2612.41496",
+   "title": "Climbing the Clifford Hierarchy II",
+   "url": "https://arxiv.org/abs/2612.41496",
+   "authors": [
+    "Akash Bhople",
+    "Tefjol Pllaha",
+    "Diego Romero"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-24",
+   "categories": [
+    "quant-ph"
+   ],
+   "kw_hits": 1,
+   "abstract": "The Clifford hierarchy plays a fundamental role in fault-tolerant quantum computation, yet its structure beyond the first few levels remains only partially understood. This paper significantly extends the framework of Bastioni et al. [6] by investigating successive square roots and controlled operations as mechanisms for constructing gates in higher levels. For a Hermitian gate $U$, the gate ${\\sf sq}_m(U) = {\\sf exp}(iπU/2^{m+1})$ generalizes the square root operation $\\widehat{U} = {\\sf sq}_1(U)$ considered in the earlier work. Sufficient conditions for hierarchy membership are established for successive square roots of Hermitian Clifford gates, together with bounds involving the residue space of their associated symplectic transformations. For Hermitian diagonal gates, an integer-valued representation of Boolean phase polynomials yields an exact characterization of the hierarchy…",
+   "excerpt": "The Clifford hierarchy plays a fundamental role in fault-tolerant quantum computation, yet its structure beyond the first few levels remains only partially understood.",
+   "cited_by": null,
+   "venue": null,
+   "score": 2.0,
+   "tag": null
   },
   {
    "id": "2612.41411",
@@ -866,57 +909,13 @@
    "venue": "arXiv",
    "score": 2.0,
    "tag": "qec"
-  },
-  {
-   "id": "2612.39941",
-   "title": "Reconfigurable Time-Bin Fusion: From Swapping to Four-Photon GHZ States",
-   "url": "https://arxiv.org/abs/2612.39941",
-   "authors": [
-    "Romain Dalidet",
-    "Anthony Martin",
-    "Olivier Alibart"
-   ],
-   "n_authors": 5,
-   "published": "2026-12-23",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "Photonic quantum architectures require the ability to distribute entanglement and extend it to larger quantum states. Here, we demonstrate an all-fiber telecom fusion node that enables both entanglement swapping and multipartite entanglement generation through electrical control of a single electro-optic switch. By simply enabling or disabling its radio-frequency drive, the same optical circuit can either establish entanglement between photons that never interacted or fuse two entangled photon pairs into a four-photon Greenberger--Horne--Zeilinger (GHZ) state. We experimentally demonstrate both operations, achieving a Bell-state fidelity of $0.90 \\pm 0.02$ and a four-photon GHZ-state fidelity of $0.82 \\pm 0.02$. Complete quantum state tomography certifies genuine four-partite entanglement. To our knowledge, this work presents the first generation and complete characterization of a…",
-   "excerpt": "Photonic quantum architectures require the ability to distribute entanglement and extend it to larger quantum states.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": null
-  },
-  {
-   "id": "2612.39927",
-   "title": "A complete characterization of fermionic Gaussian unitaries in the Clifford hierarchy",
-   "url": "https://arxiv.org/abs/2612.39927",
-   "authors": [
-    "Berta Casas",
-    "Paolo Braccia",
-    "Diego García-Martín"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-23",
-   "categories": [
-    "quant-ph"
-   ],
-   "kw_hits": 1,
-   "abstract": "The Clifford hierarchy is fundamentally connected to fault-tolerant quantum computation. Yet, its full characterization remains elusive. Here, we study the fermionic Gaussian unitaries in the hierarchy and completely characterize them in terms of a normal form. Specifically, we prove that a fermionic Gaussian unitary $U$ belongs to the $k$-th level of the hierarchy if and only if it can be written as $U = C_L D\\, C_R$, where $C_L$ and $C_R$ are matchgate-Clifford and $D$ is a tensor product of single-qubit $R^z$ rotations with dyadic angles $m π/2^{k-1}$, for $m\\in\\mathbb{Z}$. Hence, we show that every such gate is semi-Clifford. In addition, we provide a normal form for the particle-preserving subset of these unitaries. Lastly, we devise an efficient membership test that, given a sufficiently precise Majorana transfer matrix, either certifies non-membership in a hierarchy level or…",
-   "excerpt": "The Clifford hierarchy is fundamentally connected to fault-tolerant quantum computation.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 2.0,
-   "tag": null
   }
  ],
  "papers_classic": [
   {
    "title": "Surface codes: Towards practical large-scale quantum computation",
    "year": 2012,
-   "cited_by": 4705,
+   "cited_by": 4710,
    "venue": "Physical Review A",
    "url": "https://doi.org/10.1103/physreva.86.032324",
    "query": "surface code",
@@ -932,7 +931,7 @@
   {
    "title": "Quantum error correction below the surface code threshold",
    "year": 2024,
-   "cited_by": 2562,
+   "cited_by": 2566,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/s41586-024-08449-y",
    "query": "quantum error correction",
@@ -962,7 +961,7 @@
   {
    "title": "Superconducting quantum circuits at the surface code threshold for fault tolerance",
    "year": 2014,
-   "cited_by": 2246,
+   "cited_by": 2247,
    "venue": "Nature",
    "url": "https://doi.org/10.1038/nature13171",
    "query": "surface code",
@@ -1273,7 +1272,7 @@
   {
    "title": "Low-distance surface codes under realistic quantum noise",
    "year": 2014,
-   "cited_by": 450,
+   "cited_by": 451,
    "venue": "Physical Review A",
    "url": "https://doi.org/10.1103/physreva.90.062320",
    "query": "surface code",
@@ -1383,6 +1382,42 @@
  ],
  "news": [
   {
+   "title": "Quantum science and technology: highlights of 2026",
+   "url": "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+   "source": "Physics World",
+   "published": "2026-12-28T10:00:17+00:00",
+   "desc": "How are things looking in the quantum world? Margaret Harris casts an eye over a few of the year's most interesting developments",
+   "excerpt": "How are things looking in the quantum world?",
+   "tag": null
+  },
+  {
+   "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+   "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-28T09:12:11+00:00",
+   "desc": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design, testing, post-quantum security operations in Dallas and engineering recruitment. The remaining $50 million will target investments and acquisitions in quantum",
+   "excerpt": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions.",
+   "tag": "industry"
+  },
+  {
+   "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+   "url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-28T08:57:07+00:00",
+   "desc": "One of our end–of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few — that were gathered primarily through a combination of groveling and multiple emails — to this years list of forecasts, most of them contributed",
+   "excerpt": "One of our end–of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world.",
+   "tag": null
+  },
+  {
+   "title": "Guest Post: Quantum Computing Predictions for 2027",
+   "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-28T08:00:00+00:00",
+   "desc": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to transform industries overnight, or it is dismissed as a distant scientific exercise with little immediate relevance to business. In 2027,",
+   "excerpt": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company.",
+   "tag": null
+  },
+  {
    "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
    "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
    "source": "The Quantum Insider",
@@ -1446,33 +1481,6 @@
    "tag": null
   },
   {
-   "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
-   "url": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-22T13:21:19+00:00",
-   "desc": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies’ Rydberg atom-based sensing and photonics expertise to develop smaller radio-frequency receivers for defence and commercial applications. The transaction is expected to close in 2027,",
-   "excerpt": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities.",
-   "tag": "hardware"
-  },
-  {
-   "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
-   "url": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-22T13:04:23+00:00",
-   "desc": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit that integrates qubit control, readout, memory and feedback to address quantum computing scalability challenges.",
-   "excerpt": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites.",
-   "tag": null
-  },
-  {
-   "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
-   "url": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-22T12:55:10+00:00",
-   "desc": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada’s domestic technology capabilities. Companies that complete Phase 1 and meet eligibility requirements will",
-   "excerpt": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies.",
-   "tag": "industry"
-  },
-  {
    "title": "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
    "url": "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
    "source": "Physics World",
@@ -1497,15 +1505,6 @@
    "published": "2026-12-16T08:16:21+00:00",
    "desc": "Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots",
    "excerpt": "Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots",
-   "tag": null
-  },
-  {
-   "title": "A Review on quantum materials based energy harvesting",
-   "url": "https://physicsworld.com/a/a-review-on-quantum-materials-based-energy-harvesting/",
-   "source": "Physics World",
-   "published": "2026-12-14T12:18:58+00:00",
-   "desc": "Interview with Dr Rajesh Kumar from Indian Institute of Technology Indore about their recent Review article",
-   "excerpt": "Interview with Dr Rajesh Kumar from Indian Institute of Technology Indore about their recent Review article",
    "tag": null
   }
  ],
