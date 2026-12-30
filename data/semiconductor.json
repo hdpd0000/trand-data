@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-29T03:24:11+00:00",
+ "updated": "2026-12-30T01:44:45+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -213,27 +213,90 @@
    "tag": "arch"
   },
   {
-   "id": "2612.18788",
-   "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
-   "url": "https://arxiv.org/abs/2612.18788",
+   "id": "2612.45286",
+   "title": "Minimum-FIFO Scheduling and Shared Twiddle Generation in MDC NTTs",
+   "url": "https://arxiv.org/abs/2612.45286",
    "authors": [
-    "Huanyu Zhang"
+    "Yunjie Li",
+    "Jianfei Wang",
+    "Chen Yang"
    ],
-   "n_authors": 1,
-   "published": "2026-12-11",
+   "n_authors": 3,
+   "published": "2026-12-28",
    "categories": [
-    "cs.AR",
-    "cs.DC",
-    "cs.MS",
-    "cs.PF"
+    "cs.AR"
    ],
    "kw_hits": 2,
-   "abstract": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix…",
-   "excerpt": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets.",
-   "cited_by": 1,
-   "venue": "arXiv",
-   "score": 4.69,
-   "tag": "accel"
+   "abstract": "A pipelined number theoretic transform (NTT) can meet the same input and output specifications with several schedules that use the minimum internal FIFO storage. These schedules can differ in how many twiddles they require per cycle. In an eight-path, $2^{17}$-point NTT with bit-reversed input and output, the last four stages can require as few as 8 twiddle streams in total or as many as 16. We present a scheduling algorithm for radix-2 multipath delay commutator (MDC) NTTs that maximizes twiddle sharing. Given an input bit order and a fixed butterfly pairing sequence, we derive the minimum internal FIFO storage and characterize all output layouts attainable at that cost. For each layout, we construct a schedule that minimizes the number of distinct twiddles requested per cycle at every stage simultaneously. For any target bit order, we also derive the minimum output reordering cost as…",
+   "excerpt": "A pipelined number theoretic transform (NTT) can meet the same input and output specifications with several schedules that use the minimum internal FIFO storage.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
+  },
+  {
+   "id": "2612.44618",
+   "title": "SliceForge: ILP-Based Slice-Granular Multiplier Synthesis for FPGAs",
+   "url": "https://arxiv.org/abs/2612.44618",
+   "authors": [
+    "Shangshang Yao",
+    "Ruoxi Wang",
+    "Kunlong Li"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-28",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "FPGA soft multipliers are typically synthesised by compressor-tree optimisers that minimise look-up tables (LUTs), although devices allocate logic in slices, each coupling its LUT sites to one carry chain and a fixed output budget. On a Virtex-7 device, two 4x4 multipliers with identical LUT counts occupy 6 and 3 slices. We present SliceForge, which uses the slice as both its cost unit and the basis of its arithmetic library. From an exact slice model, it derives a library of SliceTiles, solves a single integer linear program that jointly tiles partial products, schedules compression and accounts for packing, and emits a relatively placed macro that preserves the selected packing. On Virtex-7, the dense variant occupies 34% fewer slices than the LUT-based Vivado IP core at 18% higher critical-path delay, and 30% fewer than a state-of-the-art LUT-based ILP at 17% lower delay. The fast…",
+   "excerpt": "FPGA soft multipliers are typically synthesised by compressor-tree optimisers that minimise look-up tables (LUTs), although devices allocate logic in slices, each coupling its LUT sites to one carry chain and a fixed…",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "arch"
+  },
+  {
+   "id": "2612.43926",
+   "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+   "url": "https://arxiv.org/abs/2612.43926",
+   "authors": [
+    "Zhishuai Zhang",
+    "Zengchun Chen"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-27",
+   "categories": [
+    "cs.AR",
+    "cs.AI"
+   ],
+   "kw_hits": 2,
+   "abstract": "This paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design under the supervision of two designers, from specification to tape-out in three days. The agents wrote the reference model, RTL and testbench, and carried out synthesis, placement and routing. Fabricated in 28 nm CMOS, the chip occupies a core area of 0.31 mm^2 and runs at up to 390 MHz at 0.95 V. Measurement results on an agent-designed test board match the reference model bit for bit on all 458,752 values from 14 input sets. A newer agent produced a redesign with the same arithmetic, SRAM and synthesized logic area that in simulation matches the silicon results, improves multiplier utilization from 28.3% to 98.5% and computes a head 13.91x faster at equal clock frequency. The RTL, reference model and recorded chip…",
+   "excerpt": "This paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": null
+  },
+  {
+   "id": "2612.43237",
+   "title": "WIDE: In-Cache Decompression for High-Bandwidth Weight Delivery in LLM Decoding",
+   "url": "https://arxiv.org/abs/2612.43237",
+   "authors": [
+    "Yufei Liu"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-27",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Weight compression reduces DRAM traffic but can shift the bandwidth bottleneck to the matrix engine. In the two-codebook configuration we study for AQLM-based LLM inference, 128 bits of indices expand into 1,024 bits of FP16 weights. We present WIDE (Weight delivery via In-cache Decompression Engines), a distributed weight delivery engine for heterogeneous computing systems. Four groups of last-level cache banks use bit-parallel digital compute-in-memory (DCIM) to reconstruct weights for a separate matrix accelerator. Each lane starts the addition of two codewords at the SRAM sense interface and propagates carries locally. An offline compiler pairs output rows so that the banks feed two output columns over fixed paths. Only completed outputs need reordering. With a behavioral SRAM interface, the three-stage RTL sustains 64 FP16 weights per cycle, twice the rate of the single-column…",
+   "excerpt": "Weight compression reduces DRAM traffic but can shift the bandwidth bottleneck to the matrix engine.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
   },
   {
    "id": "2612.42346",
@@ -864,79 +927,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2612.23101",
-   "title": "A Memory-efficient Representation of the Quantum State Vector",
-   "url": "https://arxiv.org/abs/2612.23101",
-   "authors": [
-    "Suhas N Bharadwaj",
-    "Jeevan R Segu",
-    "Kottu Sai Vasistha"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-14",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "This work shows the type of geometric representations that can be used for quantum circuit simulators, and also proposes a quantised state vector to minimise the memory requirements of a quantum circuit simulator, and to develop an FPGA-based hardware accelerator. The proposed approach utilises non-linear quantisation which reduces the memory requirements by 8x when using 8 bits for quantisation, compared against a state vector using double precision floating point numbers. The developed hardware accelerator achieves a reduction in the number of cycles of 76-87x, or a 5.7x wall-clock speedup at 50 MHz vs. 667 MHz for 10 qubits, when performing a QFT over the same representation in software. It remains slower than optimised software simulators running on a desktop CPU, e.g., by 7-25x for the QFT at 10 qubits. Its magnitude estimator also inflates the state norm as the number of gates…",
-   "excerpt": "This work shows the type of geometric representations that can be used for quantum circuit simulators, and also proposes a quantised state vector to minimise the memory requirements of a quantum circuit simulator, and…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "arch"
-  },
-  {
-   "id": "2612.20499",
-   "title": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
-   "url": "https://arxiv.org/abs/2612.20499",
-   "authors": [
-    "Abraham Gonzalez",
-    "Junsun Choi",
-    "Sagar Karandikar"
-   ],
-   "n_authors": 8,
-   "published": "2026-12-13",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "The remote procedure call (RPC) is a key inter-process communication mechanism in modern microservice-based hyperscale applications. At many hyperscale providers, the \"RPC tax\" of processing calls is growing faster than compute, driving the adoption of bespoke silicon to optimize RPCs. As contention for such hardware is expected to increase, new scheduling techniques for better hardware utilization are required, including online preemptive scheduling of payloads across CPUs and accelerators. To address this problem, we use extensive profiling information to optimize the scheduling of RPC payloads across CPUs and RPC accelerators under high accelerator contention. We describe and implement novel work-stealing scheduling policies that move payloads from a CPU to an accelerator, potentially redoing work to improve end-to-end latencies. To assess these methods, we built HyperRPCBench, an…",
-   "excerpt": "The remote procedure call (RPC) is a key inter-process communication mechanism in modern microservice-based hyperscale applications.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.19329",
-   "title": "Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems",
-   "url": "https://arxiv.org/abs/2612.19329",
-   "authors": [
-    "Fatemeh Arkannezhad",
-    "Nader Sehatbakhsh"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-11",
-   "categories": [
-    "cs.CR",
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "As autonomous vehicles evolve into increasingly interconnected and cooperative systems, they must support multiple, potentially untrusted software components and stakeholders sharing sensing, computation, and I/O resources. This shift toward multi-tenant autonomous systems enables collaborative perception and flexible functionality but introduces fundamental security challenges. Shared resources must remain protected against unauthorized access and interference, even when privileged system software is compromised, without violating stringent real-time latency requirements. Existing hardware-based isolation mechanisms, such as trusted execution environments (TEEs), and software-based access controls lack the combination of fine-grained I/O isolation, temporal exclusivity, and dynamic policy enforcement required by these systems. Addressing these limitations requires a microarchitectural…",
-   "excerpt": "As autonomous vehicles evolve into increasingly interconnected and cooperative systems, they must support multiple, potentially untrusted software components and stakeholders sharing sensing, computation, and I/O…",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": null
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1679,
+   "cited_by": 1682,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -952,7 +949,7 @@
   {
    "title": "Memory and Information Processing in Neuromorphic Systems",
    "year": 2015,
-   "cited_by": 1402,
+   "cited_by": 1403,
    "venue": "Proceedings of the IEEE",
    "url": "https://doi.org/10.1109/jproc.2015.2444094",
    "query": "processing-in-memory",
@@ -967,7 +964,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1145,
+   "cited_by": 1147,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -1015,7 +1012,7 @@
   {
    "title": "An organic electrochemical transistor for multi-modal sensing, memory and processing",
    "year": 2023,
-   "cited_by": 474,
+   "cited_by": 475,
    "venue": "Nature Electronics",
    "url": "https://doi.org/10.1038/s41928-023-00950-y",
    "query": "processing-in-memory",
@@ -1031,7 +1028,7 @@
   {
    "title": "Processing data where it makes sense: Enabling in-memory computation",
    "year": 2019,
-   "cited_by": 452,
+   "cited_by": 453,
    "venue": "Microprocessors and Microsystems",
    "url": "https://doi.org/10.1016/j.micpro.2019.01.009",
    "query": "processing-in-memory",
@@ -1061,6 +1058,22 @@
    "tag": "package"
   },
   {
+   "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
+   "year": 2021,
+   "cited_by": 424,
+   "venue": "Science China Information Sciences",
+   "url": "https://doi.org/10.1007/s11432-020-3227-1",
+   "query": "processing-in-memory",
+   "authors": [
+    "Xingqi Zou",
+    "Sheng Xu",
+    "Xiaoming Chen"
+   ],
+   "abstract": "",
+   "excerpt": "",
+   "tag": "memory"
+  },
+  {
    "title": "Minerva: enabling low-power, highly-accurate deep neural network accelerators",
    "year": 2016,
    "cited_by": 424,
@@ -1077,25 +1090,9 @@
    "tag": "accel"
   },
   {
-   "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
-   "year": 2021,
-   "cited_by": 423,
-   "venue": "Science China Information Sciences",
-   "url": "https://doi.org/10.1007/s11432-020-3227-1",
-   "query": "processing-in-memory",
-   "authors": [
-    "Xingqi Zou",
-    "Sheng Xu",
-    "Xiaoming Chen"
-   ],
-   "abstract": "",
-   "excerpt": "",
-   "tag": "memory"
-  },
-  {
    "title": "UNPU: An Energy-Efficient Deep Neural Network Accelerator With Fully Variable Weight Bit Precision",
    "year": 2018,
-   "cited_by": 385,
+   "cited_by": 386,
    "venue": "IEEE Journal of Solid-State Circuits",
    "url": "https://doi.org/10.1109/jssc.2018.2865489",
    "query": "neural network accelerator",
@@ -1236,7 +1233,7 @@
   {
    "title": "Active Memory Cube: A processing-in-memory architecture for exascale systems",
    "year": 2015,
-   "cited_by": 246,
+   "cited_by": 247,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2015.2409732",
    "query": "processing-in-memory",
@@ -1408,6 +1405,51 @@
  ],
  "news": [
   {
+   "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
+   "url": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/",
+   "source": "EE Times",
+   "published": "2026-12-29T20:37:53+00:00",
+   "desc": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness. If you’re an engineer (hardware, systems, power electronics, reliability, telecom, industrial design etc.), here’s why this",
+   "excerpt": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions.",
+   "tag": null
+  },
+  {
+   "title": "Enabling Next-Generation Industrial Robotics",
+   "url": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
+   "source": "EE Times",
+   "published": "2026-12-29T20:15:18+00:00",
+   "desc": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced precision, safety, and performance. Additionally, the session addresses critical design challenges such as form factor, energy efficiency,",
+   "excerpt": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management.",
+   "tag": null
+  },
+  {
+   "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
+   "url": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
+   "source": "EE Times",
+   "published": "2026-12-29T16:00:00+00:00",
+   "desc": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on.",
+   "excerpt": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on.",
+   "tag": null
+  },
+  {
+   "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+   "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+   "source": "EE Times",
+   "published": "2026-12-29T09:00:00+00:00",
+   "desc": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers.",
+   "excerpt": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers.",
+   "tag": null
+  },
+  {
+   "title": "Semiconductor Engineering’s Top Tech Videos",
+   "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-29T08:01:00+00:00",
+   "desc": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.",
+   "excerpt": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.",
+   "tag": null
+  },
+  {
    "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
    "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
    "source": "Semiconductor Engineering",
@@ -1552,24 +1594,6 @@
    "tag": null
   },
   {
-   "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
-   "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
-   "source": "EE Times",
-   "published": "2026-12-23T15:13:55+00:00",
-   "desc": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge",
-   "excerpt": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps.",
-   "tag": null
-  },
-  {
-   "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-   "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
-   "source": "EE Times",
-   "published": "2026-12-23T13:00:00+00:00",
-   "desc": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
-   "excerpt": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
-   "tag": null
-  },
-  {
    "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
    "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
    "source": "Semiconductor Engineering",
@@ -1579,39 +1603,12 @@
    "tag": null
   },
   {
-   "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-   "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-23T08:01:46+00:00",
-   "desc": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection.",
-   "excerpt": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers;…",
-   "tag": null
-  },
-  {
-   "title": "Four Giants and a Wedding",
-   "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
-   "source": "EE Times",
-   "published": "2026-12-23T01:00:00+00:00",
-   "desc": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.",
-   "excerpt": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.",
-   "tag": null
-  },
-  {
    "title": "A Tale Of Three Ethernets",
    "url": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
    "source": "The Next Platform",
    "published": "2026-12-22T20:05:14+00:00",
    "desc": "",
    "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
-   "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
-   "source": "EE Times",
-   "published": "2026-12-22T20:02:17+00:00",
-   "desc": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today.",
-   "excerpt": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today.",
    "tag": null
   },
   {
@@ -1655,15 +1652,6 @@
    "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
    "source": "The Next Platform",
    "published": "2026-12-17T19:29:45+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": "industry"
-  },
-  {
-   "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
-   "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
-   "source": "The Next Platform",
-   "published": "2026-12-15T18:48:03+00:00",
    "desc": "",
    "excerpt": "",
    "tag": "industry"
