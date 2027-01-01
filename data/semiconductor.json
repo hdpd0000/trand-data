@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2026-12-31T01:27:58+00:00",
+ "updated": "2027-01-01T01:45:47+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -145,6 +145,29 @@
    "tag": "memory"
   },
   {
+   "id": "2612.48584",
+   "title": "Gate-Coded Stochastic Computing: FPGA Neural-Network Accelerators with Runtime-Programmable Logic-Gate Synapses",
+   "url": "https://arxiv.org/abs/2612.48584",
+   "authors": [
+    "Sheng Lu",
+    "Chenyun Pan"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-18",
+   "categories": [
+    "cs.AR",
+    "cs.NE",
+    "eess.IV"
+   ],
+   "kw_hits": 3,
+   "abstract": "Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator. We observe that on an FPGA the natural SC operator is the lookup table (LUT) itself, and propose a gate-coded SC accelerator architecture built around it. Each synapse is a two-input Boolean function whose truth table is written at run time into distributed LUTRAM and addressed directly by the activation bitstream and a shared reference bitstream, so the FPGA's LUTs evaluate the synapses without multipliers, DSP slices or weight-side stream generators, and one configuration bitstream runs any model of matching structure. Deterministic full-period bitstreams give the synapse output a closed form, which enables bit-exact verification and a gradient-free conversion of trained networks…",
+   "excerpt": "Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator.",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "accel"
+  },
+  {
    "id": "2612.25365",
    "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
    "url": "https://arxiv.org/abs/2612.25365",
@@ -166,28 +189,6 @@
    "venue": "arXiv",
    "score": 6.0,
    "tag": "arch"
-  },
-  {
-   "id": "2612.23110",
-   "title": "EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators",
-   "url": "https://arxiv.org/abs/2612.23110",
-   "authors": [
-    "Davide Nadalini",
-    "Manuele Rusci"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-14",
-   "categories": [
-    "cs.AR",
-    "cs.AI"
-   ],
-   "kw_hits": 3,
-   "abstract": "Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions. Unfortunately, these approaches cannot support the runtime computational variability of emerging adaptive AI applications, where tensor shapes and operator parameters change dynamically. To address this challenge, we present Edge Dynamic Mapper (EDMA), a lightweight on-device mapping engine that generates execution schedules for dynamic DNN operators on extreme-edge accelerators. Given runtime tensor dimensions, EDMA first determines a memory-feasible main tile with a throughput-driven greedy search guided by a learned cost model, occupying only \\SI{116}{\\byte} of memory. In a second stage, the engine optimizes tile order to maximize data reuse and minimize memory transfers. We evaluate EDMA on an extreme-edge…",
-   "excerpt": "Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 6.0,
-   "tag": "accel"
   },
   {
    "id": "2612.34230",
@@ -213,6 +214,73 @@
    "tag": "memory"
   },
   {
+   "id": "2612.48608",
+   "title": "SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference",
+   "url": "https://arxiv.org/abs/2612.48608",
+   "authors": [
+    "Weikai Xu",
+    "Bohan Li",
+    "Yuan Xie"
+   ],
+   "n_authors": 3,
+   "published": "2026-12-30",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running both in parallel on one GPU incurs severe shared-DRAM bandwidth contention even under compute partitioning, stalling S1 execution and causing deadline misses. Moreover, each S1 call is bound by both memory bandwidth and compute to repeatedly stream and process all weights, and merely accelerating S1 cannot resolve stale visual context between S2 updates due to costly per-call recomputation from new images. To address these challenges, we propose SPINE, a 3D-stacked, private near-memory architecture that partitions memory by rate class, much as the spinal cord closes fast reflex loops without waiting for the brain. SPINE keeps S2 on the GPU and its DRAM, while isolating the weights of S1 and the context handed off by S2…",
+   "excerpt": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1).",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
+   "id": "2612.48458",
+   "title": "Toward Panel-Scale AI Systems",
+   "url": "https://arxiv.org/abs/2612.48458",
+   "authors": [
+    "Jason Miller",
+    "Haoxiang Huang",
+    "Alex Lozano"
+   ],
+   "n_authors": 21,
+   "published": "2026-12-30",
+   "categories": [
+    "cs.AR",
+    "cs.ET"
+   ],
+   "kw_hits": 2,
+   "abstract": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure. Conventional datacenters meet growing resource demands by scaling outward, incurring an infrastructure tax through bandwidth mismatches and networking hardware. Panel-scale computing offers a different path to building larger computers by scaling inward, integrating heterogeneous components within a large panel. Advances in packaging let independently manufactured chiplets be assembled across larger substrates, while emerging interconnects sustain high-bandwidth communication over longer distances. To illustrate what scaling inward enables, we model a system folding a 256-accelerator multi-rack cluster into a single panel that can accommodate a large language model of 3.2 trillion parameters. Compared with the reference multi-rack system, the panel delivers 1.56x…",
+   "excerpt": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "package"
+  },
+  {
+   "id": "2612.48007",
+   "title": "Scale as You Need: An Energy-Efficient NPU with Runtime-Scalable Quality Across the Full Datapath",
+   "url": "https://arxiv.org/abs/2612.48007",
+   "authors": [
+    "Arghadip Das",
+    "Arnab Raha",
+    "Shamik Kundu"
+   ],
+   "n_authors": 7,
+   "published": "2026-12-30",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "AI model architectures and number formats are diversifying, and edge and client platforms run these models on neural processing units (NPUs). Reduced precision saves energy, but models differ in the precision they tolerate, so the NPU must make its precision configurable. NPU designs make mainly the multiply-accumulate (MAC) array configurable, but the load and store units, scale unit, accumulator, and post-processing module are over-designed for the most demanding model. These modules and their on-chip memory accesses consume more energy than the MAC array, and their precision also determines the output quality. Every module must therefore be configurable at runtime, at little cost and within the application's quality degradation bound. Per-layer settings can save more, but the configuration space then grows exponentially, and each configuration's loss is measurable only on the full…",
+   "excerpt": "AI model architectures and number formats are diversifying, and edge and client platforms run these models on neural processing units (NPUs).",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
    "id": "2612.45924",
    "title": "Scalable photonic neural processing on networking chiplets",
    "url": "https://arxiv.org/abs/2612.45924",
@@ -233,8 +301,8 @@
    "kw_hits": 2,
    "abstract": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer. Yet these networks primarily transport rather than process information. Here we demonstrate a scalable photonic computing architecture based on optical networking chiplets, in which light enables both communication and computation. We construct a programmable system integrating semiconductor membrane laser arrays, a reconfigurable Mach-Zehnder interferometer mesh, silicon photonic receivers, field-programmable electronics and error-tolerant software. Streaming both operands of matrix multiplication across wavelength, space and time enables products between dynamically changing matrices. Using this system, we execute pretrained transformer language models with over 100 million parameters, including GPT-2 and…",
    "excerpt": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "package"
   },
@@ -364,8 +432,8 @@
    "kw_hits": 2,
    "abstract": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for resource-constrained edge platforms. Cryptographic hashing, particularly SHA-3 and SHAKE, based on the Keccak-f[1600] permutation, is a key component of most PQC schemes and contributes significantly to area, power consumption, and execution cycles. To address this bottleneck, we propose a high-performance and resource-efficient ASIC hash accelerator with integrated padding logic and input/output alignment units. In particular, this work presents the first ASIC-oriented PQC-aware reconfigurable Keccak architecture with integrated padding and efficient multi-squeeze state reuse, tailored for post-quantum workloads. A configurable multi-core Keccak-f permutation architecture is employed…",
    "excerpt": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for…",
-   "cited_by": 0,
-   "venue": "arXiv",
+   "cited_by": null,
+   "venue": null,
    "score": 4.0,
    "tag": null
   },
@@ -619,6 +687,26 @@
    "tag": "accel"
   },
   {
+   "id": "2612.48589",
+   "title": "Universal 8 KB Codebooks for On-the-Fly Edge LLM Weight Synthesis",
+   "url": "https://arxiv.org/abs/2612.48589",
+   "authors": [
+    "Mubarek Mohammed"
+   ],
+   "n_authors": 1,
+   "published": "2026-12-21",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Single-batch autoregressive LLM decoding is severely memory-bandwidth bound, streaming gigabytes of weights from DRAM for one multiply-accumulate per byte. Trading DRAM bandwidth for on-chip weight synthesis fits FPGAs and edge processors, where decompressed weights stream transiently from a tiny on-chip lookup table (LUT) straight into compute units. In this hardware-ML co-design study across Qwen2.5 (0.5B to 32B), we first show why common alternatives fail: cross-layer matrix regression collapses post-training (over 150,000 perplexity) due to inter-layer near-orthogonality, k-means indices are already 99.5% entropy-optimal (making rANS/Huffman hardware unnecessary), and zero-shot structured MLP pruning degrades 3B models far worse than vector quantization. We then introduce Universal 8 KB INT8 Vector-GPTQ (P0), a pipeline that applies a multiplier-free Block-64 Walsh-Hadamard \"shaker\"…",
+   "excerpt": "Single-batch autoregressive LLM decoding is severely memory-bandwidth bound, streaming gigabytes of weights from DRAM for one multiply-accumulate per byte.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "memory"
+  },
+  {
    "id": "2612.33741",
    "title": "Bit-Level Characterization of Matrix Arithmetic in Google TPUs and AWS Trainium3",
    "url": "https://arxiv.org/abs/2612.33741",
@@ -841,95 +929,6 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
-  },
-  {
-   "id": "2612.24477",
-   "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
-   "url": "https://arxiv.org/abs/2612.24477",
-   "authors": [
-    "Yanjing Wang",
-    "Lizhou Wu",
-    "Hanzhi Xun"
-   ],
-   "n_authors": 11,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DRAM and SSD. Meanwhile, compute express link (CXL) has emerged as a cache-coherent interconnect that decouples memory from compute; it enables diverse memory media in a CXL memory pool, opening a new architectural path for PMem. However, migrating non-volatile memories from DDR to CXL fundamentally changes the access path, controller design, and persistence boundary; the resulting performance characteristics, software assumptions, and application positioning all require re-examination on real hardware. This paper presents an in-depth characterization of a real CXL-PCM device, with comparisons to DDR-DRAM, DDR-PCM (Optane), and CXL-DRAM. We reveal key…",
-   "excerpt": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.24197",
-   "title": "CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems",
-   "url": "https://arxiv.org/abs/2612.24197",
-   "authors": [
-    "Clément Fournier",
-    "Georg Maximilian Kunze",
-    "Jeronimo Castrillon"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.ET",
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Compute-near-memory (CNM) systems place compute units next to DRAM banks, and memory vendors now build them, from UPMEM's PIM-enabled DIMMs to Samsung's AxDIMM and SK hynix's AiMX. Their advantage over the host CPU depends off how much of an operator's data is already resident on the compute units that execute it, because sending that data to the device is no faster than the CPU reading it from memory. Existing compilers decide offloading separately from core allocation, and most of them tune each operator in isolation, overlooking opportunities to retain data across operators. As a result, weights may be evicted and redistributed between consecutive operators, introducing data transfers that can outweigh the benefits of computation near memory. We present CNMSearch, an MLIR-based compiler that jointly allocates device cores across the entire program, enables operators to share core…",
-   "excerpt": "Compute-near-memory (CNM) systems place compute units next to DRAM banks, and memory vendors now build them, from UPMEM's PIM-enabled DIMMs to Samsung's AxDIMM and SK hynix's AiMX.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
-  },
-  {
-   "id": "2612.23559",
-   "title": "Differential Architecture: A Workload Characterization-Driven Approach to GPU Product Differentiation",
-   "url": "https://arxiv.org/abs/2612.23559",
-   "authors": [
-    "Haiyue Ma",
-    "August Ning",
-    "David Wentzlaff"
-   ],
-   "n_authors": 3,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "GPU developments have seen a trend of adding more resources each generation, with recent designs leaning heavily toward AI-specific features. However, the same chip still serves diverse workloads including scientific computing, finance, graphics, and other domains with very different hardware demands, bringing severe market contention as AI buyers exhaust the supply. While product differentiation attempts to address this tension, current industry practices are mostly ad-hoc or rely on features targeting specific workloads. Our key insight is that GPU workloads have distinct demands on generic hardware resources, making product differentiation generalizable without tuning workload-specific features. We characterize representative GPU workloads on three resources: compute capability, DRAM bandwidth, and cache bandwidth, and search for each workload's triple point, the minimal hardware…",
-   "excerpt": "GPU developments have seen a trend of adding more resources each generation, with recent designs leaning heavily toward AI-specific features.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.22383",
-   "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
-   "url": "https://arxiv.org/abs/2612.22383",
-   "authors": [
-    "Hongbang Wu",
-    "Yuan Xie",
-    "Chen Bai"
-   ],
-   "n_authors": 4,
-   "published": "2026-12-14",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies offer a promising pathway toward high-bandwidth, energy-efficient computing, their end-to-end environmental impact remains poorly understood. To address this gap, we present MOCHA, the first lifecycle carbon modeling framework designed specifically for hybrid-bonded LLM accelerators, spanning from manufacturing (embodied carbon) to deployment (operational carbon). MOCHA enables embodied carbon estimation across diverse stacking flows and package designs, while incorporating a stage-aware operational power model to capture power variations across prefill and decode phases. Our evaluations demonstrate that 3D chiplet designs reduce embodied carbon by up to 39.8$\\%$ compared…",
-   "excerpt": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
   }
  ],
  "papers_classic": [
@@ -952,7 +951,7 @@
   {
    "title": "Memory and Information Processing in Neuromorphic Systems",
    "year": 2015,
-   "cited_by": 1406,
+   "cited_by": 1408,
    "venue": "Proceedings of the IEEE",
    "url": "https://doi.org/10.1109/jproc.2015.2444094",
    "query": "processing-in-memory",
@@ -983,7 +982,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 660,
+   "cited_by": 662,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -1063,7 +1062,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 425,
+   "cited_by": 426,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1079,7 +1078,7 @@
   {
    "title": "Minerva: enabling low-power, highly-accurate deep neural network accelerators",
    "year": 2016,
-   "cited_by": 424,
+   "cited_by": 425,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001165",
    "query": "neural network accelerator",
@@ -1156,6 +1155,22 @@
    "tag": "memory"
   },
   {
+   "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
+   "year": 2020,
+   "cited_by": 314,
+   "venue": "Electronics",
+   "url": "https://doi.org/10.3390/electronics9040670",
+   "query": "chiplet",
+   "authors": [
+    "Tao Li",
+    "Jie Hou",
+    "Jinli Yan"
+   ],
+   "abstract": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which is a promising way to tackle the failure of Moore’s law and Dennard scaling. Currently, as process nodes move forward, dramatically rising cost, design cycle, and complexity are driving industry to focus on the chiplets. Chiplets allows IC designers to merge dies fabricated at different process nodes and reuse them in different projects, which helps to reduce the cost during design and improve yield. In this review, we look back at the industry’s efforts over the past decade and summary the concepts and techniques associated with chiplets. In the end, a discussion and conclusion will be given to forecast the future of chiplets.",
+   "excerpt": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which…",
+   "tag": "package"
+  },
+  {
    "title": "Cognitive Risk Factors for Specific Learning Disorder: Processing Speed, Temporal Processing, and Working Memory",
    "year": 2014,
    "cited_by": 313,
@@ -1170,22 +1185,6 @@
    "abstract": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors might be shared between the disorders. Three domain-general cognitive abilities were investigated in children with RD and MD: processing speed, temporal processing, and working memory. Since attention problems frequently co-occur with learning disorders, the study examined whether these three factors, which are known to be associated with attention problems, account for the comorbidity between these disorders. The sample comprised 99 primary school children in four groups: children with RD, children with MD, children with both disorders (RD+MD), and typically developing children (TD controls). Measures of processing speed, temporal processing, and memory were analyzed in a…",
    "excerpt": "High comorbidity rates between reading disorder (RD) and mathematics disorder (MD) indicate that, although the cognitive core deficits underlying these disorders are distinct, additional domain-general risk factors…",
    "tag": "memory"
-  },
-  {
-   "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
-   "year": 2020,
-   "cited_by": 313,
-   "venue": "Electronics",
-   "url": "https://doi.org/10.3390/electronics9040670",
-   "query": "chiplet",
-   "authors": [
-    "Tao Li",
-    "Jie Hou",
-    "Jinli Yan"
-   ],
-   "abstract": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which is a promising way to tackle the failure of Moore’s law and Dennard scaling. Currently, as process nodes move forward, dramatically rising cost, design cycle, and complexity are driving industry to focus on the chiplets. Chiplets allows IC designers to merge dies fabricated at different process nodes and reuse them in different projects, which helps to reduce the cost during design and improve yield. In this review, we look back at the industry’s efforts over the past decade and summary the concepts and techniques associated with chiplets. In the end, a discussion and conclusion will be given to forecast the future of chiplets.",
-   "excerpt": "As a heterogeneous integration technology, the chiplet-based design technology integrates multiple heterogeneous dies of diverse functional circuit blocks into a single chip by using advanced packaging technology, which…",
-   "tag": "package"
   },
   {
    "title": "Parsing and Working Memory in Bilingual Sentence Processing",
@@ -1204,7 +1203,7 @@
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
    "year": 2022,
-   "cited_by": 289,
+   "cited_by": 290,
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
    "query": "chiplet",
@@ -1280,6 +1279,22 @@
    "tag": "memory"
   },
   {
+   "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
+   "year": 2023,
+   "cited_by": 240,
+   "venue": "IEEE Access",
+   "url": "https://doi.org/10.1109/access.2023.3246491",
+   "query": "RISC-V",
+   "authors": [
+    "Enfang Cui",
+    "Tianzheng Li",
+    "Wei Qian"
+   ],
+   "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
+   "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
+   "tag": "arch"
+  },
+  {
    "title": "Colonnade: A Reconfigurable SRAM-Based Digital Bit-Serial Compute-In-Memory Macro for Processing Neural Networks",
    "year": 2021,
    "cited_by": 239,
@@ -1294,22 +1309,6 @@
    "abstract": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro. The digital CIM macro is designed for processing neural networks with reconfigurable 1-16 bit input and weight precisions based on bit-serial computing architecture and a novel all-digital bitcell structure. A column of bitcells forms a column MAC and used for computing a multiply-and-accumulate (MAC) operation. The column MACs placed in a row work as a single neuron and computes a dot-product, which is an essential building block of neural network accelerators. Several key features differentiate the proposed Colonnade architecture from the existing analog and digital implementations. First, its full-digital circuit implementation is free from process variation, noise susceptibility, and data-conversion overhead that are prevalent in prior analog CIM macros. A bitwise MAC operation in a bitcell…",
    "excerpt": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro.",
    "tag": "memory"
-  },
-  {
-   "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
-   "year": 2023,
-   "cited_by": 239,
-   "venue": "IEEE Access",
-   "url": "https://doi.org/10.1109/access.2023.3246491",
-   "query": "RISC-V",
-   "authors": [
-    "Enfang Cui",
-    "Tianzheng Li",
-    "Wei Qian"
-   ],
-   "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
-   "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
-   "tag": "arch"
   },
   {
    "title": "Effects of noise and working memory capacity on memory processing of speech for hearing-aid users",
@@ -1407,6 +1406,42 @@
   }
  ],
  "news": [
+  {
+   "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+   "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+   "source": "EE Times",
+   "published": "2026-12-31T20:00:00+00:00",
+   "desc": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.",
+   "excerpt": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.",
+   "tag": "industry"
+  },
+  {
+   "title": "2026 in Review: Readers’ Top 10 Articles",
+   "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+   "source": "EE Times",
+   "published": "2026-12-31T15:39:42+00:00",
+   "desc": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.",
+   "excerpt": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.",
+   "tag": "arch"
+  },
+  {
+   "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+   "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+   "source": "EE Times",
+   "published": "2026-12-31T09:30:00+00:00",
+   "desc": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
+   "excerpt": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
+   "tag": "package"
+  },
+  {
+   "title": "Chip Industry Two Weeks In Review",
+   "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+   "source": "Semiconductor Engineering",
+   "published": "2026-12-31T08:01:40+00:00",
+   "desc": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum.",
+   "excerpt": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum.",
+   "tag": "industry"
+  },
   {
    "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
    "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
@@ -1552,33 +1587,6 @@
    "tag": "process"
   },
   {
-   "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-   "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-   "source": "EE Times",
-   "published": "2026-12-28T09:15:42+00:00",
-   "desc": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
-   "excerpt": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
-   "tag": "industry"
-  },
-  {
-   "title": "What Do You Want to Build This Holiday?",
-   "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-   "source": "EE Times",
-   "published": "2026-12-24T17:16:22+00:00",
-   "desc": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp.",
-   "excerpt": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp.",
-   "tag": null
-  },
-  {
-   "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-   "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-   "source": "EE Times",
-   "published": "2026-12-24T12:05:53+00:00",
-   "desc": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0.",
-   "excerpt": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act…",
-   "tag": "package"
-  },
-  {
    "title": "AI on Kubernetes",
    "url": "https://intelligence.theregister.com/paper/view/21583",
    "source": "The Next Platform",
@@ -1594,15 +1602,6 @@
    "published": "2026-12-23T22:37:06+00:00",
    "desc": "",
    "excerpt": "",
-   "tag": null
-  },
-  {
-   "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-   "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
-   "source": "Semiconductor Engineering",
-   "published": "2026-12-23T16:04:32+00:00",
-   "desc": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.",
-   "excerpt": "AI can now write properties, models and proof scripts.",
    "tag": null
   },
   {
@@ -1649,15 +1648,6 @@
    "desc": "",
    "excerpt": "",
    "tag": null
-  },
-  {
-   "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex",
-   "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
-   "source": "The Next Platform",
-   "published": "2026-12-17T19:29:45+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": "industry"
   }
  ],
  "score_rule": "score = 2*keyword_hits(title+abstract) + ln(1+citations); source: arXiv API, OpenAlex"
