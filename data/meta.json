@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T01:45:47+00:00",
+ "updated": "2027-01-02T01:47:39+00:00",
  "status": {
   "semiconductor:arxiv": "ok",
   "semiconductor:openalex-enrich": "ok",
   "semiconductor:openalex-classics": "ok",
   "feed:Semiconductor Engineering": "ok (parsed=10, newest=2026-12-31, kept_in_window=10)",
   "feed:Chips and Cheese": "ok (parsed=20, newest=2026-12-20, kept_in_window=1)",
-  "feed:The Next Platform": "ok (parsed=87, newest=2026-12-24, kept_in_window=6)",
-  "feed:EE Times": "ok (parsed=10, newest=2026-12-31, kept_in_window=10)",
+  "feed:The Next Platform": "ok (parsed=87, newest=2026-12-24, kept_in_window=5)",
+  "feed:EE Times": "ok (parsed=10, newest=2027-01-01, kept_in_window=10)",
   "feed:TrendForce News": "ok (parsed=20, newest=2026-07-01, kept_in_window=0)",
   "quantum:arxiv": "ok",
   "quantum:openalex-enrich": "ok",

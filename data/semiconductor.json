@@ -1,7 +1,7 @@
 {
  "field": "semiconductor",
  "label": "반도체",
- "updated": "2027-01-01T01:45:47+00:00",
+ "updated": "2027-01-02T01:47:39+00:00",
  "subfields": [
   {
    "id": "memory",
@@ -50,6 +50,29 @@
    "venue": "arXiv",
    "score": 8.0,
    "tag": "memory"
+  },
+  {
+   "id": "2612.50550",
+   "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+   "url": "https://arxiv.org/abs/2612.50550",
+   "authors": [
+    "Tseng-Jen Li",
+    "Tian-Sheuan Chang"
+   ],
+   "n_authors": 2,
+   "published": "2026-12-31",
+   "categories": [
+    "cs.AR",
+    "cs.LG",
+    "eess.AS"
+   ],
+   "kw_hits": 3,
+   "abstract": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement. This paper presents a low-power ASR accelerator through algorithm and hardware optimizations. The algorithm optimization exploits the sensitivity of Q/K/V inputs to merge tokens within a 16-token local window only on the inputs of the key and value projections (KV-LTM) for workload reduction, while retaining the sensitive inputs of the query projection for better performance. The hardware design minimizes external data access with phase-aware scheduling to schedule two matrix-multiplication engines in parallel during the KV-LTM phase and in a pipelined manner during the remaining phases, enabling intermediate data forwarding between engines without external memory…",
+   "excerpt": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data…",
+   "cited_by": null,
+   "venue": null,
+   "score": 6.0,
+   "tag": "accel"
   },
   {
    "id": "2612.41597",
@@ -162,33 +185,10 @@
    "kw_hits": 3,
    "abstract": "Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator. We observe that on an FPGA the natural SC operator is the lookup table (LUT) itself, and propose a gate-coded SC accelerator architecture built around it. Each synapse is a two-input Boolean function whose truth table is written at run time into distributed LUTRAM and addressed directly by the activation bitstream and a shared reference bitstream, so the FPGA's LUTs evaluate the synapses without multipliers, DSP slices or weight-side stream generators, and one configuration bitstream runs any model of matching structure. Deterministic full-period bitstreams give the synapse output a closed form, which enables bit-exact verification and a gradient-free conversion of trained networks…",
    "excerpt": "Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator.",
-   "cited_by": null,
-   "venue": null,
-   "score": 6.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.25365",
-   "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
-   "url": "https://arxiv.org/abs/2612.25365",
-   "authors": [
-    "David Aledo",
-    "Sergio Martinez-Arribas",
-    "Pablo Prieto"
-   ],
-   "n_authors": 5,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.AR",
-    "cs.LG"
-   ],
-   "kw_hits": 3,
-   "abstract": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing one of the most aggressive approaches. Ternary models use weights in the set {-1, 0, 1} (equivalent to about 1.58 bits per weight). While most hardware proposals target standalone FPGA or ASIC accelerators, current general-purpose processors natively support instructions that can accelerate these kinds of workloads. However, most accelerator proposals work with values down to only 8 bits, forcing software inference engines to unpack quantized weights before computation. In this work, we evaluate the implementation of a lightweight, dedicated functional unit (FU) in an open-source, in-order…",
-   "excerpt": "Large Language Models (LLMs) are becoming increasingly ubiquitous.",
    "cited_by": 0,
    "venue": "arXiv",
    "score": 6.0,
-   "tag": "arch"
+   "tag": "accel"
   },
   {
    "id": "2612.34230",
@@ -230,8 +230,8 @@
    "kw_hits": 2,
    "abstract": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running both in parallel on one GPU incurs severe shared-DRAM bandwidth contention even under compute partitioning, stalling S1 execution and causing deadline misses. Moreover, each S1 call is bound by both memory bandwidth and compute to repeatedly stream and process all weights, and merely accelerating S1 cannot resolve stale visual context between S2 updates due to costly per-call recomputation from new images. To address these challenges, we propose SPINE, a 3D-stacked, private near-memory architecture that partitions memory by rate class, much as the spinal cord closes fast reflex loops without waiting for the brain. SPINE keeps S2 on the GPU and its DRAM, while isolating the weights of S1 and the context handed off by S2…",
    "excerpt": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1).",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -253,8 +253,8 @@
    "kw_hits": 2,
    "abstract": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure. Conventional datacenters meet growing resource demands by scaling outward, incurring an infrastructure tax through bandwidth mismatches and networking hardware. Panel-scale computing offers a different path to building larger computers by scaling inward, integrating heterogeneous components within a large panel. Advances in packaging let independently manufactured chiplets be assembled across larger substrates, while emerging interconnects sustain high-bandwidth communication over longer distances. To illustrate what scaling inward enables, we model a system folding a 256-accelerator multi-rack cluster into a single panel that can accommodate a large language model of 3.2 trillion parameters. Compared with the reference multi-rack system, the panel delivers 1.56x…",
    "excerpt": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "package"
   },
@@ -275,8 +275,8 @@
    "kw_hits": 2,
    "abstract": "AI model architectures and number formats are diversifying, and edge and client platforms run these models on neural processing units (NPUs). Reduced precision saves energy, but models differ in the precision they tolerate, so the NPU must make its precision configurable. NPU designs make mainly the multiply-accumulate (MAC) array configurable, but the load and store units, scale unit, accumulator, and post-processing module are over-designed for the most demanding model. These modules and their on-chip memory accesses consume more energy than the MAC array, and their precision also determines the output quality. Every module must therefore be configurable at runtime, at little cost and within the application's quality degradation bound. Per-layer settings can save more, but the configuration space then grows exponentially, and each configuration's loss is measurable only on the full…",
    "excerpt": "AI model architectures and number formats are diversifying, and edge and client platforms run these models on neural processing units (NPUs).",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
   },
@@ -665,6 +665,28 @@
    "tag": "accel"
   },
   {
+   "id": "2612.50573",
+   "title": "RTA-EP: Harnessing Ray Tracing Accelerators for Expert Prefetching in MoE Inference",
+   "url": "https://arxiv.org/abs/2612.50573",
+   "authors": [
+    "Xinjin Gao",
+    "Wei Chen",
+    "Sen Yang"
+   ],
+   "n_authors": 5,
+   "published": "2026-12-21",
+   "categories": [
+    "cs.AR"
+   ],
+   "kw_hits": 2,
+   "abstract": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens. The preceding attention phase can leave DRAM bandwidth and L2 capacity available for staging expert weights, with the opportunity varying across batch sizes and context lengths. However, routing identifies the required experts only after attention, and speculative transfers can delay attention through memory contention. We propose RTA-EP, a hardware-software co-design that repurposes otherwise idle ray tracing accelerators (RTAs) as autonomous expert-weight prefetchers. Software supplies predicted expert identifiers and fixed weight layouts before attention. RTAs reuse existing state and request-handling resources to generate requests and stage weight tiles in shared L2 independently of streaming multiprocessor (SM) instruction issue, limiting…",
+   "excerpt": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens.",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "accel"
+  },
+  {
    "id": "2612.33878",
    "title": "Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs",
    "url": "https://arxiv.org/abs/2612.33878",
@@ -701,8 +723,8 @@
    "kw_hits": 2,
    "abstract": "Single-batch autoregressive LLM decoding is severely memory-bandwidth bound, streaming gigabytes of weights from DRAM for one multiply-accumulate per byte. Trading DRAM bandwidth for on-chip weight synthesis fits FPGAs and edge processors, where decompressed weights stream transiently from a tiny on-chip lookup table (LUT) straight into compute units. In this hardware-ML co-design study across Qwen2.5 (0.5B to 32B), we first show why common alternatives fail: cross-layer matrix regression collapses post-training (over 150,000 perplexity) due to inter-layer near-orthogonality, k-means indices are already 99.5% entropy-optimal (making rANS/Huffman hardware unnecessary), and zero-shot structured MLP pruning degrades 3B models far worse than vector quantization. We then introduce Universal 8 KB INT8 Vector-GPTQ (P0), a pipeline that applies a multiplier-free Block-64 Walsh-Hadamard \"shaker\"…",
    "excerpt": "Single-batch autoregressive LLM decoding is severely memory-bandwidth bound, streaming gigabytes of weights from DRAM for one multiply-accumulate per byte.",
-   "cited_by": null,
-   "venue": null,
+   "cited_by": 0,
+   "venue": "arXiv",
    "score": 4.0,
    "tag": "memory"
   },
@@ -750,6 +772,29 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
+  },
+  {
+   "id": "2612.50579",
+   "title": "Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution",
+   "url": "https://arxiv.org/abs/2612.50579",
+   "authors": [
+    "Yang Liu",
+    "Jiaojiao Xu",
+    "Chenghua Xu"
+   ],
+   "n_authors": 6,
+   "published": "2026-12-20",
+   "categories": [
+    "cs.AR",
+    "cs.AI"
+   ],
+   "kw_hits": 2,
+   "abstract": "Can a theorem-proving-led repair campaign turn a broken open-source GPGPU into a working system? On Ventus, an open-source RISC-V SIMT GPGPU, the original upstream RTL completes none of three full neural-network inference chains under our system-level workload suite. A concurrent theorem-proving campaign produced a classiffed catalog of 52 machine-checked RTL ffndings and a formally checked repair series; workload-driven validation of the repaired series exposed four further conffrmed defects, closing the repair loop. The formal-only 37-patch midpoint removes early blockers -- LeNet-5 reaches 12/13 kernels and AlexNet 19/20 -- but still completes none of the three chains; the ffnal 41-patch design completes all three -- 102 kernels over 381M cycles -- bit-exactly against golden reference outputs, where the identical suite stalls or aborts on the original tree. We then quantify the…",
+   "excerpt": "Can a theorem-proving-led repair campaign turn a broken open-source GPGPU into a working system?",
+   "cited_by": null,
+   "venue": null,
+   "score": 4.0,
+   "tag": "arch"
   },
   {
    "id": "2612.32694",
@@ -885,57 +930,13 @@
    "venue": "arXiv",
    "score": 4.0,
    "tag": "accel"
-  },
-  {
-   "id": "2612.24764",
-   "title": "Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions",
-   "url": "https://arxiv.org/abs/2612.24764",
-   "authors": [
-    "Ali Suvizi",
-    "Srinija Ramichetty",
-    "Ege Dogan"
-   ],
-   "n_authors": 6,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.AR"
-   ],
-   "kw_hits": 2,
-   "abstract": "Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZIs). However, in wireless multiple-input multiple-output (MIMO) and radar processing, matrices change frequently, requiring repeated mesh reconfiguration. Programming a new matrix may involve updating hundreds of thermo-optic phase shifters through a limited number of electrical drivers. With each phase shifter taking microseconds to settle, reconfiguration can dominate execution time. We observe that when singular values repeat, equivalent decompositions of the same matrix can produce different phase-shifter settings. Selecting each decomposition independently can therefore cause substantial reprogramming even when consecutive matrices differ only slightly. We present MeshAlign, a compilation algorithm that uses a closed-form transformation to align…",
-   "excerpt": "Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZIs).",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "accel"
-  },
-  {
-   "id": "2612.24686",
-   "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
-   "url": "https://arxiv.org/abs/2612.24686",
-   "authors": [
-    "Hannah Atmer",
-    "Stefanos Kaxiras"
-   ],
-   "n_authors": 2,
-   "published": "2026-12-15",
-   "categories": [
-    "cs.AR",
-    "cs.DC"
-   ],
-   "kw_hits": 2,
-   "abstract": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked over many passes or spread over many accelerators with context parallelism (CP). We show that prefill on OBM wants a slower fiber. At the compute knee, prefill throughput does not depend on the fiber rate, so lighting k times fewer wavelengths per prefill accelerator raises the tokens per pass k-fold for free. We call an OBM whose prefill lines run slower than its decode line asymmetric. The larger batch hides CP's key-value exchange behind…",
-   "excerpt": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better.",
-   "cited_by": 0,
-   "venue": "arXiv",
-   "score": 4.0,
-   "tag": "memory"
   }
  ],
  "papers_classic": [
   {
    "title": "ISAAC: a convolutional neural network accelerator with in-situ analog arithmetic in crossbars",
    "year": 2016,
-   "cited_by": 1683,
+   "cited_by": 1693,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001139",
    "query": "neural network accelerator",
@@ -951,7 +952,7 @@
   {
    "title": "Memory and Information Processing in Neuromorphic Systems",
    "year": 2015,
-   "cited_by": 1408,
+   "cited_by": 1412,
    "venue": "Proceedings of the IEEE",
    "url": "https://doi.org/10.1109/jproc.2015.2444094",
    "query": "processing-in-memory",
@@ -966,7 +967,7 @@
   {
    "title": "PRIME: a novel processing-in-memory architecture for neural network computation in ReRAM-based main memory",
    "year": 2016,
-   "cited_by": 1147,
+   "cited_by": 1155,
    "venue": "ACM SIGARCH Computer Architecture News",
    "url": "https://doi.org/10.1145/3007787.3001140",
    "query": "processing-in-memory",
@@ -982,7 +983,7 @@
   {
    "title": "Near-Threshold RISC-V Core With DSP Extensions for Scalable IoT Endpoint Devices",
    "year": 2017,
-   "cited_by": 662,
+   "cited_by": 665,
    "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
    "url": "https://doi.org/10.1109/tvlsi.2017.2654506",
    "query": "RISC-V",
@@ -1014,7 +1015,7 @@
   {
    "title": "An organic electrochemical transistor for multi-modal sensing, memory and processing",
    "year": 2023,
-   "cited_by": 477,
+   "cited_by": 479,
    "venue": "Nature Electronics",
    "url": "https://doi.org/10.1038/s41928-023-00950-y",
    "query": "processing-in-memory",
@@ -1030,7 +1031,7 @@
   {
    "title": "Processing data where it makes sense: Enabling in-memory computation",
    "year": 2019,
-   "cited_by": 453,
+   "cited_by": 456,
    "venue": "Microprocessors and Microsystems",
    "url": "https://doi.org/10.1016/j.micpro.2019.01.009",
    "query": "processing-in-memory",
@@ -1046,7 +1047,7 @@
   {
    "title": "Large-scale photonic chiplet Taichi empowers 160-TOPS/W artificial general intelligence",
    "year": 2024,
-   "cited_by": 435,
+   "cited_by": 438,
    "venue": "Science",
    "url": "https://doi.org/10.1126/science.adl1203",
    "query": "chiplet",
@@ -1062,7 +1063,7 @@
   {
    "title": "Breaking the von Neumann bottleneck: architecture-level processing-in-memory technology",
    "year": 2021,
-   "cited_by": 426,
+   "cited_by": 429,
    "venue": "Science China Information Sciences",
    "url": "https://doi.org/10.1007/s11432-020-3227-1",
    "query": "processing-in-memory",
@@ -1094,7 +1095,7 @@
   {
    "title": "UNPU: An Energy-Efficient Deep Neural Network Accelerator With Fully Variable Weight Bit Precision",
    "year": 2018,
-   "cited_by": 386,
+   "cited_by": 387,
    "venue": "IEEE Journal of Solid-State Circuits",
    "url": "https://doi.org/10.1109/jssc.2018.2865489",
    "query": "neural network accelerator",
@@ -1110,7 +1111,7 @@
   {
    "title": "Benchmarking a New Paradigm: Experimental Analysis and Characterization of a Real Processing-in-Memory System",
    "year": 2022,
-   "cited_by": 359,
+   "cited_by": 365,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2022.3174101",
    "query": "processing-in-memory",
@@ -1142,7 +1143,7 @@
   {
    "title": "Ligra: a lightweight graph processing framework for shared memory",
    "year": 2013,
-   "cited_by": 333,
+   "cited_by": 336,
    "venue": "ACM SIGPLAN Notices",
    "url": "https://doi.org/10.1145/2517327.2442530",
    "query": "processing-in-memory",
@@ -1157,7 +1158,7 @@
   {
    "title": "Chiplet Heterogeneous Integration Technology—Status and Challenges",
    "year": 2020,
-   "cited_by": 314,
+   "cited_by": 318,
    "venue": "Electronics",
    "url": "https://doi.org/10.3390/electronics9040670",
    "query": "chiplet",
@@ -1203,7 +1204,7 @@
   {
    "title": "Universal Chiplet Interconnect Express (UCIe): An Open Industry Standard for Innovations With Chiplets at Package Level",
    "year": 2022,
-   "cited_by": 290,
+   "cited_by": 297,
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "url": "https://doi.org/10.1109/tcpmt.2022.3207195",
    "query": "chiplet",
@@ -1219,7 +1220,7 @@
   {
    "title": "Processing-in-memory: A workload-driven perspective",
    "year": 2019,
-   "cited_by": 286,
+   "cited_by": 288,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2019.2934048",
    "query": "processing-in-memory",
@@ -1235,7 +1236,7 @@
   {
    "title": "Active Memory Cube: A processing-in-memory architecture for exascale systems",
    "year": 2015,
-   "cited_by": 249,
+   "cited_by": 250,
    "venue": "IBM Journal of Research and Development",
    "url": "https://doi.org/10.1147/jrd.2015.2409732",
    "query": "processing-in-memory",
@@ -1251,7 +1252,7 @@
   {
    "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
    "year": 2019,
-   "cited_by": 245,
+   "cited_by": 249,
    "venue": "Proceedings of the ACM on Programming Languages",
    "url": "https://doi.org/10.1145/3290384",
    "query": "RISC-V",
@@ -1263,6 +1264,22 @@
    "abstract": "Architecture specifications notionally define the fundamental interface between hardware and software: the envelope of allowed behaviour for processor implementations, and the basic assumptions for software development and verification. But in practice, they are typically prose and pseudocode documents, not rigorous or executable artifacts, leaving software and verification on shaky ground. In this paper, we present rigorous semantic models for the sequential behaviour of large parts of the mainstream ARMv8-A, RISC-V, and MIPS architectures, and the research CHERI-MIPS architecture, that are complete enough to boot operating systems, variously Linux, FreeBSD, or seL4. Our ARMv8-A models are automatically translated from authoritative ARM-internal definitions, and (in one variant) tested against the ARM Architecture Validation Suite. We do this using a custom language for ISA semantics,…",
    "excerpt": "Architecture specifications notionally define the fundamental interface between hardware and software: the envelope of allowed behaviour for processor implementations, and the basic assumptions for software development…",
    "tag": "arch"
+  },
+  {
+   "title": "Colonnade: A Reconfigurable SRAM-Based Digital Bit-Serial Compute-In-Memory Macro for Processing Neural Networks",
+   "year": 2021,
+   "cited_by": 245,
+   "venue": "IEEE Journal of Solid-State Circuits",
+   "url": "https://doi.org/10.1109/jssc.2021.3061508",
+   "query": "processing-in-memory",
+   "authors": [
+    "Hyunjoon Kim",
+    "Taegeun Yoo",
+    "Tony Tae-Hyoung Kim"
+   ],
+   "abstract": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro. The digital CIM macro is designed for processing neural networks with reconfigurable 1-16 bit input and weight precisions based on bit-serial computing architecture and a novel all-digital bitcell structure. A column of bitcells forms a column MAC and used for computing a multiply-and-accumulate (MAC) operation. The column MACs placed in a row work as a single neuron and computes a dot-product, which is an essential building block of neural network accelerators. Several key features differentiate the proposed Colonnade architecture from the existing analog and digital implementations. First, its full-digital circuit implementation is free from process variation, noise susceptibility, and data-conversion overhead that are prevalent in prior analog CIM macros. A bitwise MAC operation in a bitcell…",
+   "excerpt": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro.",
+   "tag": "memory"
   },
   {
    "title": "A dual-subsystem model of the brain's default network: Self-referential processing, memory retrieval processes, and autobiographical memory retrieval",
@@ -1281,7 +1298,7 @@
   {
    "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
    "year": 2023,
-   "cited_by": 240,
+   "cited_by": 241,
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2023.3246491",
    "query": "RISC-V",
@@ -1293,22 +1310,6 @@
    "abstract": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation. RISC-V has the characteristics of modularization and extensibility, and explicitly supports domain-specific custom extensions. Nowadays, RISC-V is a popular ISA for embedded processors. However, there is still a gap between the capabilities of RISC-V and the requirements of various emerging computing scenarios (e.g., artificial intelligence, cloud computing). Recently, the RISC-V standards organization has continuously introduced new ISA extensions to meet the needs of advanced computing. There are also a variety of novel research proposed customized extensions of RISC-V for certain scenarios. As far as we know, there is a lack of a survey to systematically present the research progress of RISC-V ISA extensions. The goal of this paper is to provide a…",
    "excerpt": "RISC-V is an open-source and royalty-free instruction set architecture (ISA), which opens up a new era of processor innovation.",
    "tag": "arch"
-  },
-  {
-   "title": "Colonnade: A Reconfigurable SRAM-Based Digital Bit-Serial Compute-In-Memory Macro for Processing Neural Networks",
-   "year": 2021,
-   "cited_by": 239,
-   "venue": "IEEE Journal of Solid-State Circuits",
-   "url": "https://doi.org/10.1109/jssc.2021.3061508",
-   "query": "processing-in-memory",
-   "authors": [
-    "Hyunjoon Kim",
-    "Taegeun Yoo",
-    "Tony Tae-Hyoung Kim"
-   ],
-   "abstract": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro. The digital CIM macro is designed for processing neural networks with reconfigurable 1-16 bit input and weight precisions based on bit-serial computing architecture and a novel all-digital bitcell structure. A column of bitcells forms a column MAC and used for computing a multiply-and-accumulate (MAC) operation. The column MACs placed in a row work as a single neuron and computes a dot-product, which is an essential building block of neural network accelerators. Several key features differentiate the proposed Colonnade architecture from the existing analog and digital implementations. First, its full-digital circuit implementation is free from process variation, noise susceptibility, and data-conversion overhead that are prevalent in prior analog CIM macros. A bitwise MAC operation in a bitcell…",
-   "excerpt": "This article (Colonnade) presents a fully digital bit-serial compute-in-memory (CIM) macro.",
-   "tag": "memory"
   },
   {
    "title": "Effects of noise and working memory capacity on memory processing of speech for hearing-aid users",
@@ -1329,7 +1330,7 @@
   {
    "title": "GRIM-Filter: Fast seed location filtering in DNA read mapping using processing-in-memory technologies",
    "year": 2018,
-   "cited_by": 235,
+   "cited_by": 236,
    "venue": "BMC Genomics",
    "url": "https://doi.org/10.1186/s12864-018-4460-0",
    "query": "processing-in-memory",
@@ -1377,7 +1378,7 @@
   {
    "title": "A Survey of ReRAM-Based Architectures for Processing-In-Memory and Neural Networks",
    "year": 2018,
-   "cited_by": 227,
+   "cited_by": 228,
    "venue": "Machine Learning and Knowledge Extraction",
    "url": "https://doi.org/10.3390/make1010005",
    "query": "processing-in-memory",
@@ -1391,7 +1392,7 @@
   {
    "title": "Hardware Approximate Techniques for Deep Neural Network Accelerators: A Survey",
    "year": 2022,
-   "cited_by": 221,
+   "cited_by": 222,
    "venue": "ACM Computing Surveys",
    "url": "https://doi.org/10.1145/3527156",
    "query": "neural network accelerator",
@@ -1406,6 +1407,24 @@
   }
  ],
  "news": [
+  {
+   "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+   "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+   "source": "EE Times",
+   "published": "2027-01-01T14:00:00+00:00",
+   "desc": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design.",
+   "excerpt": "Connected systems now outlast the chips inside them.",
+   "tag": null
+  },
+  {
+   "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+   "url": "https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/",
+   "source": "EE Times",
+   "published": "2027-01-01T13:00:00+00:00",
+   "desc": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative",
+   "excerpt": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative",
+   "tag": null
+  },
   {
    "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
    "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
@@ -1497,15 +1516,6 @@
    "tag": null
   },
   {
-   "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
-   "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-   "source": "EE Times",
-   "published": "2026-12-29T09:00:00+00:00",
-   "desc": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers.",
-   "excerpt": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers.",
-   "tag": null
-  },
-  {
    "title": "Semiconductor Engineering’s Top Tech Videos",
    "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
    "source": "Semiconductor Engineering",
@@ -1578,15 +1588,6 @@
    "tag": "memory"
   },
   {
-   "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-   "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-   "source": "EE Times",
-   "published": "2026-12-28T16:00:00+00:00",
-   "desc": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
-   "excerpt": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
-   "tag": "process"
-  },
-  {
    "title": "AI on Kubernetes",
    "url": "https://intelligence.theregister.com/paper/view/21583",
    "source": "The Next Platform",
@@ -1639,15 +1640,6 @@
    "desc": "Hello you fine Internet folks,",
    "excerpt": "Hello you fine Internet folks,",
    "tag": "arch"
-  },
-  {
-   "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
-   "url": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
-   "source": "The Next Platform",
-   "published": "2026-12-18T15:10:52+00:00",
-   "desc": "",
-   "excerpt": "",
-   "tag": null
   }
  ],
  "score_rule": "score = 2*keyword_hits(title+abstract) + ln(1+citations); source: arXiv API, OpenAlex"
